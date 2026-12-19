@@ -8,7 +8,7 @@
 
 | 阶段 | 核心问题与结果 | 证据 |
 |---|---|---|
-| P1 | 对比“强制替换为第二名”与“重抽验证集再选”，两者相对跨字典波动的排序完全相反；经验重选的选择波动尺度为 0.206，字典间波动为 0.296。 | [强制替换](03_Results/P1/p1_results.json) · [重选](03_Results/P1/p1_full_results.json) · [独立核对](03_Results/P1/p1_reselection_verified.json) |
+| P1 | 对比“强制替换为第二名”与“重抽验证集再选”，两者相对跨字典差距的排序完全相反；经验重选的配对绝对差为 `W_emp = 0.1014`、`B_emp = 0.4845`（方差分解平方根 `√V_pick = 0.206`、`√V_dict = 0.296`）。 | [强制替换](03_Results/P1/p1_results.json) · [重选](03_Results/P1/p1_full_results.json) · [独立核对](03_Results/P1/p1_reselection_verified.json) |
 | P2 | 交叉组合编辑位置掩码与解码器方向；将掩码匹配为相同词元数后，位置差距减方向差距由 −0.02790 缩至 −0.00709。 | [原始掩码](03_Results/P2/p2_results.json) · [等量对照](03_Results/P2/p2_equal_results.json) |
 | P3 | 预先固定五条排序规则并在四组新验证面板上测试：原三个字典上，规则 C 将换验证集后的干预差距从 0.07269 降到 0.02125，跨字典差距则从 0.36669 升至 0.40890。 | [特征排名](03_Results/P3/P3_ranking.json) · [干预](03_Results/P3/P3_results.json) |
 | P4 | 新增三个训练种子（S4–S6），复用四组验证面板并在 120 个全新场景上同台比较六个字典，验证规则 C 的同字典稳定性增益及跨种子差异。 | [五规则](03_Results/P4/five_rules.csv) · [六种子](03_Results/P4/six_seeds.csv) · [完整结果](03_Results/P4/results.json) |

@@ -14,8 +14,8 @@ The English PDF and editable Word manuscript match the final submission package 
 
 | File | SHA-256 |
 |---|---|
-| English PDF | `d4cc8318208f075975f18f4d803b51431537742aff9c457f00aec3e6f58d7c09` |
-| Editable Word file | `6d893c088d51adbcf621fc883e933ab20d539ffe8d0195fd03bfcb7aac9fb9d3` |
+| English PDF | `cf80221906cb6b734cd1581125de5d7234b96188bf0602ab0ee59b611998b695` |
+| Editable Word file | `0546466fb34492ebb5ec3ccc229bb8e6f626fdba7266244657ca2b1e74068f53` |
 
 All release files inside `SAE-Final/` are checksummed in [SAE-Final/SHA256SUMS.txt](../SAE-Final/SHA256SUMS.txt).
 

@@ -39,4 +39,4 @@ The [P4 audit](../SAE-Final/04_Replay/) covers 4 panels × 6 colors × 6 diction
 
 ## Verification scope
 
-These scripts verify numerical integrity, selection logic, and statistical aggregation directly from the released evaluation records, conditional on the six trained dictionaries and four validation panels. Full training and forward-pass scripts are archived in [research/](../research/) for reference; see [provenance.md](provenance.md) for package structure and file hashes.
+These scripts verify numerical integrity, selection logic, and statistical aggregation directly from the released evaluation records, conditional on the six trained dictionaries and four validation panels. Training and GPU forward-pass routines are archived in [research/](../research/) for reference (running them end-to-end requires external `Qwen2-VL` weights and the shared CV modules noted in [provenance.md](provenance.md)).

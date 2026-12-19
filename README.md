@@ -8,7 +8,7 @@ Sparse autoencoder (SAE) features that recognize a visual concept almost perfect
 
 ## Main findings
 
-**Ranking eligible features by activation contrast sharply reduced within-SAE sensitivity to validation resampling, while its impact on cross-seed variance depended on which dictionary cohort was compared.**
+**Ranking eligible features by activation contrast sharply reduced within-SAE sensitivity to validation resampling, while its impact on cross-seed dispersion depended on which dictionary cohort was compared.**
 
 Rule A ranks eligible features by color-recognition AUROC (breaking ties by active-token mean), whereas Rule C ranks them directly by target-minus-other mean object activation. Evaluated on the same 120 held-out scenes in P4, each value below reports the change in mean absolute effect difference on identical images (negative values favor Rule C):
 
@@ -22,7 +22,7 @@ Rule A ranks eligible features by color-recognition AUROC (breaking ties by acti
 On the newly trained cohort (S4–S6), Rule C cut the within-SAE panel gap from **0.1693 to 0.0173** (−89.8%; 97.5% paired scene interval `[−0.1763, −0.1309]`, conditional on the fixed dictionaries and validation panels). Two practical trade-offs accompany this gain:
 
 - **Recognition trade-off.** In a post-hoc check across the other three validation panels on S4–S6, mean recognition AUROC slipped from `0.9986` (Rule A) to `0.9849` (Rule C).
-- **Behavioral scale boundary.** Natural-scale edits shifted six-choice target margins reliably in the expected direction, yet flipped **0 of 1,720** argmax answers across all three questions—compared with **120/120** target flips for true pixel recoloring.
+- **Behavioral scale boundary.** Matched-norm edits shifted six-choice target margins reliably in the expected direction, yet none of the **1,720** P4 insertions changed any of the three answers—compared with **120/120** target flips for true pixel recoloring.
 
 [Five-rule comparison](SAE-Final/03_Results/P4/five_rules.csv) · [Six individual seeds](SAE-Final/03_Results/P4/six_seeds.csv) · [Full P4 results](SAE-Final/03_Results/P4/results.json) · [Exploratory three-seed subsets](replay/p4_subsets/subsets.csv)
 
@@ -32,7 +32,7 @@ On the newly trained cohort (S4–S6), Rule C cut the within-SAE panel gap from 
 |---|---|---|
 | E5 | Do matched color features produce expected directional shifts on held-out scenes? | [Baseline results](research/baseline/reports/e5_results/summary.md) |
 | P1 | How does forced runner-up replacement compare against empirical validation reselection? | [Replacement & reselection](SAE-Final/03_Results/P1/) |
-| P2 | How much cross-seed variance comes from active-token support versus decoder direction? | [Full & equal-count masks](SAE-Final/03_Results/P2/) |
+| P2 | How much cross-seed dispersion comes from active-token support versus decoder direction? | [Full & equal-count masks](SAE-Final/03_Results/P2/) |
 | P3 | How do five explicit ranking rules perform across four fresh panels and 240 new scenes? | [Five-rule results](replay/p3_effects/summary_en.md) |
 | P4 | Do selection gains replicate across three fresh training seeds (S4–S6) on 120 new scenes? | [Six-seed replication](SAE-Final/03_Results/P4/) |
 
