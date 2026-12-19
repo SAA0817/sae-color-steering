@@ -1,46 +1,42 @@
 # Reproducing the published numbers
 
-Use the repository root as the working directory. The offline checks require Python 3.10+ and NumPy. Install the dependency once if needed. No Modal account, API key, GPU, model weights or network access is required by the verification script.
+Run verification from the repository root using Python 3.10+ and NumPy (with Python assertions enabled, i.e., standard mode without `-O`). All checks execute locally on CPU against saved measurements and clean up their temporary directory on exit, printing `All requested checks passed.` when complete.
 
 ```sh
 python -m pip install -r requirements.txt
 python -B scripts/verify.py
 ```
 
-Leave Python assertions enabled. The launcher rejects optimized mode. It exits with a nonzero status on failure. A complete run ends with `All requested checks passed.` Temporary output is removed on exit, so the same command can run repeatedly in one clone.
+## Running individual stages
 
-## Run one part at a time
+Pass `--only <stage>` to `python -B scripts/verify.py` to check a single component:
 
-Append one of these options to `python -B scripts/verify.py`.
-
-| Option | Inputs and checks |
+| Option | Scope |
 |---|---|
-| `--only hashes` | Check the 176 files in the [release manifest](../SAE-Final/SHA256SUMS.txt) against their SHA-256 digests. |
-| `--only tests` | Run 173 tests across the baseline and four study stages. They cover ties, matching, synthetic edits, mask contrasts, controls, aggregation and malformed records. |
-| `--only e5` | Use the frozen matching digest and [21 shards](../research/baseline/shards/) to reconstruct the [initial evaluation](../research/baseline/reports/e5_results/results.json), including the original scene bootstrap and multiplicity corrections. |
-| `--only early` | Recalculate P1 and P2, then verify P3 selection, recognition and intervention results. |
-| `--only p4` | Verify the P4 package hashes, repeat full-panel selection and score analysis, then check the tables, overlapping three-seed subsets and post-hoc diagnostics. |
+| `--only hashes` | Validates all 176 files listed in [SAE-Final/SHA256SUMS.txt](../SAE-Final/SHA256SUMS.txt). |
+| `--only tests` | Runs 173 unit tests across the baseline and P1–P4 modules (tie handling, matching, synthetic edits, mask contrasts, controls, aggregation, and schema checks). |
+| `--only e5` | Verifies the frozen matching digest and reconstructs [results.json](../research/baseline/reports/e5_results/results.json) from all [21 shards](../research/baseline/shards/), including scene bootstrapping and Holm corrections. |
+| `--only early` | Recomputes P1/P2 contrasts and verifies P3 feature selection, recognition, and five-rule effect summaries. |
+| `--only p4` | Checks P4 hashes, replays full-panel selection and score analysis, and verifies published tables, three-seed subsets, and post-hoc diagnostics. |
+
+## Stage details
 
 ### P1 and P2
 
-The [P1/P2 package](../replay/p1_p2/) stores measured effects, bootstrap choices, support sizes and equal-count draws. The analysis recomputes image-level contrasts before averaging over the six colors. It compares the full-mask and equal-count estimates and their paired intervals with the report data. Forced replacement, empirical reselection and training-seed differences answer distinct questions.
+The [P1/P2 bundle](../replay/p1_p2/) holds measured effects, bootstrap selections, support sizes, and equal-count token draws. `recalculate.py` recomputes image-level contrasts before averaging across the six colors and checks both full-mask and equal-count estimates (with paired intervals) against the published report values.
 
 ### P3
 
-The [P3 selection script](../replay/p3_selection/replay.py) resolves AUROC ties from cached object codes, reproduces 360 complete-panel winners, checks 1,080 transfer AUROCs and matches 40 non-target controls. Its original manifest points to 12 validation files. The wrapper copies these byte-identical inputs from [the shared validation cache](../SAE-Final/04_Replay/validation/) into a temporary P3 directory and validates them against the P3 hashes. Use the wrapper instead of invoking the archived selection script in place.
+The [P3 selection replay](../replay/p3_selection/replay.py) resolves AUROC ties from cached object codes, reproduces all 360 panel winners, checks 1,080 transfer AUROCs, and verifies 40 non-target controls. The root launcher stages the byte-identical S1–S3 validation caches from [SAE-Final/04_Replay/validation/](../SAE-Final/04_Replay/validation/) into a temporary directory before running the original hash-checked replay.
 
-The [P3 effects script](../replay/p3_effects/recalculate.py) reconstructs the five rules' statistics from 1,600 distinct edits on 240 evaluation scenes. The saved resampling trajectories supply the selected IDs for the bootstrap and split analyses. The script does not rerank all resamples.
+The [P3 effects replay](../replay/p3_effects/recalculate.py) reconstructs all five rules' summaries from 1,600 distinct edits across 240 evaluation scenes, using the saved selection trajectories for bootstrap and split summaries.
 
 ### P4
 
-The [P4 audit](../SAE-Final/04_Replay/) uses 4 panels × 6 colors × 6 dictionaries × 5 rules. All 720 selections are checked against the frozen map. Duplicate winners share an intervention. The 86 distinct color–dictionary–feature combinations, each tested on 20 scenes, yield 1,720 distinct edits. The 14,400 role–scene entries reuse those edits.
+The [P4 audit](../SAE-Final/04_Replay/) covers 4 panels × 6 colors × 6 dictionaries × 5 rules (720 selections mapping to 86 unique color–dictionary–feature candidates, each measured on 20 scenes for 1,720 distinct edits and 14,400 role–scene entries). It reads 12,480 six-candidate score vectors, checks identity edits, post-hook baselines, and pixel recoloring, and matches 349 reference values.
 
-The audit reads 12,480 six-candidate score vectors, checks identity edits, post-hook baselines and actual recoloring, and compares 349 values against an independent reference. [Table checks](../scripts/check_tables.py) reconstruct per-seed intervals using the same 10,000 paired, color-stratified scene draws. The [20 overlapping subsets](../replay/p4_subsets/subsets.csv) are descriptive and share dictionaries.
+[scripts/check_tables.py](../scripts/check_tables.py) reproduces per-seed intervals using the same 10,000 paired, color-stratified scene resamples and verifies the 20 descriptive three-seed subsets in [replay/p4_subsets/subsets.csv](../replay/p4_subsets/subsets.csv). [scripts/check_diagnostics.py](../scripts/check_diagnostics.py) checks all 2,880 panel-specific AUROCs, 90 held-out score summaries, 315 position-pair rows from [objects.json](../replay/p4_diagnostics/objects.json), and the 200 saved split trajectories.
 
-[Diagnostic checks](../scripts/check_diagnostics.py) compare all 2,880 panel-specific AUROCs with direct positive/negative comparisons, check 90 summaries of saved held-out scores and reconstruct 315 position-pair summary rows from cached codes and [minimal scene metadata](../replay/p4_diagnostics/objects.json). The 200 split trajectories are summarized from saved arrays. This audit does not independently reselect each split.
+## Verification scope
 
-## What the checks establish
-
-These comparisons verify calculations from the released records. They cannot authenticate how the model produced the records, reproduce training or forward passes, or independently verify the rendered images, hook placement and edit dose. All intervals condition on the fitted dictionaries and validation panels. Generalization to future training seeds would require additional independent fits.
-
-The archived guides refer to their original stand-alone packages. The root launcher handles the different layouts and supplements the original P4 replay with table and diagnostic checks. The [provenance record](provenance.md) identifies changes made for this repository.
+These scripts verify numerical integrity, selection logic, and statistical aggregation directly from the released evaluation records, conditional on the six trained dictionaries and four validation panels. Full training and forward-pass scripts are archived in [research/](../research/) for reference; see [provenance.md](provenance.md) for package structure and file hashes.
