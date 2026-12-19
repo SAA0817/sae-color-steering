@@ -1,0 +1,3964 @@
+{
+  "groups": [
+    {
+      "group_id": "p4_formal_red_000",
+      "concept": "red",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_001",
+      "concept": "red",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            },
+            {
+              "color": "green",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_002",
+      "concept": "red",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "circle"
+            },
+            {
+              "color": "green",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "circle"
+            },
+            {
+              "color": "green",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_003",
+      "concept": "red",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "square"
+            },
+            {
+              "color": "purple",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "square"
+            },
+            {
+              "color": "red",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_004",
+      "concept": "red",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_005",
+      "concept": "red",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "pentagon"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_006",
+      "concept": "red",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "square"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "square"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_007",
+      "concept": "red",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "star"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "star"
+            },
+            {
+              "color": "red",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_008",
+      "concept": "red",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "triangle"
+            },
+            {
+              "color": "green",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "triangle"
+            },
+            {
+              "color": "green",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_009",
+      "concept": "red",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_000",
+      "concept": "blue",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "star"
+            },
+            {
+              "color": "orange",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "star"
+            },
+            {
+              "color": "orange",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_001",
+      "concept": "blue",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_002",
+      "concept": "blue",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_003",
+      "concept": "blue",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "circle"
+            },
+            {
+              "color": "purple",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "circle"
+            },
+            {
+              "color": "blue",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_004",
+      "concept": "blue",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_005",
+      "concept": "blue",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "pentagon"
+            },
+            {
+              "color": "red",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_006",
+      "concept": "blue",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "triangle"
+            },
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "triangle"
+            },
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_007",
+      "concept": "blue",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "circle"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "circle"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_008",
+      "concept": "blue",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "square"
+            },
+            {
+              "color": "green",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "square"
+            },
+            {
+              "color": "green",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_009",
+      "concept": "blue",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "pentagon"
+            },
+            {
+              "color": "orange",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_000",
+      "concept": "green",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "star"
+            },
+            {
+              "color": "purple",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "star"
+            },
+            {
+              "color": "purple",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_001",
+      "concept": "green",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "star"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "star"
+            },
+            {
+              "color": "green",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_002",
+      "concept": "green",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_003",
+      "concept": "green",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "circle"
+            },
+            {
+              "color": "purple",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "circle"
+            },
+            {
+              "color": "green",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_004",
+      "concept": "green",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "triangle"
+            },
+            {
+              "color": "red",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "triangle"
+            },
+            {
+              "color": "red",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_005",
+      "concept": "green",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            },
+            {
+              "color": "green",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_006",
+      "concept": "green",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            },
+            {
+              "color": "red",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "pentagon"
+            },
+            {
+              "color": "red",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_007",
+      "concept": "green",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "square"
+            },
+            {
+              "color": "yellow",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "square"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_008",
+      "concept": "green",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "circle"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "circle"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_009",
+      "concept": "green",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "hexagon"
+            },
+            {
+              "color": "green",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_000",
+      "concept": "yellow",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "star"
+            },
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "star"
+            },
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_001",
+      "concept": "yellow",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "triangle"
+            },
+            {
+              "color": "blue",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "triangle"
+            },
+            {
+              "color": "yellow",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_002",
+      "concept": "yellow",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "pentagon"
+            },
+            {
+              "color": "purple",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "pentagon"
+            },
+            {
+              "color": "purple",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_003",
+      "concept": "yellow",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "pentagon"
+            },
+            {
+              "color": "purple",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "pentagon"
+            },
+            {
+              "color": "yellow",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_004",
+      "concept": "yellow",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "star"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "star"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_005",
+      "concept": "yellow",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "triangle"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "triangle"
+            },
+            {
+              "color": "yellow",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_006",
+      "concept": "yellow",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "triangle"
+            },
+            {
+              "color": "purple",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "triangle"
+            },
+            {
+              "color": "purple",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_007",
+      "concept": "yellow",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "square"
+            },
+            {
+              "color": "green",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "square"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_008",
+      "concept": "yellow",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_009",
+      "concept": "yellow",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "square"
+            },
+            {
+              "color": "orange",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "square"
+            },
+            {
+              "color": "yellow",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_000",
+      "concept": "purple",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "square"
+            },
+            {
+              "color": "green",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "square"
+            },
+            {
+              "color": "green",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_001",
+      "concept": "purple",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "pentagon"
+            },
+            {
+              "color": "purple",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_002",
+      "concept": "purple",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "star"
+            },
+            {
+              "color": "orange",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "star"
+            },
+            {
+              "color": "orange",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_003",
+      "concept": "purple",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "square"
+            },
+            {
+              "color": "yellow",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "square"
+            },
+            {
+              "color": "purple",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_004",
+      "concept": "purple",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            },
+            {
+              "color": "yellow",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            },
+            {
+              "color": "yellow",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_005",
+      "concept": "purple",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "purple",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_006",
+      "concept": "purple",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "star"
+            },
+            {
+              "color": "green",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "star"
+            },
+            {
+              "color": "green",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_007",
+      "concept": "purple",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "triangle"
+            },
+            {
+              "color": "green",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "triangle"
+            },
+            {
+              "color": "purple",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_008",
+      "concept": "purple",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_009",
+      "concept": "purple",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "triangle"
+            },
+            {
+              "color": "orange",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "triangle"
+            },
+            {
+              "color": "purple",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_000",
+      "concept": "orange",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "pentagon"
+            },
+            {
+              "color": "purple",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "pentagon"
+            },
+            {
+              "color": "purple",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_001",
+      "concept": "orange",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_002",
+      "concept": "orange",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "triangle"
+            },
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "triangle"
+            },
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_003",
+      "concept": "orange",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "star"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "star"
+            },
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_004",
+      "concept": "orange",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "triangle"
+            },
+            {
+              "color": "blue",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "triangle"
+            },
+            {
+              "color": "blue",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_005",
+      "concept": "orange",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "triangle"
+            },
+            {
+              "color": "red",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "triangle"
+            },
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_006",
+      "concept": "orange",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "triangle"
+            },
+            {
+              "color": "purple",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "triangle"
+            },
+            {
+              "color": "purple",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_007",
+      "concept": "orange",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            },
+            {
+              "color": "green",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_008",
+      "concept": "orange",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "green",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            },
+            {
+              "color": "green",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_009",
+      "concept": "orange",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "star"
+            },
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "star"
+            },
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_010",
+      "concept": "red",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "square"
+            },
+            {
+              "color": "orange",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "square"
+            },
+            {
+              "color": "orange",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_011",
+      "concept": "red",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "star"
+            },
+            {
+              "color": "green",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "star"
+            },
+            {
+              "color": "red",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_012",
+      "concept": "red",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "triangle"
+            },
+            {
+              "color": "purple",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "triangle"
+            },
+            {
+              "color": "purple",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_013",
+      "concept": "red",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "square"
+            },
+            {
+              "color": "purple",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "square"
+            },
+            {
+              "color": "red",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_014",
+      "concept": "red",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_015",
+      "concept": "red",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "star"
+            },
+            {
+              "color": "blue",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "star"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_016",
+      "concept": "red",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_017",
+      "concept": "red",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "circle"
+            },
+            {
+              "color": "yellow",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "circle"
+            },
+            {
+              "color": "red",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_018",
+      "concept": "red",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            },
+            {
+              "color": "yellow",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "hexagon"
+            },
+            {
+              "color": "yellow",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_red_019",
+      "concept": "red",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "orange",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "red",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_010",
+      "concept": "blue",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "hexagon"
+            },
+            {
+              "color": "purple",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            },
+            {
+              "color": "purple",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_011",
+      "concept": "blue",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "pentagon"
+            },
+            {
+              "color": "green",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_012",
+      "concept": "blue",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "star"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "star"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_013",
+      "concept": "blue",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "square"
+            },
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "square"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_014",
+      "concept": "blue",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "star"
+            },
+            {
+              "color": "green",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "star"
+            },
+            {
+              "color": "green",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_015",
+      "concept": "blue",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "red",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_016",
+      "concept": "blue",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "square"
+            },
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "square"
+            },
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_017",
+      "concept": "blue",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "square"
+            },
+            {
+              "color": "yellow",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "square"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_018",
+      "concept": "blue",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_blue_019",
+      "concept": "blue",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "orange",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_010",
+      "concept": "green",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "hexagon"
+            },
+            {
+              "color": "yellow",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "hexagon"
+            },
+            {
+              "color": "yellow",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_011",
+      "concept": "green",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "square"
+            },
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "square"
+            },
+            {
+              "color": "green",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_012",
+      "concept": "green",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_013",
+      "concept": "green",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "green",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_014",
+      "concept": "green",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "triangle"
+            },
+            {
+              "color": "red",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "triangle"
+            },
+            {
+              "color": "red",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_015",
+      "concept": "green",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            },
+            {
+              "color": "green",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_016",
+      "concept": "green",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "hexagon"
+            },
+            {
+              "color": "red",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_017",
+      "concept": "green",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "circle"
+            },
+            {
+              "color": "yellow",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "circle"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_018",
+      "concept": "green",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "triangle"
+            },
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "triangle"
+            },
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_green_019",
+      "concept": "green",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "orange",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_010",
+      "concept": "yellow",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "hexagon"
+            },
+            {
+              "color": "purple",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "purple",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_011",
+      "concept": "yellow",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            },
+            {
+              "color": "yellow",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_012",
+      "concept": "yellow",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "square"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_013",
+      "concept": "yellow",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "pentagon"
+            },
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "pentagon"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_014",
+      "concept": "yellow",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_015",
+      "concept": "yellow",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "pentagon"
+            },
+            {
+              "color": "red",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "pentagon"
+            },
+            {
+              "color": "yellow",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_016",
+      "concept": "yellow",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "triangle"
+            },
+            {
+              "color": "orange",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "triangle"
+            },
+            {
+              "color": "orange",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_017",
+      "concept": "yellow",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "circle"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "circle"
+            },
+            {
+              "color": "yellow",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_018",
+      "concept": "yellow",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "square"
+            },
+            {
+              "color": "blue",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "blue",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_yellow_019",
+      "concept": "yellow",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "star"
+            },
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "star"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_010",
+      "concept": "purple",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "circle"
+            },
+            {
+              "color": "yellow",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "circle"
+            },
+            {
+              "color": "yellow",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_011",
+      "concept": "purple",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "star"
+            },
+            {
+              "color": "blue",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "star"
+            },
+            {
+              "color": "purple",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_012",
+      "concept": "purple",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "star"
+            },
+            {
+              "color": "red",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "star"
+            },
+            {
+              "color": "red",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_013",
+      "concept": "purple",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "square"
+            },
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "square"
+            },
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_014",
+      "concept": "purple",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "circle"
+            },
+            {
+              "color": "blue",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "circle"
+            },
+            {
+              "color": "blue",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_015",
+      "concept": "purple",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "square"
+            },
+            {
+              "color": "red",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "square"
+            },
+            {
+              "color": "purple",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_016",
+      "concept": "purple",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "triangle"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "triangle"
+            },
+            {
+              "color": "red",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_017",
+      "concept": "purple",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "pentagon"
+            },
+            {
+              "color": "green",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "pentagon"
+            },
+            {
+              "color": "purple",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_018",
+      "concept": "purple",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "hexagon"
+            },
+            {
+              "color": "blue",
+              "shape": "star"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_purple_019",
+      "concept": "purple",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            },
+            {
+              "color": "orange",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "pentagon"
+            },
+            {
+              "color": "purple",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_010",
+      "concept": "orange",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "pentagon"
+            },
+            {
+              "color": "blue",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_011",
+      "concept": "orange",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "star"
+            },
+            {
+              "color": "blue",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "star"
+            },
+            {
+              "color": "orange",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_012",
+      "concept": "orange",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "green",
+              "shape": "circle"
+            },
+            {
+              "color": "red",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "circle"
+            },
+            {
+              "color": "red",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_013",
+      "concept": "orange",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "triangle"
+            },
+            {
+              "color": "yellow",
+              "shape": "circle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "triangle"
+            },
+            {
+              "color": "orange",
+              "shape": "circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_014",
+      "concept": "orange",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "purple",
+              "shape": "square"
+            },
+            {
+              "color": "green",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "square"
+            },
+            {
+              "color": "green",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_015",
+      "concept": "orange",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "red",
+              "shape": "pentagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "square"
+            },
+            {
+              "color": "orange",
+              "shape": "pentagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_016",
+      "concept": "orange",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "blue",
+              "shape": "triangle"
+            },
+            {
+              "color": "red",
+              "shape": "square"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "triangle"
+            },
+            {
+              "color": "red",
+              "shape": "square"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_017",
+      "concept": "orange",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "circle"
+            },
+            {
+              "color": "green",
+              "shape": "hexagon"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "circle"
+            },
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_018",
+      "concept": "orange",
+      "edited_side": 0,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "yellow",
+              "shape": "hexagon"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "orange",
+              "shape": "hexagon"
+            },
+            {
+              "color": "green",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "p4_formal_orange_019",
+      "concept": "orange",
+      "edited_side": 1,
+      "scenes": [
+        {
+          "variant": "base",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "square"
+            },
+            {
+              "color": "purple",
+              "shape": "triangle"
+            }
+          ]
+        },
+        {
+          "variant": "target_recolor",
+          "objects": [
+            {
+              "color": "red",
+              "shape": "square"
+            },
+            {
+              "color": "orange",
+              "shape": "triangle"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

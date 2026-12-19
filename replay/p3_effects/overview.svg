@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="270" viewBox="0 0 560 270">
+<rect width="560" height="270" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#183b43">
+<text x="24" y="22">Across-validation-panel intervention gap W</text>
+<text x="48" y="56">A</text>
+<line x1="257.307" x2="299.139" y1="52" y2="52" stroke="#4a5960" stroke-width="2"/>
+<circle cx="277.697" cy="52" r="4" fill="#4a5960"/>
+<text x="48" y="88">B</text>
+<line x1="130.198" x2="141.068" y1="84" y2="84" stroke="#4a5960" stroke-width="2"/>
+<circle cx="135.690" cy="84" r="4" fill="#4a5960"/>
+<text x="48" y="120">C</text>
+<line x1="137.239" x2="152.791" y1="116" y2="116" stroke="#087f8c" stroke-width="2"/>
+<circle cx="144.864" cy="116" r="4" fill="#087f8c"/>
+<text x="48" y="152">D</text>
+<line x1="258.524" x2="302.264" y1="148" y2="148" stroke="#4a5960" stroke-width="2"/>
+<circle cx="280.047" cy="148" r="4" fill="#4a5960"/>
+<text x="48" y="184">E</text>
+<line x1="392.822" x2="455.217" y1="180" y2="180" stroke="#4a5960" stroke-width="2"/>
+<circle cx="423.349" cy="180" r="4" fill="#4a5960"/>
+<line x1="90" x2="510" y1="215" y2="215" stroke="#789"/>
+<text x="90.000" y="233" text-anchor="middle">0.000</text>
+<text x="195.000" y="233" text-anchor="middle">0.041</text>
+<text x="300.000" y="233" text-anchor="middle">0.081</text>
+<text x="405.000" y="233" text-anchor="middle">0.122</text>
+<text x="510.000" y="233" text-anchor="middle">0.163</text>
+<text x="300" y="254" text-anchor="middle">Six-choice log margin, 97.5% scene intervals</text>
+</g></svg>

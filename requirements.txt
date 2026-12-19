@@ -1,0 +1,2 @@
+# Offline verification and the included unit tests only.
+numpy>=1.24

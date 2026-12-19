@@ -1,0 +1,6 @@
+# Preserve the bytes covered by the original cross-platform manifests.
+* -text
+*.pdf binary
+*.docx binary
+*.png binary
+*.npz binary

@@ -1,0 +1,14 @@
+{
+  "files": {
+    "README_zh.md": "b9b1509a25cb63024befec2f39f878382fcf646b86a98d2e95852fb0161eb704",
+    "candidates.csv": "abfef2fcebf691bf93b830ada25274459279307a3bad2561d97ad46fb4db9fea",
+    "conditions.csv": "7ed5694cd323582cf4b860eeb80ebc7c2baf0cd35c973ae48ad431b8fad99585",
+    "expected.json": "2230eb2efea5db15088d81fa40377fdcdb7e89f46c9d88ccd7494ee886e142e2",
+    "overview.svg": "f60a203bfa9f61c1003d8a9c8be906a3b7e528f870607912e627a7e9af8f1d91",
+    "ranking.json": "5d5e13199d389270f22a8cbb92d64c99cb35b8814292672c6d09151e444f9403",
+    "recalculate.py": "dba804f13959a30810cde92b46944eb1a58bb7a06830924d7a2b1db62bd11b1f",
+    "summary_en.md": "5519572097c1ab58e9ba700035cba6bd5405bdeed93b6fef1b58833e7bbb2d4f",
+    "summary_zh.md": "8cc3a7d4040d7ef70819876e7bfdddb05c4214a42d16a3714fdaf3d797fda274"
+  },
+  "schema": "sae-p3-offline-v1"
+}

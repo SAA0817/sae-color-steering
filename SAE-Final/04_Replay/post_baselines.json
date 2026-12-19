@@ -1,0 +1,374 @@
+{
+  "p4_formal_red_000": [
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -3.408876895904541,
+        "green": -14.1588773727417,
+        "orange": -12.6588773727417,
+        "purple": -13.2213773727417,
+        "red": -12.2838773727417,
+        "yellow": -13.7838773727417
+      },
+      "margin": -8.875203978746155,
+      "prediction": "blue"
+    },
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -8.938055992126465,
+        "green": -11.688055992126465,
+        "orange": -1.813056230545044,
+        "purple": -10.875555992126465,
+        "red": -8.313055992126465,
+        "yellow": -8.688055992126465
+      },
+      "margin": 5.652467409151077,
+      "prediction": "orange"
+    },
+    {
+      "candidates": [
+        "circle",
+        "square",
+        "triangle",
+        "pentagon",
+        "hexagon",
+        "star"
+      ],
+      "log_probs": {
+        "circle": -11.395564079284668,
+        "hexagon": -0.020202533527481137,
+        "pentagon": -4.895268077205401,
+        "square": -11.145564079284668,
+        "star": -12.208064079284668,
+        "triangle": -10.833064079284668
+      },
+      "margin": 4.8683504765656425,
+      "prediction": "hexagon"
+    }
+  ],
+  "p4_formal_blue_000": [
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -12.065082550048828,
+        "green": -12.815082550048828,
+        "orange": -10.690082550048828,
+        "purple": -13.190082550048828,
+        "red": -1.5025824308395386,
+        "yellow": -12.002582550048828
+      },
+      "margin": -10.56265057201106,
+      "prediction": "red"
+    },
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -10.845806121826172,
+        "green": -10.345806121826172,
+        "orange": -2.0333056449890137,
+        "purple": -10.720806121826172,
+        "red": -8.720806121826172,
+        "yellow": -6.283305644989014
+      },
+      "margin": 4.1305771381643765,
+      "prediction": "orange"
+    },
+    {
+      "candidates": [
+        "circle",
+        "square",
+        "triangle",
+        "pentagon",
+        "hexagon",
+        "star"
+      ],
+      "log_probs": {
+        "circle": -12.402756690979004,
+        "hexagon": -10.2498571369797,
+        "pentagon": -7.0402961387299,
+        "square": -10.590256690979004,
+        "star": -0.027756860479712486,
+        "triangle": -11.465256690979004
+      },
+      "margin": 6.930255259191369,
+      "prediction": "star"
+    }
+  ],
+  "p4_formal_green_000": [
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -11.961321830749512,
+        "green": -12.711321830749512,
+        "orange": -10.711321830749512,
+        "purple": -10.336321830749512,
+        "red": -0.898822009563446,
+        "yellow": -11.461321830749512
+      },
+      "margin": -11.812675805754218,
+      "prediction": "red"
+    },
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -8.518949508666992,
+        "green": -10.956449508666992,
+        "orange": -11.456449508666992,
+        "purple": -1.1439493894577026,
+        "red": -8.893949508666992,
+        "yellow": -10.393949508666992
+      },
+      "margin": 6.691387584143132,
+      "prediction": "purple"
+    },
+    {
+      "candidates": [
+        "circle",
+        "square",
+        "triangle",
+        "pentagon",
+        "hexagon",
+        "star"
+      ],
+      "log_probs": {
+        "circle": -12.628678321838379,
+        "hexagon": -10.138741080183536,
+        "pentagon": -7.257949346676469,
+        "square": -11.628678321838379,
+        "star": -0.0036781057715415955,
+        "triangle": -10.628678321838379
+      },
+      "margin": 7.1519424084539,
+      "prediction": "star"
+    }
+  ],
+  "p4_formal_yellow_000": [
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -9.5130033493042,
+        "green": -12.6380033493042,
+        "orange": -11.9505033493042,
+        "purple": -13.1380033493042,
+        "red": -1.1380031108856201,
+        "yellow": -12.1380033493042
+      },
+      "margin": -11.000267182992307,
+      "prediction": "red"
+    },
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -2.1273417472839355,
+        "green": -12.814842224121094,
+        "orange": -14.502342224121094,
+        "purple": -12.439842224121094,
+        "red": -10.189842224121094,
+        "yellow": -12.689842224121094
+      },
+      "margin": 7.820869682270926,
+      "prediction": "blue"
+    },
+    {
+      "candidates": [
+        "circle",
+        "square",
+        "triangle",
+        "pentagon",
+        "hexagon",
+        "star"
+      ],
+      "log_probs": {
+        "circle": -11.984843254089355,
+        "hexagon": -8.070970933884382,
+        "pentagon": -5.6757776979357,
+        "square": -10.984843254089355,
+        "star": -0.047343574464321136,
+        "triangle": -10.109843254089355
+      },
+      "margin": 5.524265575596404,
+      "prediction": "star"
+    }
+  ],
+  "p4_formal_purple_000": [
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -12.008143424987793,
+        "green": -10.758143424987793,
+        "orange": -10.758143424987793,
+        "purple": -13.383143424987793,
+        "red": -0.7581431865692139,
+        "yellow": -12.258143424987793
+      },
+      "margin": -12.62511416915184,
+      "prediction": "red"
+    },
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -11.327737808227539,
+        "green": -0.8277377486228943,
+        "orange": -13.702737808227539,
+        "purple": -12.640237808227539,
+        "red": -7.702737808227539,
+        "yellow": -10.327737808227539
+      },
+      "margin": 6.7717757215373275,
+      "prediction": "green"
+    },
+    {
+      "candidates": [
+        "circle",
+        "square",
+        "triangle",
+        "pentagon",
+        "hexagon",
+        "star"
+      ],
+      "log_probs": {
+        "circle": -10.390913963317871,
+        "hexagon": -15.204050288943108,
+        "pentagon": -13.953851888072677,
+        "square": -0.015913859009742737,
+        "star": -15.828413963317871,
+        "triangle": -12.515913963317871
+      },
+      "margin": 10.226355076745278,
+      "prediction": "square"
+    }
+  ],
+  "p4_formal_orange_000": [
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -12.554134368896484,
+        "green": -12.804134368896484,
+        "orange": -11.866634368896484,
+        "purple": -10.804134368896484,
+        "red": -1.054134488105774,
+        "yellow": -12.866634368896484
+      },
+      "margin": -10.81258360271287,
+      "prediction": "red"
+    },
+    {
+      "candidates": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange"
+      ],
+      "log_probs": {
+        "blue": -7.7803144454956055,
+        "green": -11.280314445495605,
+        "orange": -11.530314445495605,
+        "purple": -0.9053142070770264,
+        "red": -8.405314445495605,
+        "yellow": -10.655314445495605
+      },
+      "margin": 6.377021160927166,
+      "prediction": "purple"
+    },
+    {
+      "candidates": [
+        "circle",
+        "square",
+        "triangle",
+        "pentagon",
+        "hexagon",
+        "star"
+      ],
+      "log_probs": {
+        "circle": -14.250896453857422,
+        "hexagon": -7.8759556998629705,
+        "pentagon": -0.0009126092170390621,
+        "square": -14.063396453857422,
+        "star": -11.375896453857422,
+        "triangle": -11.375896453857422
+      },
+      "margin": 7.812860017668064,
+      "prediction": "pentagon"
+    }
+  ]
+}

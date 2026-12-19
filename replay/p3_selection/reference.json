@@ -1,0 +1,8192 @@
+{
+  "roles": [
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "red",
+      "method": "A",
+      "feature": 3350
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "red",
+      "method": "B",
+      "feature": 3350
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "red",
+      "method": "C",
+      "feature": 3350
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "red",
+      "method": "D",
+      "feature": 3350
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "red",
+      "method": "E",
+      "feature": 3350
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "blue",
+      "method": "A",
+      "feature": 754
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "blue",
+      "method": "B",
+      "feature": 754
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "blue",
+      "method": "C",
+      "feature": 754
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "blue",
+      "method": "D",
+      "feature": 754
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "blue",
+      "method": "E",
+      "feature": 754
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "green",
+      "method": "A",
+      "feature": 2932
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "green",
+      "method": "B",
+      "feature": 2932
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "green",
+      "method": "C",
+      "feature": 2932
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "green",
+      "method": "D",
+      "feature": 2932
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "green",
+      "method": "E",
+      "feature": 2932
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "yellow",
+      "method": "A",
+      "feature": 17
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "yellow",
+      "method": "B",
+      "feature": 17
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "yellow",
+      "method": "C",
+      "feature": 17
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "yellow",
+      "method": "D",
+      "feature": 17
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "yellow",
+      "method": "E",
+      "feature": 132
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "purple",
+      "method": "A",
+      "feature": 1572
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "purple",
+      "method": "B",
+      "feature": 1572
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "purple",
+      "method": "C",
+      "feature": 1572
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "purple",
+      "method": "D",
+      "feature": 1572
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "purple",
+      "method": "E",
+      "feature": 1572
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "orange",
+      "method": "A",
+      "feature": 1465
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "orange",
+      "method": "B",
+      "feature": 1465
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "orange",
+      "method": "C",
+      "feature": 1465
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "orange",
+      "method": "D",
+      "feature": 1465
+    },
+    {
+      "panel": "V1",
+      "seed": 1,
+      "color": "orange",
+      "method": "E",
+      "feature": 1924
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "red",
+      "method": "A",
+      "feature": 3364
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "red",
+      "method": "B",
+      "feature": 719
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "red",
+      "method": "C",
+      "feature": 719
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "red",
+      "method": "D",
+      "feature": 719
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "red",
+      "method": "E",
+      "feature": 3364
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "blue",
+      "method": "A",
+      "feature": 2193
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "blue",
+      "method": "B",
+      "feature": 2193
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "blue",
+      "method": "C",
+      "feature": 2193
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "blue",
+      "method": "D",
+      "feature": 2193
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "blue",
+      "method": "E",
+      "feature": 2193
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "green",
+      "method": "A",
+      "feature": 3887
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "green",
+      "method": "B",
+      "feature": 3887
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "green",
+      "method": "C",
+      "feature": 3887
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "green",
+      "method": "D",
+      "feature": 3887
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "green",
+      "method": "E",
+      "feature": 3887
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "yellow",
+      "method": "A",
+      "feature": 3678
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "yellow",
+      "method": "B",
+      "feature": 3678
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "yellow",
+      "method": "C",
+      "feature": 3678
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "yellow",
+      "method": "D",
+      "feature": 3678
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "yellow",
+      "method": "E",
+      "feature": 3678
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "purple",
+      "method": "A",
+      "feature": 3047
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "purple",
+      "method": "B",
+      "feature": 3047
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "purple",
+      "method": "C",
+      "feature": 3047
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "purple",
+      "method": "D",
+      "feature": 3047
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "purple",
+      "method": "E",
+      "feature": 3047
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "orange",
+      "method": "A",
+      "feature": 2153
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "orange",
+      "method": "B",
+      "feature": 2153
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "orange",
+      "method": "C",
+      "feature": 2153
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "orange",
+      "method": "D",
+      "feature": 2153
+    },
+    {
+      "panel": "V1",
+      "seed": 2,
+      "color": "orange",
+      "method": "E",
+      "feature": 2153
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "red",
+      "method": "A",
+      "feature": 1211
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "red",
+      "method": "B",
+      "feature": 472
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "red",
+      "method": "C",
+      "feature": 472
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "red",
+      "method": "D",
+      "feature": 472
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "red",
+      "method": "E",
+      "feature": 1211
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "blue",
+      "method": "A",
+      "feature": 363
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "blue",
+      "method": "B",
+      "feature": 363
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "blue",
+      "method": "C",
+      "feature": 363
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "blue",
+      "method": "D",
+      "feature": 363
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "blue",
+      "method": "E",
+      "feature": 363
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "green",
+      "method": "A",
+      "feature": 2904
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "green",
+      "method": "B",
+      "feature": 2904
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "green",
+      "method": "C",
+      "feature": 2782
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "green",
+      "method": "D",
+      "feature": 3938
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "green",
+      "method": "E",
+      "feature": 2782
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "yellow",
+      "method": "A",
+      "feature": 3086
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "yellow",
+      "method": "B",
+      "feature": 3086
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "yellow",
+      "method": "C",
+      "feature": 2260
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "yellow",
+      "method": "D",
+      "feature": 3086
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "yellow",
+      "method": "E",
+      "feature": 2260
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "purple",
+      "method": "A",
+      "feature": 3266
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "purple",
+      "method": "B",
+      "feature": 3266
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "purple",
+      "method": "C",
+      "feature": 3266
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "purple",
+      "method": "D",
+      "feature": 1974
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "purple",
+      "method": "E",
+      "feature": 3266
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "orange",
+      "method": "A",
+      "feature": 755
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "orange",
+      "method": "B",
+      "feature": 755
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "orange",
+      "method": "C",
+      "feature": 945
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "orange",
+      "method": "D",
+      "feature": 1169
+    },
+    {
+      "panel": "V1",
+      "seed": 3,
+      "color": "orange",
+      "method": "E",
+      "feature": 3631
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "red",
+      "method": "A",
+      "feature": 3350
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "red",
+      "method": "B",
+      "feature": 3350
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "red",
+      "method": "C",
+      "feature": 3350
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "red",
+      "method": "D",
+      "feature": 3350
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "red",
+      "method": "E",
+      "feature": 3350
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "blue",
+      "method": "A",
+      "feature": 754
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "blue",
+      "method": "B",
+      "feature": 754
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "blue",
+      "method": "C",
+      "feature": 754
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "blue",
+      "method": "D",
+      "feature": 1494
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "blue",
+      "method": "E",
+      "feature": 1413
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "green",
+      "method": "A",
+      "feature": 2932
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "green",
+      "method": "B",
+      "feature": 2932
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "green",
+      "method": "C",
+      "feature": 2932
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "green",
+      "method": "D",
+      "feature": 2932
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "green",
+      "method": "E",
+      "feature": 2932
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "yellow",
+      "method": "A",
+      "feature": 132
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "yellow",
+      "method": "B",
+      "feature": 17
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "yellow",
+      "method": "C",
+      "feature": 17
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "yellow",
+      "method": "D",
+      "feature": 17
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "yellow",
+      "method": "E",
+      "feature": 132
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "purple",
+      "method": "A",
+      "feature": 1572
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "purple",
+      "method": "B",
+      "feature": 1572
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "purple",
+      "method": "C",
+      "feature": 1572
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "purple",
+      "method": "D",
+      "feature": 1572
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "purple",
+      "method": "E",
+      "feature": 1572
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "orange",
+      "method": "A",
+      "feature": 1465
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "orange",
+      "method": "B",
+      "feature": 1465
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "orange",
+      "method": "C",
+      "feature": 1465
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "orange",
+      "method": "D",
+      "feature": 1465
+    },
+    {
+      "panel": "V2",
+      "seed": 1,
+      "color": "orange",
+      "method": "E",
+      "feature": 1924
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "red",
+      "method": "A",
+      "feature": 3364
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "red",
+      "method": "B",
+      "feature": 719
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "red",
+      "method": "C",
+      "feature": 719
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "red",
+      "method": "D",
+      "feature": 719
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "red",
+      "method": "E",
+      "feature": 3364
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "blue",
+      "method": "A",
+      "feature": 2193
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "blue",
+      "method": "B",
+      "feature": 2193
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "blue",
+      "method": "C",
+      "feature": 2193
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "blue",
+      "method": "D",
+      "feature": 2193
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "blue",
+      "method": "E",
+      "feature": 2193
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "green",
+      "method": "A",
+      "feature": 3887
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "green",
+      "method": "B",
+      "feature": 3887
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "green",
+      "method": "C",
+      "feature": 3887
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "green",
+      "method": "D",
+      "feature": 3887
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "green",
+      "method": "E",
+      "feature": 3887
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "yellow",
+      "method": "A",
+      "feature": 3678
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "yellow",
+      "method": "B",
+      "feature": 3678
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "yellow",
+      "method": "C",
+      "feature": 3678
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "yellow",
+      "method": "D",
+      "feature": 3678
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "yellow",
+      "method": "E",
+      "feature": 3678
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "purple",
+      "method": "A",
+      "feature": 3047
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "purple",
+      "method": "B",
+      "feature": 3047
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "purple",
+      "method": "C",
+      "feature": 3047
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "purple",
+      "method": "D",
+      "feature": 3047
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "purple",
+      "method": "E",
+      "feature": 3047
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "orange",
+      "method": "A",
+      "feature": 2153
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "orange",
+      "method": "B",
+      "feature": 2153
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "orange",
+      "method": "C",
+      "feature": 2153
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "orange",
+      "method": "D",
+      "feature": 2153
+    },
+    {
+      "panel": "V2",
+      "seed": 2,
+      "color": "orange",
+      "method": "E",
+      "feature": 2153
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "red",
+      "method": "A",
+      "feature": 1211
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "red",
+      "method": "B",
+      "feature": 472
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "red",
+      "method": "C",
+      "feature": 472
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "red",
+      "method": "D",
+      "feature": 472
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "red",
+      "method": "E",
+      "feature": 3238
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "blue",
+      "method": "A",
+      "feature": 363
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "blue",
+      "method": "B",
+      "feature": 363
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "blue",
+      "method": "C",
+      "feature": 363
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "blue",
+      "method": "D",
+      "feature": 363
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "blue",
+      "method": "E",
+      "feature": 363
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "green",
+      "method": "A",
+      "feature": 2782
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "green",
+      "method": "B",
+      "feature": 2782
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "green",
+      "method": "C",
+      "feature": 2782
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "green",
+      "method": "D",
+      "feature": 3938
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "green",
+      "method": "E",
+      "feature": 2782
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "yellow",
+      "method": "A",
+      "feature": 3086
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "yellow",
+      "method": "B",
+      "feature": 3086
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "yellow",
+      "method": "C",
+      "feature": 2260
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "yellow",
+      "method": "D",
+      "feature": 3086
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "yellow",
+      "method": "E",
+      "feature": 3078
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "purple",
+      "method": "A",
+      "feature": 3266
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "purple",
+      "method": "B",
+      "feature": 3266
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "purple",
+      "method": "C",
+      "feature": 3266
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "purple",
+      "method": "D",
+      "feature": 1974
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "purple",
+      "method": "E",
+      "feature": 3266
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "orange",
+      "method": "A",
+      "feature": 945
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "orange",
+      "method": "B",
+      "feature": 945
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "orange",
+      "method": "C",
+      "feature": 934
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "orange",
+      "method": "D",
+      "feature": 1081
+    },
+    {
+      "panel": "V2",
+      "seed": 3,
+      "color": "orange",
+      "method": "E",
+      "feature": 3631
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "red",
+      "method": "A",
+      "feature": 3892
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "red",
+      "method": "B",
+      "feature": 3892
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "red",
+      "method": "C",
+      "feature": 3892
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "red",
+      "method": "D",
+      "feature": 2948
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "red",
+      "method": "E",
+      "feature": 3892
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "blue",
+      "method": "A",
+      "feature": 754
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "blue",
+      "method": "B",
+      "feature": 754
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "blue",
+      "method": "C",
+      "feature": 754
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "blue",
+      "method": "D",
+      "feature": 754
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "blue",
+      "method": "E",
+      "feature": 754
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "green",
+      "method": "A",
+      "feature": 2932
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "green",
+      "method": "B",
+      "feature": 2932
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "green",
+      "method": "C",
+      "feature": 2932
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "green",
+      "method": "D",
+      "feature": 2932
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "green",
+      "method": "E",
+      "feature": 1054
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "yellow",
+      "method": "A",
+      "feature": 17
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "yellow",
+      "method": "B",
+      "feature": 17
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "yellow",
+      "method": "C",
+      "feature": 17
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "yellow",
+      "method": "D",
+      "feature": 17
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "yellow",
+      "method": "E",
+      "feature": 17
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "purple",
+      "method": "A",
+      "feature": 1572
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "purple",
+      "method": "B",
+      "feature": 1572
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "purple",
+      "method": "C",
+      "feature": 1572
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "purple",
+      "method": "D",
+      "feature": 1572
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "purple",
+      "method": "E",
+      "feature": 1572
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "orange",
+      "method": "A",
+      "feature": 1465
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "orange",
+      "method": "B",
+      "feature": 1465
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "orange",
+      "method": "C",
+      "feature": 1465
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "orange",
+      "method": "D",
+      "feature": 1465
+    },
+    {
+      "panel": "V3",
+      "seed": 1,
+      "color": "orange",
+      "method": "E",
+      "feature": 1924
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "red",
+      "method": "A",
+      "feature": 3364
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "red",
+      "method": "B",
+      "feature": 719
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "red",
+      "method": "C",
+      "feature": 719
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "red",
+      "method": "D",
+      "feature": 719
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "red",
+      "method": "E",
+      "feature": 3364
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "blue",
+      "method": "A",
+      "feature": 2193
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "blue",
+      "method": "B",
+      "feature": 2193
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "blue",
+      "method": "C",
+      "feature": 2193
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "blue",
+      "method": "D",
+      "feature": 2193
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "blue",
+      "method": "E",
+      "feature": 2193
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "green",
+      "method": "A",
+      "feature": 3887
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "green",
+      "method": "B",
+      "feature": 3887
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "green",
+      "method": "C",
+      "feature": 3887
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "green",
+      "method": "D",
+      "feature": 3887
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "green",
+      "method": "E",
+      "feature": 3887
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "yellow",
+      "method": "A",
+      "feature": 3678
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "yellow",
+      "method": "B",
+      "feature": 3678
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "yellow",
+      "method": "C",
+      "feature": 3678
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "yellow",
+      "method": "D",
+      "feature": 3678
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "yellow",
+      "method": "E",
+      "feature": 3678
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "purple",
+      "method": "A",
+      "feature": 3047
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "purple",
+      "method": "B",
+      "feature": 3047
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "purple",
+      "method": "C",
+      "feature": 3047
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "purple",
+      "method": "D",
+      "feature": 3047
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "purple",
+      "method": "E",
+      "feature": 3047
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "orange",
+      "method": "A",
+      "feature": 2153
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "orange",
+      "method": "B",
+      "feature": 2153
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "orange",
+      "method": "C",
+      "feature": 2153
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "orange",
+      "method": "D",
+      "feature": 2153
+    },
+    {
+      "panel": "V3",
+      "seed": 2,
+      "color": "orange",
+      "method": "E",
+      "feature": 2153
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "red",
+      "method": "A",
+      "feature": 3238
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "red",
+      "method": "B",
+      "feature": 472
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "red",
+      "method": "C",
+      "feature": 472
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "red",
+      "method": "D",
+      "feature": 472
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "red",
+      "method": "E",
+      "feature": 3238
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "blue",
+      "method": "A",
+      "feature": 363
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "blue",
+      "method": "B",
+      "feature": 363
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "blue",
+      "method": "C",
+      "feature": 363
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "blue",
+      "method": "D",
+      "feature": 363
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "blue",
+      "method": "E",
+      "feature": 363
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "green",
+      "method": "A",
+      "feature": 2904
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "green",
+      "method": "B",
+      "feature": 2904
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "green",
+      "method": "C",
+      "feature": 2782
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "green",
+      "method": "D",
+      "feature": 3938
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "green",
+      "method": "E",
+      "feature": 2904
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "yellow",
+      "method": "A",
+      "feature": 3086
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "yellow",
+      "method": "B",
+      "feature": 3086
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "yellow",
+      "method": "C",
+      "feature": 2260
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "yellow",
+      "method": "D",
+      "feature": 3086
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "yellow",
+      "method": "E",
+      "feature": 3086
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "purple",
+      "method": "A",
+      "feature": 3266
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "purple",
+      "method": "B",
+      "feature": 3266
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "purple",
+      "method": "C",
+      "feature": 3266
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "purple",
+      "method": "D",
+      "feature": 3266
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "purple",
+      "method": "E",
+      "feature": 3266
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "orange",
+      "method": "A",
+      "feature": 3631
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "orange",
+      "method": "B",
+      "feature": 3631
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "orange",
+      "method": "C",
+      "feature": 945
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "orange",
+      "method": "D",
+      "feature": 1081
+    },
+    {
+      "panel": "V3",
+      "seed": 3,
+      "color": "orange",
+      "method": "E",
+      "feature": 945
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "red",
+      "method": "A",
+      "feature": 3350
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "red",
+      "method": "B",
+      "feature": 3892
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "red",
+      "method": "C",
+      "feature": 3892
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "red",
+      "method": "D",
+      "feature": 3892
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "red",
+      "method": "E",
+      "feature": 3350
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "blue",
+      "method": "A",
+      "feature": 1413
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "blue",
+      "method": "B",
+      "feature": 754
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "blue",
+      "method": "C",
+      "feature": 754
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "blue",
+      "method": "D",
+      "feature": 754
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "blue",
+      "method": "E",
+      "feature": 1413
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "green",
+      "method": "A",
+      "feature": 2932
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "green",
+      "method": "B",
+      "feature": 2932
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "green",
+      "method": "C",
+      "feature": 2932
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "green",
+      "method": "D",
+      "feature": 2932
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "green",
+      "method": "E",
+      "feature": 1366
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "yellow",
+      "method": "A",
+      "feature": 132
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "yellow",
+      "method": "B",
+      "feature": 17
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "yellow",
+      "method": "C",
+      "feature": 17
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "yellow",
+      "method": "D",
+      "feature": 17
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "yellow",
+      "method": "E",
+      "feature": 132
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "purple",
+      "method": "A",
+      "feature": 1572
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "purple",
+      "method": "B",
+      "feature": 1572
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "purple",
+      "method": "C",
+      "feature": 1572
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "purple",
+      "method": "D",
+      "feature": 1572
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "purple",
+      "method": "E",
+      "feature": 1572
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "orange",
+      "method": "A",
+      "feature": 1465
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "orange",
+      "method": "B",
+      "feature": 1465
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "orange",
+      "method": "C",
+      "feature": 1465
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "orange",
+      "method": "D",
+      "feature": 1465
+    },
+    {
+      "panel": "V4",
+      "seed": 1,
+      "color": "orange",
+      "method": "E",
+      "feature": 1454
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "red",
+      "method": "A",
+      "feature": 3364
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "red",
+      "method": "B",
+      "feature": 719
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "red",
+      "method": "C",
+      "feature": 719
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "red",
+      "method": "D",
+      "feature": 719
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "red",
+      "method": "E",
+      "feature": 3364
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "blue",
+      "method": "A",
+      "feature": 2193
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "blue",
+      "method": "B",
+      "feature": 2193
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "blue",
+      "method": "C",
+      "feature": 2193
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "blue",
+      "method": "D",
+      "feature": 2193
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "blue",
+      "method": "E",
+      "feature": 2193
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "green",
+      "method": "A",
+      "feature": 3887
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "green",
+      "method": "B",
+      "feature": 3887
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "green",
+      "method": "C",
+      "feature": 3887
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "green",
+      "method": "D",
+      "feature": 3887
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "green",
+      "method": "E",
+      "feature": 3887
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "yellow",
+      "method": "A",
+      "feature": 3678
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "yellow",
+      "method": "B",
+      "feature": 3678
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "yellow",
+      "method": "C",
+      "feature": 3678
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "yellow",
+      "method": "D",
+      "feature": 3678
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "yellow",
+      "method": "E",
+      "feature": 3678
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "purple",
+      "method": "A",
+      "feature": 3047
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "purple",
+      "method": "B",
+      "feature": 3047
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "purple",
+      "method": "C",
+      "feature": 3047
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "purple",
+      "method": "D",
+      "feature": 3047
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "purple",
+      "method": "E",
+      "feature": 3047
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "orange",
+      "method": "A",
+      "feature": 2153
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "orange",
+      "method": "B",
+      "feature": 2153
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "orange",
+      "method": "C",
+      "feature": 2153
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "orange",
+      "method": "D",
+      "feature": 2153
+    },
+    {
+      "panel": "V4",
+      "seed": 2,
+      "color": "orange",
+      "method": "E",
+      "feature": 2153
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "red",
+      "method": "A",
+      "feature": 3238
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "red",
+      "method": "B",
+      "feature": 472
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "red",
+      "method": "C",
+      "feature": 472
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "red",
+      "method": "D",
+      "feature": 472
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "red",
+      "method": "E",
+      "feature": 3238
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "blue",
+      "method": "A",
+      "feature": 363
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "blue",
+      "method": "B",
+      "feature": 363
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "blue",
+      "method": "C",
+      "feature": 363
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "blue",
+      "method": "D",
+      "feature": 363
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "blue",
+      "method": "E",
+      "feature": 363
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "green",
+      "method": "A",
+      "feature": 2904
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "green",
+      "method": "B",
+      "feature": 2904
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "green",
+      "method": "C",
+      "feature": 2782
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "green",
+      "method": "D",
+      "feature": 3938
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "green",
+      "method": "E",
+      "feature": 2782
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "yellow",
+      "method": "A",
+      "feature": 3086
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "yellow",
+      "method": "B",
+      "feature": 3086
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "yellow",
+      "method": "C",
+      "feature": 2260
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "yellow",
+      "method": "D",
+      "feature": 3086
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "yellow",
+      "method": "E",
+      "feature": 2260
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "purple",
+      "method": "A",
+      "feature": 3266
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "purple",
+      "method": "B",
+      "feature": 3266
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "purple",
+      "method": "C",
+      "feature": 3266
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "purple",
+      "method": "D",
+      "feature": 3266
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "purple",
+      "method": "E",
+      "feature": 3266
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "orange",
+      "method": "A",
+      "feature": 945
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "orange",
+      "method": "B",
+      "feature": 945
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "orange",
+      "method": "C",
+      "feature": 945
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "orange",
+      "method": "D",
+      "feature": 945
+    },
+    {
+      "panel": "V4",
+      "seed": 3,
+      "color": "orange",
+      "method": "E",
+      "feature": 945
+    }
+  ],
+  "controls": [
+    {
+      "color": "blue",
+      "seed": 1,
+      "feature": 754,
+      "nontarget": 2753
+    },
+    {
+      "color": "blue",
+      "seed": 1,
+      "feature": 1413,
+      "nontarget": 2720
+    },
+    {
+      "color": "blue",
+      "seed": 1,
+      "feature": 1494,
+      "nontarget": 725
+    },
+    {
+      "color": "green",
+      "seed": 1,
+      "feature": 1054,
+      "nontarget": 3436
+    },
+    {
+      "color": "green",
+      "seed": 1,
+      "feature": 1366,
+      "nontarget": 3175
+    },
+    {
+      "color": "green",
+      "seed": 1,
+      "feature": 2932,
+      "nontarget": 1495
+    },
+    {
+      "color": "orange",
+      "seed": 1,
+      "feature": 1454,
+      "nontarget": 1350
+    },
+    {
+      "color": "orange",
+      "seed": 1,
+      "feature": 1465,
+      "nontarget": 1049
+    },
+    {
+      "color": "orange",
+      "seed": 1,
+      "feature": 1924,
+      "nontarget": 2130
+    },
+    {
+      "color": "purple",
+      "seed": 1,
+      "feature": 1572,
+      "nontarget": 3127
+    },
+    {
+      "color": "red",
+      "seed": 1,
+      "feature": 2948,
+      "nontarget": 228
+    },
+    {
+      "color": "red",
+      "seed": 1,
+      "feature": 3350,
+      "nontarget": 1045
+    },
+    {
+      "color": "red",
+      "seed": 1,
+      "feature": 3892,
+      "nontarget": 1470
+    },
+    {
+      "color": "yellow",
+      "seed": 1,
+      "feature": 17,
+      "nontarget": 802
+    },
+    {
+      "color": "yellow",
+      "seed": 1,
+      "feature": 132,
+      "nontarget": 1470
+    },
+    {
+      "color": "blue",
+      "seed": 2,
+      "feature": 2193,
+      "nontarget": 3758
+    },
+    {
+      "color": "green",
+      "seed": 2,
+      "feature": 3887,
+      "nontarget": 3590
+    },
+    {
+      "color": "orange",
+      "seed": 2,
+      "feature": 2153,
+      "nontarget": 707
+    },
+    {
+      "color": "purple",
+      "seed": 2,
+      "feature": 3047,
+      "nontarget": 3590
+    },
+    {
+      "color": "red",
+      "seed": 2,
+      "feature": 719,
+      "nontarget": 1601
+    },
+    {
+      "color": "red",
+      "seed": 2,
+      "feature": 3364,
+      "nontarget": 669
+    },
+    {
+      "color": "yellow",
+      "seed": 2,
+      "feature": 3678,
+      "nontarget": 707
+    },
+    {
+      "color": "blue",
+      "seed": 3,
+      "feature": 363,
+      "nontarget": 3737
+    },
+    {
+      "color": "green",
+      "seed": 3,
+      "feature": 2782,
+      "nontarget": 588
+    },
+    {
+      "color": "green",
+      "seed": 3,
+      "feature": 2904,
+      "nontarget": 3181
+    },
+    {
+      "color": "green",
+      "seed": 3,
+      "feature": 3938,
+      "nontarget": 997
+    },
+    {
+      "color": "orange",
+      "seed": 3,
+      "feature": 755,
+      "nontarget": 828
+    },
+    {
+      "color": "orange",
+      "seed": 3,
+      "feature": 934,
+      "nontarget": 2743
+    },
+    {
+      "color": "orange",
+      "seed": 3,
+      "feature": 945,
+      "nontarget": 2578
+    },
+    {
+      "color": "orange",
+      "seed": 3,
+      "feature": 1081,
+      "nontarget": 3940
+    },
+    {
+      "color": "orange",
+      "seed": 3,
+      "feature": 1169,
+      "nontarget": 2748
+    },
+    {
+      "color": "orange",
+      "seed": 3,
+      "feature": 3631,
+      "nontarget": 263
+    },
+    {
+      "color": "purple",
+      "seed": 3,
+      "feature": 1974,
+      "nontarget": 3728
+    },
+    {
+      "color": "purple",
+      "seed": 3,
+      "feature": 3266,
+      "nontarget": 2361
+    },
+    {
+      "color": "red",
+      "seed": 3,
+      "feature": 472,
+      "nontarget": 2494
+    },
+    {
+      "color": "red",
+      "seed": 3,
+      "feature": 1211,
+      "nontarget": 3345
+    },
+    {
+      "color": "red",
+      "seed": 3,
+      "feature": 3238,
+      "nontarget": 2252
+    },
+    {
+      "color": "yellow",
+      "seed": 3,
+      "feature": 2260,
+      "nontarget": 3906
+    },
+    {
+      "color": "yellow",
+      "seed": 3,
+      "feature": 3078,
+      "nontarget": 331
+    },
+    {
+      "color": "yellow",
+      "seed": 3,
+      "feature": 3086,
+      "nontarget": 1969
+    }
+  ],
+  "transfer": [
+    {
+      "role_index": 90,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 91,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 92,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 93,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 94,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 180,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999303135888502
+    },
+    {
+      "role_index": 181,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999303135888502
+    },
+    {
+      "role_index": 182,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999303135888502
+    },
+    {
+      "role_index": 183,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 184,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999303135888502
+    },
+    {
+      "role_index": 270,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 271,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999303135888502
+    },
+    {
+      "role_index": 272,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999303135888502
+    },
+    {
+      "role_index": 273,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999303135888502
+    },
+    {
+      "role_index": 274,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 95,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 96,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 97,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 98,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 99,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999334309679138
+    },
+    {
+      "role_index": 185,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 186,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 187,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 188,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 189,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 275,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999334309679138
+    },
+    {
+      "role_index": 276,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 277,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 278,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 279,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999334309679138
+    },
+    {
+      "role_index": 100,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 101,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 102,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 103,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 104,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 190,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 191,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 192,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 193,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 194,
+      "evaluation_panel": "V1",
+      "AUROC": 0.993825836499571
+    },
+    {
+      "role_index": 280,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 281,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 282,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 283,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 284,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9998774359602892
+    },
+    {
+      "role_index": 105,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9997501427755568
+    },
+    {
+      "role_index": 106,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 107,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 108,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 109,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9997501427755568
+    },
+    {
+      "role_index": 195,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 196,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 197,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 198,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 199,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 285,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9997501427755568
+    },
+    {
+      "role_index": 286,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 287,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 288,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 289,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9997501427755568
+    },
+    {
+      "role_index": 110,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 111,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 112,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 113,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 114,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 200,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 201,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 202,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 203,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 204,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 290,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 291,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 292,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 293,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 294,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 115,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 116,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 117,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 118,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 119,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 205,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 206,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 207,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 208,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 209,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 295,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 296,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 297,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 298,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 299,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9992532855436081
+    },
+    {
+      "role_index": 0,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 1,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 2,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 3,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 4,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 180,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 181,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 182,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 183,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 184,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 270,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 271,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 272,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 273,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 274,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 5,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 6,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 7,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 8,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 9,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 185,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 186,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 187,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 188,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 189,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 275,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9996243990384616
+    },
+    {
+      "role_index": 276,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 277,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 278,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 279,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9996243990384616
+    },
+    {
+      "role_index": 10,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 11,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 12,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 13,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 14,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 190,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 191,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 192,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 193,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 194,
+      "evaluation_panel": "V2",
+      "AUROC": 0.995320589406611
+    },
+    {
+      "role_index": 280,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 281,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 282,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 283,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 284,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9899193548387096
+    },
+    {
+      "role_index": 15,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 16,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 17,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 18,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 19,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 195,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 196,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 197,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 198,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 199,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 285,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 286,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 287,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 288,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 289,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 20,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 21,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 22,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 23,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 24,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 200,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 201,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 202,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 203,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 204,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 290,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 291,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 292,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 293,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 294,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 25,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 26,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 27,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 28,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 29,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9996255446623094
+    },
+    {
+      "role_index": 205,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 206,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 207,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 208,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 209,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9996255446623094
+    },
+    {
+      "role_index": 295,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 296,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 297,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 298,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 299,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9998297930283224
+    },
+    {
+      "role_index": 0,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 1,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 2,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 3,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 4,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 90,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 91,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 92,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 93,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 94,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 270,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 271,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 272,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 273,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 274,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 5,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 6,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 7,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 8,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 9,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 95,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 96,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 97,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 98,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 99,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9999634021373152
+    },
+    {
+      "role_index": 275,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9999634021373152
+    },
+    {
+      "role_index": 276,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 277,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 278,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 279,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9999634021373152
+    },
+    {
+      "role_index": 10,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 11,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 12,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 13,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 14,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 100,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 101,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 102,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 103,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 104,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 280,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 281,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 282,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 283,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 284,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9919512195121951
+    },
+    {
+      "role_index": 15,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 16,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 17,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 18,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 19,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9871307758303713
+    },
+    {
+      "role_index": 105,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9871307758303713
+    },
+    {
+      "role_index": 106,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 107,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 108,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 109,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9871307758303713
+    },
+    {
+      "role_index": 285,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9871307758303713
+    },
+    {
+      "role_index": 286,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 287,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 288,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 289,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9871307758303713
+    },
+    {
+      "role_index": 20,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 21,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 22,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 23,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 24,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 110,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 111,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 112,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 113,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 114,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 290,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 291,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 292,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 293,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 294,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 25,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 26,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 27,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 28,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 29,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9996638278798745
+    },
+    {
+      "role_index": 115,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 116,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 117,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 118,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 119,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9996638278798745
+    },
+    {
+      "role_index": 295,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 296,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 297,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 298,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 299,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9934726580008965
+    },
+    {
+      "role_index": 0,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 1,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 2,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 3,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 4,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 90,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 91,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 92,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 93,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 94,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 180,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 181,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 182,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 183,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 184,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 5,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 6,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 7,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 8,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 9,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 95,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 96,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 97,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 98,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9998929183323815
+    },
+    {
+      "role_index": 99,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 185,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 186,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 187,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 188,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 189,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 10,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 11,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 12,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 13,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 14,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 100,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 101,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 102,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 103,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 104,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 190,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 191,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 192,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 193,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 194,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9890744060959211
+    },
+    {
+      "role_index": 15,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 16,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 17,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 18,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 19,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 105,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 106,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 107,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 108,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 109,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 195,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 196,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 197,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 198,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 199,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 20,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 21,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 22,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 23,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 24,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 110,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 111,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 112,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 113,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 114,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 200,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 201,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 202,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 203,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 204,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 25,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 26,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 27,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 28,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 29,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9941052631578947
+    },
+    {
+      "role_index": 115,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 116,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 117,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 118,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 119,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9941052631578947
+    },
+    {
+      "role_index": 205,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 206,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 207,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 208,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 209,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9941052631578947
+    },
+    {
+      "role_index": 120,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 121,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 122,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 123,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 124,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 210,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 211,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 212,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 213,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 214,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 300,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 301,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 302,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 303,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 304,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 125,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 126,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 127,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 128,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 129,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 215,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 216,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 217,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 218,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 219,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 305,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 306,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 307,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 308,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 309,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 130,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 131,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 132,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 133,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 134,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 220,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 221,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 222,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 223,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 224,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 310,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 311,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 312,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 313,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 314,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 135,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 136,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 137,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 138,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 139,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 225,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 226,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 227,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 228,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 229,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 315,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 316,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 317,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 318,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 319,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999286122215877
+    },
+    {
+      "role_index": 140,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 141,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 142,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 143,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 144,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 230,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 231,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 232,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 233,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 234,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 320,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 321,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 322,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 323,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 324,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 145,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 146,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 147,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 148,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 149,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 235,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 236,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 237,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 238,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 239,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 325,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 326,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 327,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 328,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 329,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 30,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 31,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 32,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 33,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 34,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 210,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 211,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 212,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 213,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 214,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 300,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 301,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 302,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 303,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 304,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 35,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 36,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 37,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 38,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 39,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 215,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 216,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 217,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 218,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 219,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 305,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 306,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 307,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 308,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 309,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 40,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 41,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 42,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 43,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 44,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 220,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 221,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 222,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 223,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 224,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 310,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 311,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 312,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 313,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 314,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 45,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 46,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 47,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 48,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 49,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 225,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 226,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 227,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 228,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 229,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 315,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 316,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 317,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 318,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 319,
+      "evaluation_panel": "V2",
+      "AUROC": 0.999931917211329
+    },
+    {
+      "role_index": 50,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 51,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 52,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 53,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 54,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 230,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 231,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 232,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 233,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 234,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 320,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 321,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 322,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 323,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 324,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 55,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 56,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 57,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 58,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 59,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 235,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 236,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 237,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 238,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 239,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 325,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 326,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 327,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 328,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 329,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 30,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 31,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 32,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 33,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 34,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 120,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 121,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 122,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 123,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 124,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 300,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 301,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 302,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 303,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 304,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 35,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 36,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 37,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 38,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 39,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 125,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 126,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 127,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 128,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 129,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 305,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 306,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 307,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 308,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 309,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 40,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 41,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 42,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 43,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 44,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 130,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 131,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 132,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 133,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 134,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 310,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 311,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 312,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 313,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 314,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 45,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 46,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 47,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 48,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 49,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 135,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 136,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 137,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 138,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 139,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 315,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 316,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 317,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 318,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 319,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 50,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 51,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 52,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 53,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 54,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 140,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 141,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 142,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 143,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 144,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 320,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 321,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 322,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 323,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 324,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 55,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 56,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 57,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 58,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 59,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 145,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 146,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 147,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 148,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 149,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 325,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 326,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 327,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 328,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 329,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 30,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 31,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 32,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 33,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 34,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 120,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 121,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 122,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 123,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 124,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 210,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 211,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 212,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 213,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 214,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 35,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 36,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 37,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 38,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 39,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 125,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 126,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 127,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 128,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 129,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 215,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 216,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 217,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 218,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 219,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 40,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 41,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 42,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 43,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 44,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 130,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 131,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 132,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 133,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 134,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 220,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 221,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 222,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 223,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 224,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 45,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 46,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 47,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 48,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 49,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 135,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 136,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 137,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 138,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 139,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 225,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 226,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 227,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 228,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 229,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9999001464518706
+    },
+    {
+      "role_index": 50,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 51,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 52,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 53,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 54,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 140,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 141,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 142,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 143,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 144,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 230,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 231,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 232,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 233,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 234,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 55,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 56,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 57,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 58,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 59,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 145,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 146,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 147,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 148,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 149,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 235,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 236,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 237,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 238,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 239,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 150,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 151,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 152,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 153,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 154,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9922473867595819
+    },
+    {
+      "role_index": 240,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9922473867595819
+    },
+    {
+      "role_index": 241,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 242,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 243,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 244,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9922473867595819
+    },
+    {
+      "role_index": 330,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9922473867595819
+    },
+    {
+      "role_index": 331,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 332,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 333,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 334,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9922473867595819
+    },
+    {
+      "role_index": 155,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 156,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 157,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 158,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 159,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 245,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 246,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 247,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 248,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 249,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 335,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 336,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 337,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 338,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 339,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 160,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9996629488907954
+    },
+    {
+      "role_index": 161,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9996629488907954
+    },
+    {
+      "role_index": 162,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9996629488907954
+    },
+    {
+      "role_index": 163,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 164,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9996629488907954
+    },
+    {
+      "role_index": 250,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 251,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 252,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9996629488907954
+    },
+    {
+      "role_index": 253,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 254,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 340,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 341,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 342,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9996629488907954
+    },
+    {
+      "role_index": 343,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 344,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9996629488907954
+    },
+    {
+      "role_index": 165,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9991076527698458
+    },
+    {
+      "role_index": 166,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9991076527698458
+    },
+    {
+      "role_index": 167,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9990719588806396
+    },
+    {
+      "role_index": 168,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9991076527698458
+    },
+    {
+      "role_index": 169,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9919867218732153
+    },
+    {
+      "role_index": 255,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9991076527698458
+    },
+    {
+      "role_index": 256,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9991076527698458
+    },
+    {
+      "role_index": 257,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9990719588806396
+    },
+    {
+      "role_index": 258,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9991076527698458
+    },
+    {
+      "role_index": 259,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9991076527698458
+    },
+    {
+      "role_index": 345,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9991076527698458
+    },
+    {
+      "role_index": 346,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9991076527698458
+    },
+    {
+      "role_index": 347,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9990719588806396
+    },
+    {
+      "role_index": 348,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9991076527698458
+    },
+    {
+      "role_index": 349,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9990719588806396
+    },
+    {
+      "role_index": 170,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 171,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 172,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 173,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9999681081770634
+    },
+    {
+      "role_index": 174,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 260,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 261,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 262,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 263,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 264,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 350,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 351,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 352,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 353,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 354,
+      "evaluation_panel": "V1",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 175,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 176,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 177,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9990043807248108
+    },
+    {
+      "role_index": 178,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9941756272401434
+    },
+    {
+      "role_index": 179,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9995768618080446
+    },
+    {
+      "role_index": 265,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9995768618080446
+    },
+    {
+      "role_index": 266,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9995768618080446
+    },
+    {
+      "role_index": 267,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 268,
+      "evaluation_panel": "V1",
+      "AUROC": 0.9941756272401434
+    },
+    {
+      "role_index": 269,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 355,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 356,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 357,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 358,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 359,
+      "evaluation_panel": "V1",
+      "AUROC": 0.999626642771804
+    },
+    {
+      "role_index": 60,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 61,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 62,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 63,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 64,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 240,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9997894204851752
+    },
+    {
+      "role_index": 241,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 242,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 243,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 244,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9997894204851752
+    },
+    {
+      "role_index": 330,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9997894204851752
+    },
+    {
+      "role_index": 331,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 332,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 333,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 334,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9997894204851752
+    },
+    {
+      "role_index": 65,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 66,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 67,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 68,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 69,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 245,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 246,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 247,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 248,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 249,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 335,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 336,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 337,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 338,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 339,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 70,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 71,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 72,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 73,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 74,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 250,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 251,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 252,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 253,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 254,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 340,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 341,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 342,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 343,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 344,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 75,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 76,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 77,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9920172930283224
+    },
+    {
+      "role_index": 78,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 79,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9920172930283224
+    },
+    {
+      "role_index": 255,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 256,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 257,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9920172930283224
+    },
+    {
+      "role_index": 258,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 259,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 345,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 346,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 347,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9920172930283224
+    },
+    {
+      "role_index": 348,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 349,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9920172930283224
+    },
+    {
+      "role_index": 80,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 81,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 82,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 83,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 84,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 260,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 261,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 262,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 263,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 264,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 350,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 351,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 352,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 353,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 354,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 85,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9997617102396514
+    },
+    {
+      "role_index": 86,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9997617102396514
+    },
+    {
+      "role_index": 87,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 88,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9860770697167756
+    },
+    {
+      "role_index": 89,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9995915032679739
+    },
+    {
+      "role_index": 265,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9995915032679739
+    },
+    {
+      "role_index": 266,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9995915032679739
+    },
+    {
+      "role_index": 267,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 268,
+      "evaluation_panel": "V2",
+      "AUROC": 0.9979915577342048
+    },
+    {
+      "role_index": 269,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 355,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 356,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 357,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 358,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 359,
+      "evaluation_panel": "V2",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 60,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 61,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 62,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 63,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 64,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 150,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 151,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 152,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 153,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 154,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 330,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 331,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 332,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 333,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 334,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 65,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 66,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 67,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 68,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 69,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 155,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 156,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 157,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 158,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 159,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 335,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 336,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 337,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 338,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 339,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 70,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 71,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 72,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9927003484320558
+    },
+    {
+      "role_index": 73,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9993379790940766
+    },
+    {
+      "role_index": 74,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9927003484320558
+    },
+    {
+      "role_index": 160,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9927003484320558
+    },
+    {
+      "role_index": 161,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9927003484320558
+    },
+    {
+      "role_index": 162,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9927003484320558
+    },
+    {
+      "role_index": 163,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9993379790940766
+    },
+    {
+      "role_index": 164,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9927003484320558
+    },
+    {
+      "role_index": 340,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 341,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 342,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9927003484320558
+    },
+    {
+      "role_index": 343,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9993379790940766
+    },
+    {
+      "role_index": 344,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9927003484320558
+    },
+    {
+      "role_index": 75,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9987130775830372
+    },
+    {
+      "role_index": 76,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9987130775830372
+    },
+    {
+      "role_index": 77,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9928606446868489
+    },
+    {
+      "role_index": 78,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9987130775830372
+    },
+    {
+      "role_index": 79,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9928606446868489
+    },
+    {
+      "role_index": 165,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9987130775830372
+    },
+    {
+      "role_index": 166,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9987130775830372
+    },
+    {
+      "role_index": 167,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9928606446868489
+    },
+    {
+      "role_index": 168,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9987130775830372
+    },
+    {
+      "role_index": 169,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9789496261796788
+    },
+    {
+      "role_index": 345,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9987130775830372
+    },
+    {
+      "role_index": 346,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9987130775830372
+    },
+    {
+      "role_index": 347,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9928606446868489
+    },
+    {
+      "role_index": 348,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9987130775830372
+    },
+    {
+      "role_index": 349,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9928606446868489
+    },
+    {
+      "role_index": 80,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 81,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 82,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 83,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9944879285635542
+    },
+    {
+      "role_index": 84,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 170,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 171,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 172,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 173,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9944879285635542
+    },
+    {
+      "role_index": 174,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 350,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 351,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 352,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 353,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 354,
+      "evaluation_panel": "V3",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 85,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9989074406095921
+    },
+    {
+      "role_index": 86,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9989074406095921
+    },
+    {
+      "role_index": 87,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9995797848498431
+    },
+    {
+      "role_index": 88,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9891304347826086
+    },
+    {
+      "role_index": 89,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9996918422232183
+    },
+    {
+      "role_index": 175,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9995797848498431
+    },
+    {
+      "role_index": 176,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9995797848498431
+    },
+    {
+      "role_index": 177,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9981230389959659
+    },
+    {
+      "role_index": 178,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9923800986104886
+    },
+    {
+      "role_index": 179,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9996918422232183
+    },
+    {
+      "role_index": 355,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9995797848498431
+    },
+    {
+      "role_index": 356,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9995797848498431
+    },
+    {
+      "role_index": 357,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9995797848498431
+    },
+    {
+      "role_index": 358,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9995797848498431
+    },
+    {
+      "role_index": 359,
+      "evaluation_panel": "V3",
+      "AUROC": 0.9995797848498431
+    },
+    {
+      "role_index": 60,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9890803446203166
+    },
+    {
+      "role_index": 61,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 62,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 63,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 64,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9890803446203166
+    },
+    {
+      "role_index": 150,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9890803446203166
+    },
+    {
+      "role_index": 151,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 152,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 153,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 154,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 240,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 241,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 242,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 243,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 244,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 65,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 66,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 67,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 68,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 69,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 155,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 156,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 157,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 158,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 159,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 245,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 246,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 247,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 248,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 249,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 70,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 71,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 72,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9996918422232183
+    },
+    {
+      "role_index": 73,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 74,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9996918422232183
+    },
+    {
+      "role_index": 160,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9996918422232183
+    },
+    {
+      "role_index": 161,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9996918422232183
+    },
+    {
+      "role_index": 162,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9996918422232183
+    },
+    {
+      "role_index": 163,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 164,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9996918422232183
+    },
+    {
+      "role_index": 250,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 251,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 252,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9996918422232183
+    },
+    {
+      "role_index": 253,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 254,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 75,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9995673012914392
+    },
+    {
+      "role_index": 76,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9995673012914392
+    },
+    {
+      "role_index": 77,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9991678870989216
+    },
+    {
+      "role_index": 78,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9995673012914392
+    },
+    {
+      "role_index": 79,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9991678870989216
+    },
+    {
+      "role_index": 165,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9995673012914392
+    },
+    {
+      "role_index": 166,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9995673012914392
+    },
+    {
+      "role_index": 167,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9991678870989216
+    },
+    {
+      "role_index": 168,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9995673012914392
+    },
+    {
+      "role_index": 169,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9707429103980828
+    },
+    {
+      "role_index": 255,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9995673012914392
+    },
+    {
+      "role_index": 256,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9995673012914392
+    },
+    {
+      "role_index": 257,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9991678870989216
+    },
+    {
+      "role_index": 258,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9995673012914392
+    },
+    {
+      "role_index": 259,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9995673012914392
+    },
+    {
+      "role_index": 80,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 81,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 82,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 83,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 84,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 170,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 171,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 172,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 173,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 174,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 260,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 261,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 262,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 263,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 264,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 85,
+      "evaluation_panel": "V4",
+      "AUROC": 0.998421052631579
+    },
+    {
+      "role_index": 86,
+      "evaluation_panel": "V4",
+      "AUROC": 0.998421052631579
+    },
+    {
+      "role_index": 87,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 88,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9849210526315789
+    },
+    {
+      "role_index": 89,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9925263157894737
+    },
+    {
+      "role_index": 175,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 176,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 177,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9969736842105263
+    },
+    {
+      "role_index": 178,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9966052631578948
+    },
+    {
+      "role_index": 179,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9925263157894737
+    },
+    {
+      "role_index": 265,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9925263157894737
+    },
+    {
+      "role_index": 266,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9925263157894737
+    },
+    {
+      "role_index": 267,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    },
+    {
+      "role_index": 268,
+      "evaluation_panel": "V4",
+      "AUROC": 0.9966052631578948
+    },
+    {
+      "role_index": 269,
+      "evaluation_panel": "V4",
+      "AUROC": 1.0
+    }
+  ],
+  "tie_summary": {
+    "cells": 72,
+    "eligible_count_range": [
+      13,
+      25
+    ],
+    "eligible_count_median": 19.0,
+    "top_AUROC_exactly_one": 64,
+    "exact_tied_top_cells": 48,
+    "top_set_size_range": [
+      1,
+      6
+    ],
+    "top_set_size_median": 3.0,
+    "E_near_expansion_cells": 62,
+    "A_to_B_changes": 12,
+    "A_to_B_all_changes_exact_ties": true,
+    "B_to_C_changes": 10,
+    "B_to_C_all_changed_C_AUROC_lower": true,
+    "B_to_C_AUROC_loss_median": 0.00036823265086110006,
+    "B_to_C_AUROC_loss_max": 0.00798270697167756,
+    "A_to_C_changes": 22
+  },
+  "scope": "New P3 validation sufficient statistics only. No model data or effect records."
+}

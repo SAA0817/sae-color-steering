@@ -1,0 +1,3690 @@
+{
+  "V1": [
+    {
+      "group": "V1_g000",
+      "base": [
+        {
+          "color": "green",
+          "shape": "square"
+        },
+        {
+          "color": "blue",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V1_g001",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V1_g002",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V1_g003",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        },
+        {
+          "color": "red",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g004",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g005",
+      "base": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "red",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "square"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V1_g006",
+      "base": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V1_g007",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        },
+        {
+          "color": "purple",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "circle"
+        },
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g008",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "hexagon"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V1_g009",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "red",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "hexagon"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V1_g010",
+      "base": [
+        {
+          "color": "red",
+          "shape": "square"
+        },
+        {
+          "color": "yellow",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "star"
+        },
+        {
+          "color": "red",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V1_g011",
+      "base": [
+        {
+          "color": "red",
+          "shape": "square"
+        },
+        {
+          "color": "blue",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "circle"
+        },
+        {
+          "color": "red",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V1_g012",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g013",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g014",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V1_g015",
+      "base": [
+        {
+          "color": "green",
+          "shape": "square"
+        },
+        {
+          "color": "blue",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "triangle"
+        },
+        {
+          "color": "green",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V1_g016",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        },
+        {
+          "color": "red",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g017",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "blue",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "star"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V1_g018",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "blue",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "hexagon"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V1_g019",
+      "base": [
+        {
+          "color": "red",
+          "shape": "pentagon"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "red",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g020",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g021",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "blue",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V1_g022",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "green",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "square"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V1_g023",
+      "base": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "red",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V1_g024",
+      "base": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "triangle"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V1_g025",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "hexagon"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V1_g026",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g027",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "blue",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "circle"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V1_g028",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "triangle"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V1_g029",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "yellow",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V1_g030",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V1_g031",
+      "base": [
+        {
+          "color": "red",
+          "shape": "pentagon"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g032",
+      "base": [
+        {
+          "color": "green",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V1_g033",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "triangle"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V1_g034",
+      "base": [
+        {
+          "color": "green",
+          "shape": "triangle"
+        },
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        },
+        {
+          "color": "green",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V1_g035",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        },
+        {
+          "color": "blue",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V1_g036",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V1_g037",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        },
+        {
+          "color": "red",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "star"
+        },
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g038",
+      "base": [
+        {
+          "color": "green",
+          "shape": "pentagon"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "green",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V1_g039",
+      "base": [
+        {
+          "color": "green",
+          "shape": "pentagon"
+        },
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "pentagon"
+        }
+      ]
+    }
+  ],
+  "V2": [
+    {
+      "group": "V2_g000",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "triangle"
+        },
+        {
+          "color": "yellow",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V2_g001",
+      "base": [
+        {
+          "color": "red",
+          "shape": "circle"
+        },
+        {
+          "color": "yellow",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g002",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g003",
+      "base": [
+        {
+          "color": "red",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "star"
+        },
+        {
+          "color": "red",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g004",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g005",
+      "base": [
+        {
+          "color": "red",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "pentagon"
+        },
+        {
+          "color": "red",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g006",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g007",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "circle"
+        },
+        {
+          "color": "green",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "pentagon"
+        },
+        {
+          "color": "purple",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g008",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "triangle"
+        },
+        {
+          "color": "blue",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "circle"
+        },
+        {
+          "color": "purple",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g009",
+      "base": [
+        {
+          "color": "red",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g010",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "circle"
+        },
+        {
+          "color": "green",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "hexagon"
+        },
+        {
+          "color": "purple",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g011",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "triangle"
+        },
+        {
+          "color": "blue",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V2_g012",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        },
+        {
+          "color": "green",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g013",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g014",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V2_g015",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g016",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g017",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g018",
+      "base": [
+        {
+          "color": "green",
+          "shape": "pentagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "green",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g019",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        },
+        {
+          "color": "red",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g020",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "circle"
+        },
+        {
+          "color": "yellow",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V2_g021",
+      "base": [
+        {
+          "color": "red",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "red",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g022",
+      "base": [
+        {
+          "color": "green",
+          "shape": "triangle"
+        },
+        {
+          "color": "blue",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "circle"
+        },
+        {
+          "color": "green",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g023",
+      "base": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V2_g024",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V2_g025",
+      "base": [
+        {
+          "color": "red",
+          "shape": "pentagon"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "red",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g026",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "red",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g027",
+      "base": [
+        {
+          "color": "green",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        },
+        {
+          "color": "green",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V2_g028",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V2_g029",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "triangle"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "purple",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g030",
+      "base": [
+        {
+          "color": "green",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g031",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "green",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V2_g032",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g033",
+      "base": [
+        {
+          "color": "red",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "red",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V2_g034",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "star"
+        },
+        {
+          "color": "yellow",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g035",
+      "base": [
+        {
+          "color": "red",
+          "shape": "square"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "red",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V2_g036",
+      "base": [
+        {
+          "color": "red",
+          "shape": "hexagon"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "red",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g037",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V2_g038",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V2_g039",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "star"
+        },
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        },
+        {
+          "color": "blue",
+          "shape": "star"
+        }
+      ]
+    }
+  ],
+  "V3": [
+    {
+      "group": "V3_g000",
+      "base": [
+        {
+          "color": "red",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g001",
+      "base": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V3_g002",
+      "base": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "red",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "pentagon"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V3_g003",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "green",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "triangle"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g004",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g005",
+      "base": [
+        {
+          "color": "green",
+          "shape": "hexagon"
+        },
+        {
+          "color": "red",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "star"
+        },
+        {
+          "color": "green",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g006",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "circle"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g007",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g008",
+      "base": [
+        {
+          "color": "green",
+          "shape": "pentagon"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "green",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g009",
+      "base": [
+        {
+          "color": "red",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "red",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g010",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "hexagon"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g011",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V3_g012",
+      "base": [
+        {
+          "color": "red",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        },
+        {
+          "color": "red",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V3_g013",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g014",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g015",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "triangle"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "blue",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g016",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "circle"
+        },
+        {
+          "color": "red",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "square"
+        },
+        {
+          "color": "yellow",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g017",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        },
+        {
+          "color": "purple",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "triangle"
+        },
+        {
+          "color": "orange",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g018",
+      "base": [
+        {
+          "color": "red",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "red",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V3_g019",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g020",
+      "base": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "purple",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "triangle"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g021",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "circle"
+        },
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        },
+        {
+          "color": "purple",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g022",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g023",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g024",
+      "base": [
+        {
+          "color": "green",
+          "shape": "hexagon"
+        },
+        {
+          "color": "blue",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "circle"
+        },
+        {
+          "color": "green",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g025",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "circle"
+        },
+        {
+          "color": "yellow",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g026",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "pentagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g027",
+      "base": [
+        {
+          "color": "red",
+          "shape": "pentagon"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "red",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g028",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "blue",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g029",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V3_g030",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g031",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g032",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "blue",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g033",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        },
+        {
+          "color": "red",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "hexagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g034",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "circle"
+        },
+        {
+          "color": "red",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g035",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "blue",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "hexagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g036",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g037",
+      "base": [
+        {
+          "color": "red",
+          "shape": "hexagon"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "red",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V3_g038",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V3_g039",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "green",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "triangle"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ]
+    }
+  ],
+  "V4": [
+    {
+      "group": "V4_g000",
+      "base": [
+        {
+          "color": "green",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "triangle"
+        },
+        {
+          "color": "green",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V4_g001",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g002",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        },
+        {
+          "color": "orange",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g003",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g004",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V4_g005",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "green",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "triangle"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g006",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V4_g007",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V4_g008",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "blue",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V4_g009",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "triangle"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g010",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g011",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "triangle"
+        },
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        },
+        {
+          "color": "purple",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g012",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "triangle"
+        },
+        {
+          "color": "blue",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g013",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g014",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "yellow",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g015",
+      "base": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "yellow",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "star"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g016",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "pentagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V4_g017",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "green",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "circle"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g018",
+      "base": [
+        {
+          "color": "red",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g019",
+      "base": [
+        {
+          "color": "red",
+          "shape": "circle"
+        },
+        {
+          "color": "green",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "pentagon"
+        },
+        {
+          "color": "red",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g020",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "hexagon"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V4_g021",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "triangle"
+        },
+        {
+          "color": "yellow",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "triangle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g022",
+      "base": [
+        {
+          "color": "blue",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "triangle"
+        },
+        {
+          "color": "blue",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V4_g023",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "red",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "circle"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g024",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g025",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "circle"
+        },
+        {
+          "color": "blue",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "triangle"
+        },
+        {
+          "color": "yellow",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g026",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        },
+        {
+          "color": "red",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V4_g027",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "circle"
+        },
+        {
+          "color": "green",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "triangle"
+        },
+        {
+          "color": "orange",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g028",
+      "base": [
+        {
+          "color": "green",
+          "shape": "square"
+        },
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V4_g029",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g030",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        },
+        {
+          "color": "green",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "hexagon"
+        }
+      ]
+    },
+    {
+      "group": "V4_g031",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "triangle"
+        },
+        {
+          "color": "yellow",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g032",
+      "base": [
+        {
+          "color": "red",
+          "shape": "circle"
+        },
+        {
+          "color": "green",
+          "shape": "hexagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "green",
+          "shape": "hexagon"
+        },
+        {
+          "color": "red",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g033",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "orange",
+          "shape": "triangle"
+        },
+        {
+          "color": "purple",
+          "shape": "circle"
+        }
+      ]
+    },
+    {
+      "group": "V4_g034",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "star"
+        },
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "pentagon"
+        },
+        {
+          "color": "yellow",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g035",
+      "base": [
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        },
+        {
+          "color": "purple",
+          "shape": "triangle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "purple",
+          "shape": "triangle"
+        },
+        {
+          "color": "yellow",
+          "shape": "pentagon"
+        }
+      ]
+    },
+    {
+      "group": "V4_g036",
+      "base": [
+        {
+          "color": "purple",
+          "shape": "star"
+        },
+        {
+          "color": "blue",
+          "shape": "square"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "square"
+        },
+        {
+          "color": "purple",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g037",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "square"
+        },
+        {
+          "color": "red",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "red",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "square"
+        }
+      ]
+    },
+    {
+      "group": "V4_g038",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "star"
+        },
+        {
+          "color": "yellow",
+          "shape": "circle"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "yellow",
+          "shape": "circle"
+        },
+        {
+          "color": "orange",
+          "shape": "star"
+        }
+      ]
+    },
+    {
+      "group": "V4_g039",
+      "base": [
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        },
+        {
+          "color": "blue",
+          "shape": "star"
+        }
+      ],
+      "position_swap": [
+        {
+          "color": "blue",
+          "shape": "star"
+        },
+        {
+          "color": "orange",
+          "shape": "hexagon"
+        }
+      ]
+    }
+  ]
+}
