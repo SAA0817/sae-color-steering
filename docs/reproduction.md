@@ -1,11 +1,22 @@
-# Reproducing the published numbers
+# Reproducing the results
 
-Run verification from the repository root using Python 3.10+ and NumPy (with Python assertions enabled, i.e., standard mode without `-O`). All checks execute locally on CPU against saved measurements and clean up their temporary directory on exit, printing `All requested checks passed.` when complete.
+The [revised report](report/) uses the original experiment and additional summaries of the saved scores. Use Python 3.10+ without `-O` and run these commands from the repository root. Both checks run offline on a CPU once NumPy is installed.
 
 ```sh
 python -m pip install -r requirements.txt
+python -B scripts/check_report.py
 python -B scripts/verify.py
 ```
+
+## Checking the revised report
+
+[The report checker](../scripts/check_report.py) needs only the Python standard library. It checks the 120 saved scene records against the original P4 hashes, reads all six color scores and recomputes the shares, answer counts, winning margins and ranges in Figures 1 and 2. For the [orange circle](../SAE-Final/04_Replay/formal/p4_formal_yellow_009.json), use training run 5 and feature 1613. The example was selected after testing as the closest any edit came to changing the answer.
+
+For Tables 2 and 3, the script reads the [original feature ranking](../research/baseline/frozen/matching.json) and [saved effects and selections](../replay/p1_p2/data.json). It checks the two red features, counts how often resampling changed the winner, and compares forced replacement with the differences across runs.
+
+[Four aggregate rows](report/red_responses.csv) give the counts, sums, minima and maxima of object responses for red and other colors in run 2. They were calculated for this revision from the original P1 selection cache. They let readers check the mean differences and the separation of the two groups. The per-object cache for that calculation is outside this release, so these four aggregates cannot be regenerated from this checkout. The intervention effects come from the separate, public test records.
+
+The full replay below checks the archived tables, including the data behind Figure 3 and the five-rule comparison. Its final message is `All requested checks passed.`
 
 ## Running individual stages
 

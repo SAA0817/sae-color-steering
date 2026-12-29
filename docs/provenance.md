@@ -1,16 +1,16 @@
 # Provenance and scope
 
-This repository packages the final English report, published tables, analysis code, and offline verification bundles for E5 and P1–P4 as a clean standalone release.
+The [revised report](report/) uses the original experiment. It adds comparisons with related papers, a worked example and calculations from saved measurements. The [reproduction guide](reproduction.md) describes the inputs to each check.
 
 ## Code reuse and AI assistance
 
-**Code reuse.** This project reuses two supporting engineering modules from my CV course group project (snapshot `8776c11`): the TopK SAE trainer (written by Junqi Mao) and the visual-binding harness (written by teammates). All research questions, experiments, analyses, and writing were developed independently for CSCI-GA 3033 (see Section 8.1 of the [report](../SAE-Final/01_Submission/Junqi_Mao_SAE_Seed_Consistency_P4.pdf)). Shared CV group files are kept outside this release.
+I reused two components of my computer vision group project at snapshot `8776c11`. I wrote the TopK SAE trainer. My teammates wrote the image evaluation code. I did not obtain prior permission from either instructor. The research questions and experiments were specific to CSCI-GA 3033. The shared course code is outside this repository.
 
-**AI assistance.** I established the overall project framework and led the iterative research workflow—defining the core questions, proposing new follow-up ideas and optimization angles, evaluating and revising every experimental design, and making all final scientific decisions. Within this loop, AI tools assisted with drafting candidate plans, implementing and running code, analyzing results, generating figures, and editing prose. I take full responsibility for all submitted material.
+I chose the research questions and made the final experimental decisions. AI tools assisted with literature review, design, coding, execution, analysis, verification, figures and writing. This includes the additional calculations, comparisons and text in the revised report.
 
-## Release artifacts
+## Original release artifacts
 
-The English PDF and editable Word manuscript match the final submission package byte for byte:
+The [course PDF](../SAE-Final/01_Submission/Junqi_Mao_SAE_Seed_Consistency_P4.pdf) and [original Word manuscript](../SAE-Final/02_Reading/Junqi_Mao_SAE_Seed_Consistency_P4.docx) retain the following checksums.
 
 | File | SHA-256 |
 |---|---|
@@ -29,4 +29,4 @@ All release files inside `SAE-Final/` are checksummed in [SAE-Final/SHA256SUMS.t
 | [P3](../research/p3/) and [P4](../research/p4/) | Feature selection, activation extraction, intervention, and statistical analysis routines documenting how the GPU runs were executed. |
 | [Offline checks](../scripts/) | Top-level verification launcher (`verify.py`) and independent checks for report tables, subset contrasts, validation recognition, and position-pair diagnostics. |
 
-This repository is structured as a lightweight offline verification package using saved measurements; full model checkpoints and raw training activation caches remain outside the repo. See [reproduction.md](reproduction.md) for verification entry points.
+The offline checks use saved measurements. Model checkpoints and raw training activation caches remain outside the repository.

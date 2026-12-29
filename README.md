@@ -1,52 +1,64 @@
-# Do color features steer consistently across SAE training seeds?
+# Can a color feature change a model’s answer?
 
-**Junqi Mao · NYU Honors Machine Learning · Fall 2026**
+Junqi Mao · NYU Honors Machine Learning · Fall 2026
 
-[Read the report](SAE-Final/01_Submission/Junqi_Mao_SAE_Seed_Consistency_P4.pdf) · [Editable Word copy](SAE-Final/02_Reading/Junqi_Mao_SAE_Seed_Consistency_P4.docx) · [中文解读](SAE-Final/README.md) · [Reproduction guide](docs/reproduction.md) · [Code provenance](docs/provenance.md)
+**[Read the revised report](docs/report/)** · [PDF](docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [Word](docs/report/Junqi_Mao_Color_Features_Revised.docx) · [Related papers](docs/related-work.md) · [Reproduce the results](docs/reproduction.md)
 
-Sparse autoencoder (SAE) features that recognize a visual concept almost perfectly on input activations can still differ substantially in causal effect when used to steer a model. This project examines how feature-selection rules, validation sampling, and SAE training seeds affect localized color steering across six TopK SAEs trained on layer 6 of `Qwen2-VL-7B-Instruct`, holding each evaluation image and per-token intervention dose fixed.
+Qwen2-VL called the circle on the right **orange**. I kept the picture fixed and strengthened a pattern inside the model that responded to yellow objects. Yellow’s share of the probability assigned to the six color choices nearly quadrupled. Orange still led by 38 to 1.
 
-## Main findings
+| Original picture | Stronger yellow feature | Circle recolored |
+| :---: | :---: | :---: |
+| <img src="docs/report/orange.png" alt="Red square and orange circle" width="150"> | <img src="docs/report/orange.png" alt="The same red square and orange circle" width="150"> | <img src="docs/report/yellow.png" alt="Red square and yellow circle" width="150"> |
+| Orange · 0.67% for yellow | Orange · 2.59% for yellow | Yellow · 99.91% for yellow |
 
-**Ranking eligible features by activation contrast sharply reduced within-SAE sensitivity to validation resampling, while its impact on cross-seed dispersion depended on which dictionary cohort was compared.**
+I picked [this example](SAE-Final/04_Replay/formal/p4_formal_yellow_009.json) because it came closest to changing the answer. In **1,703 of 1,720** internal edits, the intended color gained ground. It won **zero** times at the strengths tested. Recoloring the object changed the answer in **120 of 120** scenes. Several edits used the same picture.
 
-Rule A ranks eligible features by color-recognition AUROC (breaking ties by active-token mean), whereas Rule C ranks them directly by target-minus-other mean object activation. Evaluated on the same 120 held-out scenes in P4, each value below reports the change in mean absolute effect difference on identical images (negative values favor Rule C):
+## Would the same feature win next time?
 
-| Trained dictionaries | Across panels within an SAE (ΔW_panel) | Across SAEs on a fixed panel (ΔB_seed) |
-|---|---:|---:|
-| Original S1–S3 | −0.0467 | +0.0473 |
-| New S4–S6 | −0.1521 | −0.1693 |
+A sparse autoencoder (SAE) learns features from the model’s internal representations. I trained six SAEs on the same data and used separate pictures to choose a feature for each color. Two rules ask slightly different questions.
 
-![Per-seed panel gaps and cohort comparisons for Rules C and A on 120 new scenes](docs/figures/p4_seed.png)
+- **Recognition first (A).** How often does a yellow object elicit a stronger response than another color?
+- **Contrast first (C).** How much stronger is the response to yellow, on average?
 
-On the newly trained cohort (S4–S6), Rule C cut the within-SAE panel gap from **0.1693 to 0.0173** (−89.8%; 97.5% paired scene interval `[−0.1763, −0.1309]`, conditional on the fixed dictionaries and validation panels). Two practical trade-offs accompany this gain:
+I measured how far apart two edits moved the target score on the same picture. A smaller gap means more similar effects. The unit is a change in log odds, explained in Section 3 of the [report](docs/report/).
 
-- **Recognition trade-off.** In a post-hoc check across the other three validation panels on S4–S6, mean recognition AUROC slipped from `0.9986` (Rule A) to `0.9849` (Rule C).
-- **Behavioral scale boundary.** Matched-norm edits shifted six-choice target margins reliably in the expected direction, yet none of the **1,720** P4 insertions changed any of the three answers—compared with **120/120** target flips for true pixel recoloring.
+| What changed? | Training runs | Recognition first | Contrast first |
+|---|---|---:|---:|
+| Pictures used to choose the feature | Original three | 0.071 | 0.024 |
+| Pictures used to choose the feature | New three | 0.169 | 0.017 |
+| Which SAE I used | Original three | 0.377 | 0.424 |
+| Which SAE I used | New three | 0.433 | 0.263 |
 
-[Five-rule comparison](SAE-Final/03_Results/P4/five_rules.csv) · [Six individual seeds](SAE-Final/03_Results/P4/six_seeds.csv) · [Full P4 results](SAE-Final/03_Results/P4/results.json) · [Exploratory three-seed subsets](replay/p4_subsets/subsets.csv)
+When I changed the selection pictures, contrast gave more consistent effects on average in both groups. **After retraining, the groups disagreed.** The gap grew in the original three runs and shrank in the new three. All six runs used the same 120 test scenes.
 
-## Study progression
+![Effect gaps for the two selection rules by training group and source of variation](docs/report/agreement.png)
 
-| Stage | Research question | Evidence |
+[Five rules on the new runs](SAE-Final/03_Results/P4/five_rules.csv) · [Each training run](SAE-Final/03_Results/P4/six_seeds.csv) · [Full results](SAE-Final/03_Results/P4/results.json) · [Exploratory groups of three](replay/p4_subsets/subsets.csv)
+
+## Follow the experiments
+
+| Stage | Question | Evidence |
 |---|---|---|
-| E5 | Do matched color features produce expected directional shifts on held-out scenes? | [Baseline results](research/baseline/reports/e5_results/summary.md) |
-| P1 | How does forced runner-up replacement compare against empirical validation reselection? | [Replacement & reselection](SAE-Final/03_Results/P1/) |
-| P2 | How much cross-seed dispersion comes from active-token support versus decoder direction? | [Full & equal-count masks](SAE-Final/03_Results/P2/) |
-| P3 | How do five explicit ranking rules perform across four fresh panels and 240 new scenes? | [Five-rule results](replay/p3_effects/summary_en.md) |
-| P4 | Do selection gains replicate across three fresh training seeds (S4–S6) on 120 new scenes? | [Six-seed replication](SAE-Final/03_Results/P4/) |
+| E5 | Does strengthening a feature raise its color’s score? | [Baseline](research/baseline/reports/e5_results/summary.md) |
+| P1 | How often does a different feature win when I resample the pictures? | [Top two features and repeated selection](SAE-Final/03_Results/P1/) |
+| P2 | How much does it matter where I apply an edit? | [Changing locations and directions](SAE-Final/03_Results/P2/) |
+| P3 | How do five selection rules compare on new pictures? | [240 scenes](replay/p3_effects/summary_en.md) |
+| P4 | Do the results hold with three additional SAEs? | [All six runs on 120 fresh scenes](SAE-Final/03_Results/P4/) |
 
-## Offline verification
+## Check the numbers on a CPU
 
-Verification from the repository root runs entirely offline on CPU with Python 3.10+ and NumPy:
+From the repository root, use Python 3.10+ and the pinned dependencies.
 
 ```sh
 python -m pip install -r requirements.txt
+python -B scripts/check_report.py
 python -B scripts/verify.py
 ```
 
-The script checks all 176 release hashes, runs 173 unit tests, reconstructs E5 and P1–P4 statistics from saved measurements in a temporary directory, and verifies every published table. See [docs/reproduction.md](docs/reproduction.md) for individual verification stages, [research/](research/) for ranking and analysis code, and [docs/provenance.md](docs/provenance.md) for code provenance and disclosure.
+The first check reproduces the opening example, the counts above and the red-feature comparison. The full replay checks 176 archived files, runs 173 tests and recomputes the original experiment summaries. The [reproduction guide](docs/reproduction.md) explains which measurements are available. No GPU is needed for these checks.
 
----
+## Earlier version and credits
 
-I established the overall project framework, led the iterative experimental design, and made all final scientific decisions; AI tools assisted within that loop with drafting candidate plans, implementing and running code, analyzing results, generating figures, and editing prose (see Section 8.1 of the report).
+[Original course PDF](SAE-Final/01_Submission/Junqi_Mao_SAE_Seed_Consistency_P4.pdf) · [Original Word file](SAE-Final/02_Reading/Junqi_Mao_SAE_Seed_Consistency_P4.docx) · [原版中文解读](SAE-Final/README.md) · [Code origins and AI assistance](docs/provenance.md)
+
+I chose the questions and made the final experimental decisions. AI tools assisted with the research, code, analysis, figures and writing, including this revision. The original course archive is unchanged.
