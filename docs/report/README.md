@@ -1,4 +1,4 @@
-# Can a color feature change a model’s answer?
+# Can we reproduce the effect of a color feature?
 
 Junqi Mao, NYU, CSCI-GA 3033, Fall 2026
 
@@ -6,79 +6,90 @@ Junqi Mao, NYU, CSCI-GA 3033, Fall 2026
 
 ## Abstract
 
-I asked Qwen2-VL to name an object’s color. Without changing the picture, I strengthened one internal feature associated with a different color. In 1,703 of 1,720 edits on 120 pictures of colored shapes, the intended color gained probability relative to the five other choices. At the strengths tested, it never ranked first. Recoloring the object changed the answer in every scene.
+Two researchers use different pictures to find a signal for yellow inside the same model. If they strengthen the signals they find, will the model favor “yellow” by the same amount on the same test picture?
 
-A sparse autoencoder helps find patterns inside a model. I trained six of these tools and compared two main rules for choosing a feature. One asked **how often** a feature responded more strongly to the target color than to another color. The other asked **how much more** it responded on average. When I varied the examples used to pick a feature, the second rule generally produced more consistent score changes. Across training runs, it improved agreement in one group of three runs and reduced it in the other.
+I compared five ways to find a signal in Qwen2-VL. One asks **how often** it responds more to yellow objects than to other colors. Another asks **how much more**. The second rule gave more consistent effects on average across sets of pictures. When I retrained the tool that finds these signals, the second rule improved agreement in one group of three runs and reduced it in the other.
 
-## 1. The orange circle
+## 1. Two searches for yellow, one orange circle
 
-“What color is the object on the right?” Of the six color words I scored, the model ranked orange first. Could I get it to choose yellow by changing how it represented the circle? I strengthened a pattern that responds to yellow objects. I call this pattern a **color feature**.
+Why test a signal for yellow on an orange circle? If the signal influences the answer, strengthening it should make “yellow” more likely even when the picture stays the same.
 
-| Original picture | Stronger yellow feature | Circle recolored |
-| :---: | :---: | :---: |
-| <img src="orange.png" alt="Red square on the left and orange circle on the right" width="152"> | <img src="orange.png" alt="Red square on the left and orange circle on the right" width="152"> | <img src="yellow.png" alt="Red square on the left and yellow circle on the right" width="152"> |
-| “orange”<br>Yellow’s share 0.67% | “orange”<br>Yellow’s share 2.59% | “yellow”<br>Yellow’s share 99.91% |
+I looked for patterns inside the model that responded to yellow objects. Using the same rule on two sets of example pictures, I found a different pattern, or **feature**, each time. On a separate test picture, I strengthened one feature at a time by the same amount.
 
-**Figure 1.** The closest any feature edit came to changing the answer. The first two pictures are identical. Yellow’s share is its probability divided by the total probability of the six color choices. I selected this example after reviewing all 1,720 edits.
+### What do the percentages mean?
 
-Yellow’s share nearly quadrupled. Before the edit, the model gave orange 148 times as much probability as yellow. Afterward, it still gave orange about 38 times as much. Changing the circle’s pixels put yellow in first place.
+I asked, “What color is the object on the right?” I added the probabilities the model gave six possible answers and called that total **100%**. The yellow column shows how much of that total went to “yellow.” The word with the largest share wins.
 
-Across the entire test, the **highest** share any intended color reached after a feature edit was **2.59%**. After I recolored the object, the **lowest** share was **97.60%**. How much did the feature edits move the scores, and would that change hold up if I repeated the experiment?
+<img src="orange.png" alt="The single test picture shared by all three rows. A red square on the left and an orange circle on the right." width="158">
 
-## 2. What does it mean to repeat the experiment?
+| Feature used | Yellow | Orange | Other four | Answer |
+| --- | ---: | ---: | ---: | --- |
+| None | **0.67%** | 99.23% | 0.10% | Orange |
+| From set 1 | **2.59%** | 97.33% | 0.08% | Orange |
+| From set 2 | **1.40%** | 98.49% | 0.10% | Orange |
 
-I kept the vision-language model, Qwen2-VL-7B-Instruct <sup>[1](https://arxiv.org/abs/2409.12191)</sup>, fixed. I retrained only the tool that finds features inside it.
+**Figure 1.** Each row is one prediction on the same picture. “Other four” combines red, blue, green and purple. Totals reflect rounding. I chose this example after testing because the first edit came closest to changing the answer.
 
-### How a feature gets a color label
+Yellow started at **0.67%**. The feature from set 1 raised it to **2.59%**. The feature from set 2 raised it to **1.40%**. Orange still received more than 97% each time.
 
-Qwen2-VL represents each image region as a list of numbers. A **sparse autoencoder** (SAE) <sup>[2](https://proceedings.iclr.cc/paper_files/paper/2025/hash/42ef3308c230942d223c411adf182c88-Abstract-Conference.html)</sup> learns patterns it can combine to reconstruct that list. Each SAE in this study learned 4,096 patterns, called features, and kept the 32 strongest responses per region.
+Across 120 pictures, 1,703 of 1,720 edits raised the intended color’s share. None changed the winning answer. **Could a different search rule make the size of that increase more predictable?**
 
-The features come without names. I looked for one that responded more strongly to yellow objects than to objects of other colors. I added a fixed amount of its pattern to the model’s representation of the circle and let the rest of the model score the answers.
+## 2. Why did the two searches disagree?
 
-### When should we choose the feature?
+I kept the vision-language model, Qwen2-VL-7B-Instruct <sup>[1](https://arxiv.org/abs/2409.12191)</sup>, fixed. As it processes a picture, it represents each image region with a list of numbers. A **sparse autoencoder** (SAE) <sup>[2](https://proceedings.iclr.cc/paper_files/paper/2025/hash/42ef3308c230942d223c411adf182c88-Abstract-Conference.html)</sup> learns patterns in those lists. Mine learned 4,096 features and kept the 32 strongest responses per region. To strengthen a feature, I added a small amount of its pattern to the numbers representing the circle.
 
-A feature that reliably detects a concept may have little influence on an answer <sup>[3](https://aclanthology.org/2025.emnlp-main.519/), [4](https://arxiv.org/abs/2610.15850)</sup>. Öztürk et al. tested five candidates per concept and selected the one that best prompted a model to mention it <sup>[5](https://arxiv.org/abs/2612.17128)</sup>. My question comes one step earlier. If I have to pick a single feature **before I see its effect**, can I count on the result?
+### A single pair decided the comparison
 
-### What counts as a repeat?
+To find a yellow feature, I paired each yellow object in the example pictures with every object of another color. For each feature I asked how often the yellow object produced the stronger response. I call this rule **recognition first**.
 
-Two SAEs trained on the same data can learn different features <sup>[6](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3c1fe56b043848b211030c202764c6a7-Abstract-Conference.html), [7](https://aclanthology.org/2026.acl-long.99/)</sup>. Li matched features across two SAEs, then checked whether removing either one changed a vision encoder’s output in similar ways <sup>[8](https://arxiv.org/abs/2611.34637)</sup>. I asked whether two researchers would get similar effects if each searched independently for a yellow feature using the same rule.
+The second set had 72 yellow objects and 408 others. That made 29,376 pairs. On this set, the feature from set 1 ranked another color above yellow **just once**. The feature from set 2 ranked every pair correctly. That one pair decided which feature won.
+
+On the orange circle, the feature from set 1 raised yellow’s share more. The same held on the other 19 test pictures. The better detector on set 2 produced the smaller effect **all 20 times**.
+
+An alternative, **contrast first**, compares the average response to yellow with the average for other colors. It picked the first feature on both sets. Both searches would then give yellow the same 2.59% share on the circle. Section 5 tests whether this advantage holds more widely.
+
+### Two ways to repeat the experiment
+
+Studies of language models distinguish what activates a feature from what it makes the model say <sup>[3](https://aclanthology.org/2025.emnlp-main.519/), [4](https://arxiv.org/abs/2610.15850)</sup>. Öztürk et al. tried five candidates and chose the one that most encouraged a concept mention <sup>[5](https://arxiv.org/abs/2612.17128)</sup>. I wanted to know how well I could choose **before seeing the effects**.
+
+SAEs trained on the same data can differ <sup>[6](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3c1fe56b043848b211030c202764c6a7-Abstract-Conference.html), [7](https://aclanthology.org/2026.acl-long.99/)</sup>. Li paired features across SAEs and compared the effects of removing them <sup>[8](https://arxiv.org/abs/2611.34637)</sup>. I searched each SAE independently.
 
 | Comparison | What changes | What stays fixed |
 | --- | --- | --- |
 | New examples | The pictures used to select the color feature | The trained SAE and the selection rule |
 | New training run | The SAE that learns the features | The selection pictures and the rule |
 
-**Table 1.** Both comparisons use the same test image, question, object region and step size at each location. I use the selection pictures only to choose a feature before measuring its effect on separate images.
+**Table 1.** I kept the test picture, question, object region and size of each step fixed in both comparisons.
 
-I trained six SAEs on the same Qwen2-VL representations. Each **random seed** changed the starting weights and the examples in each training batch. I used three runs to develop the study and three new runs to test the findings.
-
-All six SAEs used the same four sets of selection pictures. Each set contained 40 scenes with six variants per scene. The sets shared no scenes with one another or with the final test.
+I trained six SAEs. Each random seed changed the starting weights and training batches. I developed the study with three runs and tested the findings with three new ones. All runs shared four sets of example pictures, each with six variants of 40 scenes. No set shared scenes with another set or with the final test.
 
 ## 3. How far did the scores move?
 
-The **target color** is the answer I tried to encourage. In Figure 1 it was yellow. The final test used 20 new scenes for each of six targets (red, blue, green, yellow, purple and orange). I asked about the selected object’s color, the other object’s color and the selected object’s shape. The model answered all three questions correctly on every original image.
+The **target color** is the answer I tried to encourage. In Figure 1 it was yellow. The final test used 20 new scenes for each of six targets. I asked about the selected object’s color, the other object’s color and the selected object’s shape. The model answered all three questions correctly on every original image.
 
-I tried five selection rules for each color, training run and set of selection pictures. Many of the 720 selections pointed to the same feature. I counted 86 distinct combinations of run, color and feature and tested each on 20 scenes. That gave **1,720 edits on 120 scenes**. Many edits shared the same picture.
+I applied five rules to six colors, six training runs and four sets of example pictures. Many of the resulting 720 choices pointed to the same feature. I tested 86 distinct combinations of run, color and feature on 20 scenes each. That gave **1,720 edits on 120 scenes**.
 
-### A way to compare large and small changes
+### From percentages to a score
 
-Very small percentages can look identical after rounding. To compare edits, I used the **log odds** of the target color. I divided its probability by the combined probability of the other five colors and took the natural logarithm. Each extra point multiplies the odds by about 2.7.
+In Figure 1, yellow received 2.59% of the total after the first edit. The other five answers shared the remaining 97.41%. Dividing 2.59 by 97.41 gives the odds for yellow, about 1 to 38.
 
-I measured an edit by subtracting the original score from the new score. In Figure 1, strengthening the yellow feature raised the score by 1.38 points. Recoloring the circle raised it by 12.03 points.
+Some shares round to 0.00%. To keep those changes visible, I took the natural logarithm of the odds, using unrounded values. I call this the **score**. A one-point gain multiplies the odds by about 2.7.
+
+The two features in Figure 1 raised the score by 1.38 and 0.75 points. For comparison, I changed the circle itself from orange to yellow. Yellow’s share reached 99.91%. The score rose by 12.03 points.
 
 ![The largest score increase from a feature edit was 4.38. The smallest from recoloring was 11.80.](scale.png)
 
-**Figure 2.** Score changes for the target color. Thin lines span the full range, thick bars show the middle half, and white marks show medians. The largest gain from a feature edit fell below the smallest gain from recoloring.
+**Figure 2.** Changes in the target score. Thin lines span the full range, thick bars show the middle half, and white marks show medians. The largest gain from a feature edit fell below the smallest gain from recoloring.
 
-The score rose in 1,703 edits and fell in 17. None changed any of the three answers. After each edit I compared the winning color’s probability with the target’s. The median ratio was about **13,400 to 1**. The 38-to-1 lead in Figure 1 was unusually small. Recoloring changed the target answer in every scene and left the other two answers intact.
+The score rose in 1,703 edits and fell in 17. None changed any of the three answers. After an edit, the median ratio of the winning color’s probability to the target’s was about **13,400 to 1**. Recoloring changed the target answer in all 120 scenes and left the other two answers intact.
 
-### Was the gain specific to the chosen feature?
+### Would any edit have done as much?
 
-In the three new runs, the five rules produced average gains of 0.87 to 1.13 points. I also tried equally large edits in random directions and edits using features that responded about as often but recognized no color well. Both controls averaged within 0.03 points of zero. Random directions can vary <sup>[9](https://aclanthology.org/2026.blackboxnlp-1.73/)</sup>, so these averages describe the particular controls I tested.
+In the three new runs, the five rules produced average gains of 0.87 to 1.13 points. I tried equally large edits in random directions and used features that responded about as often but recognized no color well. Both controls averaged within 0.03 points of zero. Random directions can vary <sup>[9](https://aclanthology.org/2026.blackboxnlp-1.73/)</sup>, so these averages describe the controls I tested.
 
 ## 4. Which feature should represent a color?
 
-In an initial test on 40 scenes, strengthening a red feature raised the red score by 0.53 points on average in the first run, 1.34 in the second and 0.32 in the third. The largest gain was over four times the smallest. How much of that spread came from the choice of feature?
+I first noticed the problem with red. In an early test on 40 scenes, strengthening a red feature raised the red score by 0.53 points on average in the first run, 1.34 in the second and 0.32 in the third. The largest gain was over four times the smallest. How much of that spread came from the choice of feature?
 
 ### Two features tied at recognizing red
 
@@ -92,7 +103,7 @@ In the second run, I ranked 50 red objects and 430 other objects by each feature
 
 **Table 2.** The first two rows use the 480 objects I ranked. The last row uses 40 separate test scenes. Although the features tied at recognizing red, one raised the red score more than five times as much as the other.
 
-**Recognition first** rewards how often a red object outranks a nonred one. **Contrast first** rewards how much higher the average response is for red objects. Both rules exclude features that respond too rarely, respond too often or recognize the color poorly.
+The two red features illustrate a problem with ranking by recognition. Once a feature ranks every pair correctly, improving the separation between the two groups earns it no extra credit.
 
 The top two features tied on recognition in 14 of 18 cases (six colors across three runs). The original rule broke ties by the mean response where the feature was active on target objects. Here, both rules favored feature 719 over 2380.
 
@@ -111,9 +122,9 @@ Forcing a switch made feature choice look more important than retraining. Resele
 
 ## 5. Does the same rule work after retraining?
 
-I fixed all five rules before generating the four sets of selection pictures. My main test compared recognition first with contrast first. I measured agreement by the gap between two effects on the same picture. If one edit raises a score by 0.9 points and another by 0.3, the gap is 0.6 points. A zero gap means identical effects, even if both are weak.
+I measured repeatability by the **gap between two score changes** on the same picture. With recognition first, the gains for the orange circle were 1.38 and 0.75 points, a gap of 0.63. With contrast first, both searches chose the same feature, so the gap was zero. A smaller gap means closer agreement, even if both effects are weak.
 
-I tested the original three runs on another 240 scenes. Choosing by contrast reduced the average gap across selection sets from 0.073 to 0.021 points. Using contrast only to break ties did slightly better (0.018). I kept those rules and selection sets fixed for the final test. I evaluated all six runs on the same 120 fresh scenes.
+I fixed all five rules before generating the four sets of selection pictures. I tested the original three runs on another 240 scenes. Choosing by contrast reduced the average gap across selection sets from 0.073 to 0.021 points. Using contrast only to break ties did slightly better (0.018). I kept those rules and selection sets fixed for the final test. I evaluated all six runs on the same 120 fresh scenes.
 
 ![Changing the selection pictures produced smaller average gaps with contrast in both groups. Changing the SAE produced a smaller gap only in the new group.](agreement.png)
 
@@ -133,7 +144,7 @@ Among the three new runs, the gap fell from 0.433 to 0.263. Among the original t
 
 ### The same yellow feature won 400 times
 
-I tested the fourth SAE on 400 overlapping samples of pictures. Contrast picked the same yellow feature every time. How well did it recognize yellow on other pictures?
+I repeated the search with a different SAE from the one in Figure 1. For this fourth SAE I drew 400 overlapping samples of pictures. Contrast picked the same yellow feature every time. How well did it recognize yellow on other pictures?
 
 I compared a yellow object with an object of another color. How often did the feature respond more strongly to yellow? The average over all such pairs, counting ties as half, is a recognition measure called **AUROC**. The average AUROC was 0.8740 for contrast and 0.9996 for recognition first. That is about 87 versus nearly 100 correct rankings per 100 pairs. The difference was smaller when averaged over all colors in the three new runs.
 
@@ -157,9 +168,9 @@ In 236 of 240 scenes, the SAEs disagreed on how many locations to edit. Changing
 
 ## 7. Conclusion and limits
 
-The model kept calling the circle orange. That answer alone hides an almost fourfold increase in yellow’s share. The increase alone hides how far yellow still trailed. **Report both the score change and the distance to the leading answer.**
+Two searches for a yellow feature led to different edits on the same orange circle. Both times the model chose orange. Looking only at that answer would have hidden the difference between the two effects. **Report how far the target moved and how far it still trailed.**
 
-With a trained SAE, I would start by comparing average responses across colors and then check recognition on separate images. After retraining the SAE, I would measure the effect again. The same rule improved agreement among the three new runs and reduced it among the original three.
+I would start with contrast when choosing a feature from a trained SAE, then check recognition on separate pictures. After retraining the SAE, I would measure the effect again. Contrast improved agreement among the three new runs and reduced it among the original three.
 
 ### Could a different edit change the answer?
 
@@ -183,7 +194,7 @@ I chose the questions and made the final experimental decisions. AI tools assist
 
 ### Model and training data
 
-I used block 7 (index 6) of Qwen2-VL-7B-Instruct (revision eed13092, BF16). At its output, each 448 × 448 image has 256 tokens of 3,584 numbers each. I ranked answers by the sum of their token log probabilities.
+I used block 7 (index 6) of Qwen2-VL-7B-Instruct (revision eed13092, BF16). At its output, each 448 × 448 image has 256 tokens of 3,584 numbers each. I summed each answer’s token log probabilities and exponentiated the sum. In Figure 1’s first edit, the probability of “yellow” was 0.00431. The six probabilities totaled 0.16620. Yellow’s share was 0.00431 ÷ 0.16620 ≈ 2.59%.
 
 I split the original 200 scenes into 120 for training, 40 for selection and 40 for testing. Each had six image variants that stayed together. I trained each TopK SAE on the same 184,320 tokens for 10,000 Adam steps, with 4,096 tokens per step, learning rate 0.0005 and auxiliary loss weight 1/32. Each SAE left 3.71% to 3.76% of the validation variance unexplained.
 
@@ -199,7 +210,7 @@ I first measured the step needed to reach the mean active response for that colo
 
 I compared six pairs of selection sets within each run and three pairs of runs within each set. The 108 comparisons of sets (6 pairs × 6 colors × 3 runs) share data. I took absolute differences on each image before averaging, with equal weight for each color. For the planned comparison on the new runs, I drew 10,000 samples of whole scenes within each color, keeping rules paired, for the 97.5% interval.
 
-I calculated the color shares, probability ratios, counts of score increases, Figure 2 and the response differences in Table 2 after the study, using saved data.
+I used saved data for the later analyses in Figures 1 and 2, Section 2’s yellow example, probability ratios, counts of score increases and Table 2’s response differences. Figure 1 uses SAE 5 and features 1613 and 752 from sets 1 and 2.
 
 The archive labels the candidate, location, rule and replication tests P1 through P4. Table 4 follows the archived rule order A through E.
 

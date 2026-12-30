@@ -1,24 +1,39 @@
-# Can a color feature change a model’s answer?
+# Can we reproduce the effect of a color feature?
 
 Junqi Mao · NYU Honors Machine Learning · Fall 2026
 
 **[Read the revised report](docs/report/)** · [PDF](docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [Word](docs/report/Junqi_Mao_Color_Features_Revised.docx) · [Related papers](docs/related-work.md) · [Reproduce the results](docs/reproduction.md)
 
-Qwen2-VL called the circle on the right **orange**. I kept the picture fixed and strengthened a pattern inside the model that responded to yellow objects. Yellow’s share of the probability assigned to the six color choices nearly quadrupled. Orange still led by 38 to 1.
+Two researchers use different pictures to find a signal for yellow inside the same model. They strengthen the signals they find by the same amount. **Will the two edits have the same effect on a picture neither researcher used to choose a signal?**
 
-| Original picture | Stronger yellow feature | Circle recolored |
-| :---: | :---: | :---: |
-| <img src="docs/report/orange.png" alt="Red square and orange circle" width="150"> | <img src="docs/report/orange.png" alt="The same red square and orange circle" width="150"> | <img src="docs/report/yellow.png" alt="Red square and yellow circle" width="150"> |
-| Orange · 0.67% for yellow | Orange · 2.59% for yellow | Yellow · 99.91% for yellow |
+## One test picture, two searches
 
-I picked [this example](SAE-Final/04_Replay/formal/p4_formal_yellow_009.json) because it came closest to changing the answer. In **1,703 of 1,720** internal edits, the intended color gained ground. It won **zero** times at the strengths tested. Recoloring the object changed the answer in **120 of 120** scenes. Several edits used the same picture.
+<img src="docs/report/orange.png" width="154" alt="The test picture for every row. A red square on the left and an orange circle on the right.">
 
-## Would the same feature win next time?
+I asked Qwen2-VL, “What color is the object on the right?” For each prediction I added up the probabilities of six possible answers and called their sum **100%**. The percentage for yellow is its share of that total. The answer is the word with the largest share.
 
-A sparse autoencoder (SAE) learns features from the model’s internal representations. I trained six SAEs on the same data and used separate pictures to choose a feature for each color. Two rules ask slightly different questions.
+I kept this picture fixed. I used two separate sets of other pictures to look for an internal pattern, or **feature**, that responds to yellow. The same rule picked different features. I strengthened each in a separate test.
 
-- **Recognition first (A).** How often does a yellow object elicit a stronger response than another color?
-- **Contrast first (C).** How much stronger is the response to yellow, on average?
+| Feature used | Yellow | Orange | Other four | Answer |
+|---|---:|---:|---:|---|
+| None | **0.67%** | 99.23% | 0.10% | Orange |
+| From set 1 | **2.59%** | 97.33% | 0.08% | Orange |
+| From set 2 | **1.40%** | 98.49% | 0.10% | Orange |
+
+“Other four” includes red, blue, green and purple. Values are rounded. I picked [this example](SAE-Final/04_Replay/formal/p4_formal_yellow_009.json) after testing because the first edit came closest to changing the answer.
+
+Orange won every time, yet the increase for yellow depended on which pictures I used to find a feature. Across 120 test scenes, **1,703 of 1,720** edits increased the intended color’s share. None changed the winning answer at the strengths tested. [Recoloring the object](docs/report/yellow.png) changed the answer in all 120 scenes.
+
+## Why did the choice change?
+
+A sparse autoencoder (SAE) learns patterns in the numbers the model computes for a picture. I compared five ways to choose a feature from those patterns. Two of the rules explain the result above.
+
+- **Recognition first (A)** asks how often a yellow object gets a stronger response than an object of another color. On the second set, the first feature got one of 29,376 pairs wrong. The other got them all right and won. Yet it raised yellow’s share less on all 20 test pictures for yellow.
+- **Contrast first (C)** asks how much higher the average response is to yellow objects. This rule picked the first feature on both sets. Both choices therefore give the same result on the orange circle, **2.59%** for yellow.
+
+These comparisons describe two features in one trained SAE. I used all six colors and six training runs to check how far the result extended.
+
+## Did the effect repeat across pictures and training runs?
 
 I measured how far apart two edits moved the target score on the same picture. A smaller gap means more similar effects. The unit is a change in log odds, explained in Section 3 of the [report](docs/report/).
 
@@ -55,7 +70,7 @@ python -B scripts/check_report.py
 python -B scripts/verify.py
 ```
 
-The first check reproduces the opening example, the counts above and the red-feature comparison. The full replay checks 176 archived files, runs 173 tests and recomputes the original experiment summaries. The [reproduction guide](docs/reproduction.md) explains which measurements are available. No GPU is needed for these checks.
+The first check reconstructs this example, the yellow ranking on the two sets of pictures, the 20 paired edits and the red-feature comparison. The full replay checks 176 archived files, runs 173 tests and recomputes the original experiment summaries. The [reproduction guide](docs/reproduction.md) explains which measurements are available. No GPU is needed for these checks.
 
 ## Earlier version and credits
 

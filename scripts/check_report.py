@@ -1,4 +1,4 @@
-"""Check the revised paper against saved measurements. Run with Python 3.10+.
+"""Check the revised paper against saved measurements. Use Python 3.10+ and NumPy.
 
 The P4 calculation uses stored answer scores. The P1 comparison combines
 published pairs and effects with four aggregate response summaries exported
@@ -54,10 +54,15 @@ def compute(root):
                 probs = score['log_probs']
                 assert probs[score['prediction']] == max(probs.values())
             p = {k: math.exp(v) for k, v in lp.items()}
-            share = p[t] / sum(p.values())
+            total = sum(p.values())
+            share = p[t] / total
+            others = sum(v for k, v in p.items() if k not in (o, t)) / total
+            assert math.isclose(p[o] / total + share + others, 1.0, abs_tol=1e-12)
             margin = math.log(p[t]/sum(v for k,v in p.items() if k != t))
             assert abs(margin-scores[0]['margin']) < 1e-7
             return {'scene': path.stem, 'target': t, 'original': o, 'share':share,
+                    'target_probability': p[t], 'six_color_probability': total,
+                    'original_color_share': p[o] / total, 'other_four_share': others,
                     'margin':margin, 'old_over_target':p[o]/p[t],
                     'lead_over_best_other': lp[t] - max(v for k,v in lp.items() if k != t),
                     'answers':[s['prediction'] for s in scores]}
@@ -103,8 +108,37 @@ def compute(root):
     assert (example['scene'],example['seed'],example['feature']) == ('p4_formal_yellow_009',5,1613)
     original, = [q for q in inputs if q['scene']==example['scene']]
     pixel, = [q for q in pixels if q['scene']==example['scene']]
-    assert round(100*example['share'],2)==2.59
+    # Figure 1. Each row is a separate prediction on the same picture.
+    # Normalize within the six candidate answers, before rounding any entries.
+    assert original['original'] == 'orange' and original['target'] == 'yellow'
+    for row, displayed in [(original, [99.23, 0.67, 0.10]), (example, [97.33, 2.59, 0.08])]:
+        shares = [row[k] for k in ('original_color_share', 'share', 'other_four_share')]
+        assert [round(100 * v, 2) for v in shares] == displayed
+        assert math.isclose(sum(displayed), 100.0, abs_tol=1e-12)
+        assert row['answers'][0] == 'orange'
+    assert round(100 * (example['share'] - original['share']), 3) == 1.925
+    assert round(example['target_probability'], 5) == 0.00431
+    assert round(example['six_color_probability'], 5) == 0.16620
+    assert round(100 * pixel['share'], 2) == 99.91
+    assert round(example['effect'], 2) == 1.38 and round(pixel['effect'], 2) == 12.03
     assert round(min(q['share'] for q in pixels)*100,2)==97.60
+    # The first two sets of example pictures led the same rule to different
+    # features. Roles can repeat, so compare each distinct edit only once.
+    roles = {(r['method'], r['panel']): r['feature'] for r in selection
+             if r['color'] == 'yellow' and r['seed'] == 5}
+    assert [roles['A', f'V{i}'] for i in range(1, 5)] == [1613, 752, 1613, 1613]
+    assert [roles['C', f'V{i}'] for i in range(1, 5)] == [1613] * 4
+    yellow = {(r['scene'], r['feature']): r for r in rows
+              if r['target'] == 'yellow' and r['seed'] == 5}
+    other = yellow[example['scene'], 752]
+    assert [round(100 * other[k], 2) for k in
+            ('original_color_share', 'share', 'other_four_share')] == [98.49, 1.40, 0.10]
+    assert other['answers'][0] == 'orange' and round(other['effect'], 2) == 0.75
+    assert round(example['effect'] - other['effect'], 2) == 0.63
+    scenes = {key[0] for key in yellow}
+    assert len(scenes) == 20
+    assert all(yellow[scene, 1613]['effect'] > yellow[scene, 752]['effect'] > 0
+               for scene in scenes)
     ratios = [math.exp(-q['lead_over_best_other']) for q in rows]
     assert round(min(ratios)) == 38 and round(median(ratios), -2) == 13400
     assert [round(x, 2) for x in describe([r['effect'] for r in rows])] == [
@@ -123,7 +157,46 @@ def compute(root):
             'leader_over_target_after_edit_median':median(ratios),
             'internal_five_number':describe([x['effect'] for x in rows]),
             'recolor_five_number':describe([x['effect'] for x in pixels]),
-            'example':[original, example, pixel]}
+            'example':[original, example, pixel], 'second_selection': other,
+            'larger_gain_with_first_feature_out_of_20': len(scenes)}
+
+
+def check_yellow_ranking():
+    """Recount the comparisons behind the worked example using the P4 cache."""
+    import numpy as np
+    root = ROOT / 'SAE-Final/04_Replay'
+    hashes = read(root / 'lock.json')['files']
+    out = {}
+    for panel in ('V1', 'V2'):
+        name = f'{panel}/seed5.npz'
+        path = root / 'validation' / name
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == hashes[name]
+        with np.load(path, allow_pickle=False) as arr:
+            yellow = arr['colors'] == 'yellow'
+            codes = arr['codes'].astype(float)
+            groups = sorted(set(arr['groups']))
+            n = sum(int(arr[g + '_n_tokens'].item()) for g in groups)
+            count = sum(arr[g + '_frequency_count'].astype('int64') for g in groups)
+        assert len(groups) == 40 and codes.shape == (480, 4096)
+        results = {}
+        for feature in (1613, 752):
+            assert 0.01 <= count[feature] / n <= 0.50
+            yes, no = codes[yellow, feature], codes[~yellow, feature]
+            differences = yes[:, None] - no[None, :]
+            misses = int((differences < 0).sum())
+            ties = int((differences == 0).sum())
+            assert 1 - (misses + 0.5 * ties) / differences.size >= 0.80
+            results[feature] = dict(misses=misses, ties=ties,
+                                    contrast=float(yes.mean() - no.mean()))
+        assert results[1613]['contrast'] > results[752]['contrast']
+        out[panel] = dict(yellow=len(yes), other=len(no), pairs=differences.size,
+                          features=results)
+    v2 = out['V2']
+    assert (v2['yellow'], v2['other'], v2['pairs']) == (72, 408, 29376)
+    assert [(v2['features'][f]['misses'], v2['features'][f]['ties'])
+            for f in (1613, 752)] == [(1, 0), (0, 0)]
+    assert out['V1']['features'][1613]['misses'] == out['V1']['features'][1613]['ties'] == 0
+    return out
 
 
 def check_candidates():
@@ -172,5 +245,6 @@ def check_candidates():
 
 
 if __name__ == '__main__':
-    result = {'P4': compute(ROOT / 'SAE-Final/04_Replay'), 'P1': check_candidates()}
+    result = {'P4': compute(ROOT / 'SAE-Final/04_Replay'),
+              'yellow_ranking': check_yellow_ranking(), 'P1': check_candidates()}
     print(json.dumps(result, indent=2))

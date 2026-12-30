@@ -10,7 +10,17 @@ python -B scripts/verify.py
 
 ## Checking the revised report
 
-[The report checker](../scripts/check_report.py) needs only the Python standard library. It checks the 120 saved scene records against the original P4 hashes, reads all six color scores and recomputes the shares, answer counts, winning margins and ranges in Figures 1 and 2. For the [orange circle](../SAE-Final/04_Replay/formal/p4_formal_yellow_009.json), use training run 5 and feature 1613. The example was selected after testing as the closest any edit came to changing the answer.
+[The report checker](../scripts/check_report.py) uses Python and NumPy. It verifies the hashes of the 120 saved P4 scene records, reconstructs the color shares, answer counts and winning margins, and checks the distributions in Figure 2. The worked example below was chosen after testing. It is the closest any tested edit came to changing the answer.
+
+### How to read the orange circle
+
+1. **Keep the test picture fixed.** Open the [saved scores](../SAE-Final/04_Replay/formal/p4_formal_yellow_009.json) for the right-hand circle. Read the first question under each condition. Use the unedited baseline, then `main_s5_f1613` and `main_s5_f752`. The rows in Figure 1 are separate predictions.
+2. **Calculate one row at a time.** Exponentiate each of the six log probabilities. Divide the result for yellow by their sum. For feature 1613, yellow gets about 0.00431 out of 0.16620, or 2.59%. The same calculation gives 0.67% before editing and 1.40% with feature 752. The displayed shares are rounded only after division.
+3. **Trace each choice.** The [selection records](../SAE-Final/04_Replay/roles.json) identify the winners for yellow in SAE 5. Rule A chose feature 1613 with V1 and feature 752 with V2. Rule C chose 1613 on both. When two choices refer to the same feature, they use the same stored test outcome. They do not count as independent observations.
+4. **Count the pairs.** The checker reads the saved responses for [V1](../SAE-Final/04_Replay/validation/V1/seed5.npz) and [V2](../SAE-Final/04_Replay/validation/V2/seed5.npz). V2 has 72 yellow and 408 other objects. Among their 29,376 pairs, feature 1613 reversed one pair and feature 752 reversed none. Neither tied on a pair. Both passed the original eligibility checks.
+5. **Compare the edits.** In every one of the [20 scenes with yellow as the target](../SAE-Final/04_Replay/formal/), feature 1613 raised the yellow score more than 752. On the orange circle, subtracting the original log odds from each edited value gives gains of 1.38 and 0.75. The absolute gap is 0.63 log-odds points. Under Rule C both sets selected the same feature, giving a gap of zero. These are descriptive checks within one SAE. The full study compares all six colors and all six SAEs.
+
+### Other tables and figures
 
 For Tables 2 and 3, the script reads the [original feature ranking](../research/baseline/frozen/matching.json) and [saved effects and selections](../replay/p1_p2/data.json). It checks the two red features, counts how often resampling changed the winner, and compares forced replacement with the differences across runs.
 
