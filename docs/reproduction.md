@@ -30,7 +30,7 @@ Runs strictly offline without downloading anything:
 Heavy archived bundles (`SAE-Final/` 37.5 MB, `replay/` 8.8 MB, `research/baseline/shards/` 13.3 MB, and 14 archived GPU/reference scripts) are preserved byte-for-byte in the immutable [`v1.0-archive`](https://github.com/SAA0817/sae-color-steering/releases/tag/v1.0-archive) Release (`sae-color-steering-snapshot-v1.0.zip`, 31.9 MB).
 
 ```sh
-# Download, SHA-256 verify, cache in .archive/<sha256>/, and run the complete original replay
+# Download, SHA-256 verify, cache in .archive/<sha256[:16]>/, and run the complete original replay
 python -B scripts/verify.py --fetch-archive
 
 # Or verify strictly offline against a local snapshot ZIP (zero network calls)

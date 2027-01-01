@@ -98,6 +98,48 @@ class FetchArchiveSecurityTests(unittest.TestCase):
                 fetch_archive.extract_verified_zip(bad_zip, staging, manifest, members)
             self.assertFalse(staging.exists())
 
+    def test_cache_dir_uses_16_char_prefix_and_verifies_full_64_char_marker(self):
+        manifest = fetch_archive.load_archive_manifest(ROOT / "archive_manifest.json")
+        full_sha = manifest["assets"]["snapshot_zip"]["sha256"]
+        with tempfile.TemporaryDirectory() as tmp:
+            cache_dir = Path(tmp) / ".archive"
+            target = fetch_archive.cache_target_dir(cache_dir, full_sha)
+            self.assertEqual(target.name, full_sha[:16])
+            target.mkdir(parents=True)
+            fetch_archive.write_verified_marker(target, manifest)
+            fetch_archive.verify_marker(target, manifest)
+
+            marker_path = target / fetch_archive.VERIFIED_MARKER
+            tampered = json.loads(marker_path.read_text(encoding="utf-8"))
+            tampered["archive_sha256"] = "0" * 64
+            marker_path.write_text(json.dumps(tampered), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                fetch_archive.verify_marker(target, manifest)
+
+    def test_cli_accepts_cache_root_alias_and_url_flag(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            empty_cache = Path(tmp) / "empty-archive"
+            proc = subprocess.run(
+                [sys.executable, "-B", str(ROOT / "scripts/verify.py"),
+                 "--archive", "--cache-root", str(empty_cache)],
+                cwd=ROOT,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                encoding="utf-8",
+            )
+            self.assertNotEqual(proc.returncode, 0)
+            self.assertIn("Verified archive cache not found", proc.stderr + proc.stdout)
+
+            proc_url = subprocess.run(
+                [sys.executable, "-B", str(ROOT / "scripts/verify.py"), "--url", "https://example"],
+                cwd=ROOT,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                encoding="utf-8",
+            )
+            self.assertNotEqual(proc_url.returncode, 0)
+            self.assertIn("--url requires --fetch-archive", proc_url.stderr)
+
 
 class VerifyAndReportScriptTests(unittest.TestCase):
     def test_verify_archive_refuses_missing_cache_without_downloading(self):

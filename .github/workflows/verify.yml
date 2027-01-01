@@ -48,7 +48,12 @@ jobs:
         run: python -B scripts/verify.py
 
   full-archive-replay:
-    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event_name == 'schedule' ||
+      (github.event_name == 'pull_request' &&
+      (github.head_ref == 'feat/slim-v2' ||
+      contains(github.event.pull_request.labels.*.name, 'full-replay')))
     runs-on: ubuntu-latest
 
     steps:

@@ -152,8 +152,18 @@ def build_isolated_workspace(cached_snapshot, workspace_root, manifest, repo_roo
         require(hashlib.sha256(git_bytes).hexdigest() == expected,
                 f"Frozen digest mismatch for {rel}")
 
-    shutil.copytree(cached_snapshot, workspace_root, symlinks=False,
-                    copy_function=shutil.copyfile)
+    def binary_copy(src, dst):
+        with fetch_archive.win_path(src).open("rb") as fin:
+            with fetch_archive.win_path(dst).open("wb") as fout:
+                shutil.copyfileobj(fin, fout, length=1024 * 1024)
+
+    shutil.copytree(
+        fetch_archive.win_path(cached_snapshot),
+        fetch_archive.win_path(workspace_root),
+        symlinks=False,
+        ignore=shutil.ignore_patterns(fetch_archive.VERIFIED_MARKER),
+        copy_function=binary_copy,
+    )
 
     # Pre-stage the shared S1-S3 validation caches for P3 selection replay inside the workspace.
     p3_data = workspace_root / "replay/p3_selection/data"
@@ -317,7 +327,7 @@ def main(argv=None):
     mode.add_argument(
         "--archive",
         action="store_true",
-        help="Run full offline replay from a verified local .archive/<sha256>/ cache.",
+        help="Run full offline replay from a verified local .archive/<sha256[:16]>/ cache.",
     )
     mode.add_argument(
         "--fetch-archive",
@@ -330,10 +340,16 @@ def main(argv=None):
         help="Local snapshot ZIP path for --fetch-archive (no network download).",
     )
     parser.add_argument(
+        "--url",
+        help="Override Release asset download URL for --fetch-archive.",
+    )
+    parser.add_argument(
         "--cache-dir",
+        "--cache-root",
+        dest="cache_dir",
         type=Path,
         default=fetch_archive.DEFAULT_CACHE_DIR,
-        help="Directory holding the verified .archive/<sha256>/ cache.",
+        help="Directory holding the verified .archive/<sha256[:16]>/ cache.",
     )
     parser.add_argument(
         "--only",
@@ -344,6 +360,8 @@ def main(argv=None):
 
     if args.local_asset and not args.fetch_archive:
         parser.error("--local-asset requires --fetch-archive")
+    if args.url and not args.fetch_archive:
+        parser.error("--url requires --fetch-archive")
 
     archive_mode = args.archive or args.fetch_archive
     if args.only in ARCHIVE_ONLY_STAGES and not archive_mode:
@@ -371,7 +389,7 @@ def main(argv=None):
             "fetch",
             fetch_archive.ensure_archive,
             args.local_asset,
-            None,
+            args.url,
             ROOT / "archive_manifest.json",
             args.cache_dir,
             ROOT,
