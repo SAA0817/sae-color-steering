@@ -25,7 +25,7 @@ All release files inside `SAE-Final/` are checksummed in [SAE-Final/SHA256SUMS.t
 |---|---|
 | [Baseline](../research/baseline/) | Code from the initial E5 study, frozen matching, all 21 evaluation shards, and analysis scripts (PyTorch is imported lazily inside the tensor-edit builder so offline tests need only NumPy). |
 | [P1 and P2](../research/p1_p2/) | Reselection analysis, crossed support/direction contrasts, unit tests, and portable inference functions taking output paths explicitly. |
-| [Common ranking code](../research/rank_rules/probe.py) | The five ranking rules shared by P3 and P4, adapted to relative paths with identical ranking logic (original SHA-256 `49abe07e00fb6b9424a429259f6af48a3b2d21642daae39f38dde0b1431b6665`; portable copy `b5ed4d7b6f0024ef72dcb10eb1633d60a49679555ab7562507f563716980260d`). |
+| [Common ranking code](../research/rank_rules/probe.py) | Hash-locked five-rule ranking logic (`pick`, `standardized_delta`) imported by P3 and P4 selection adapters (original SHA-256 `49abe07e00fb6b9424a429259f6af48a3b2d21642daae39f38dde0b1431b6665`; archived copy `b5ed4d7b6f0024ef72dcb10eb1633d60a49679555ab7562507f563716980260d`). Its standalone `main()` entry point still references the original multi-repo workspace layout and is preserved unmodified to keep the P3/P4 hash lock intact. |
 | [P3](../research/p3/) and [P4](../research/p4/) | Feature selection, activation extraction, intervention, and statistical analysis routines documenting how the GPU runs were executed. |
 | [Offline checks](../scripts/) | Top-level verification launcher (`verify.py`) and independent checks for report tables, subset contrasts, validation recognition, and position-pair diagnostics. |
 

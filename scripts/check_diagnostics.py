@@ -1,10 +1,14 @@
 """Verify post-hoc P4 recognition and position-pair diagnostics from cached codes."""
+import argparse
 from itertools import product
 from math import isclose
 
 import numpy as np
 
-from check_tables import DATA, ROOT, RULES, TABLES, read, rows
+try:
+    from scripts.check_tables import DATA, ROOT, RULES, TABLES, read, rows
+except ModuleNotFoundError:
+    from check_tables import DATA, ROOT, RULES, TABLES, read, rows
 
 HERE = ROOT / "replay/p4_diagnostics"
 PANELS = ("V1", "V2", "V3", "V4")
@@ -15,7 +19,7 @@ def close(value, expected, tol=1e-10):
         raise ValueError(f"Diagnostic mismatch: {value} vs {expected}")
 
 
-def verify():
+def verify(quiet=False):
     colors = read(TABLES / "results.json")["colors"]
     roles = {(r["seed"], r["color"], r["method"], r["panel"]): r["feature"]
              for r in read(DATA / "roles.json")["roles"]}
@@ -99,8 +103,18 @@ def verify():
                           ("left_only", True, False), ("right_only", False, True)):
             assert int(r[col]) == int((((left > 0) == a) & ((right > 0) == b)).sum())
     assert not keys
-    print("PASS P4 diagnostics: 2,880 panel AUROCs, 90 split summaries and 315 position-pair rows")
+    if not quiet:
+        print("PASS P4 diagnostics: 2,880 panel AUROCs, 90 split summaries and 315 position-pair rows",
+              flush=True)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("-q", "--quiet", action="store_true",
+                        help="Suppress the PASS summary line on success.")
+    args = parser.parse_args(argv)
+    verify(quiet=args.quiet)
 
 
 if __name__ == "__main__":
-    verify()
+    main()

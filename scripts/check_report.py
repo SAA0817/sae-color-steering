@@ -4,6 +4,7 @@ The P4 calculation uses stored answer scores. The P1 comparison combines
 published pairs and effects with four aggregate response summaries exported
 from the original 40 selection scenes. This does not run Qwen2-VL.
 """
+import argparse
 import csv
 import hashlib
 import json
@@ -244,7 +245,27 @@ def check_candidates():
                 forced_replacement=mean(candidates), across_runs=mean(runs))
 
 
-if __name__ == '__main__':
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("-q", "--quiet", action="store_true",
+                        help="Print a concise PASS summary instead of the full JSON report.")
+    args = parser.parse_args(argv)
     result = {'P4': compute(ROOT / 'SAE-Final/04_Replay'),
               'yellow_ranking': check_yellow_ranking(), 'P1': check_candidates()}
-    print(json.dumps(result, indent=2))
+    if args.quiet:
+        p4 = result['P4']
+        v2 = result['yellow_ranking']['V2']
+        p1 = result['P1']
+        print(
+            f"PASS revised report: {p4['scene_count']} scenes, "
+            f"{p4['distinct_feature_edits']:,} edits ({p4['higher_target_share']:,} positive, "
+            f"0 answer flips), {v2['pairs']:,} V2 yellow pairs, {p1['selections']:,} P1 selections",
+            flush=True,
+        )
+    else:
+        print(json.dumps(result, indent=2))
+    return result
+
+
+if __name__ == '__main__':
+    main()

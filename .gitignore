@@ -33,3 +33,8 @@ artifacts/
 logs/
 weights/
 checkpoints/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
