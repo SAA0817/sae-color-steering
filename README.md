@@ -2,6 +2,11 @@
 
 Junqi Mao · NYU Honors Machine Learning · Fall 2026
 
+[![Verify](https://img.shields.io/github/actions/workflow/status/SAA0817/sae-color-steering/verify.yml?branch=main&style=flat&label=verify)](https://github.com/SAA0817/sae-color-steering/actions/workflows/verify.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat)](LICENSE)
+[![Report: CC BY 4.0](https://img.shields.io/badge/report-CC%20BY%204.0-lightgrey?style=flat)](docs/report/LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue?style=flat)](requirements.txt)
+
 **[Read the revised report](docs/report/)** · [PDF](docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [Word](docs/report/Junqi_Mao_Color_Features_Revised.docx) · [Related papers](docs/related-work.md) · [Reproduce the results](docs/reproduction.md)
 
 Two researchers use different pictures to find a signal for yellow inside the same model. They strengthen the signals they find by the same amount. **Will the two edits have the same effect on a picture neither researcher used to choose a signal?**
@@ -62,7 +67,7 @@ When I changed the selection pictures, contrast gave more consistent effects on 
 
 ## Check the numbers on a CPU
 
-From the repository root, use Python 3.10+ and the pinned dependencies.
+From the repository root, use Python 3.10+ with NumPy (`requirements.txt`).
 
 ```sh
 python -m pip install -r requirements.txt
@@ -70,10 +75,27 @@ python -B scripts/check_report.py
 python -B scripts/verify.py
 ```
 
-The first check reconstructs this example, the yellow ranking on the two sets of pictures, the 20 paired edits and the red-feature comparison. The full replay checks 176 archived files, runs 173 tests and recomputes the original experiment summaries. The [reproduction guide](docs/reproduction.md) explains which measurements are available. No GPU is needed for these checks.
+The first check (~1 s; add `--quiet` for a one-line summary) reconstructs this example, the yellow ranking on the two sets of pictures, the 20 paired edits and the red-feature comparison. The full replay (`scripts/verify.py`, ~3.5 min total) checks 176 archived files, runs the report check (`--only report`), executes 173 unit tests and recomputes the original experiment summaries (~45 s for the fast stages `hashes`, `report`, `tests`, `early` and `p4`; ~2.8 min in `e5` for 10,000-replicate scene bootstrapping). The [reproduction guide](docs/reproduction.md) explains which measurements are available. No GPU is needed for these checks.
 
 ## Earlier version and credits
 
 [Original course PDF](SAE-Final/01_Submission/Junqi_Mao_SAE_Seed_Consistency_P4.pdf) · [Original Word file](SAE-Final/02_Reading/Junqi_Mao_SAE_Seed_Consistency_P4.docx) · [原版中文解读](SAE-Final/README.md) · [Code origins and AI assistance](docs/provenance.md)
 
 I chose the questions and made the final experimental decisions. AI tools assisted with the research, code, analysis, figures and writing, including this revision. The original course archive is unchanged.
+
+## Citation
+
+Citation metadata is provided in [CITATION.cff](CITATION.cff).
+
+```bibtex
+@misc{mao2026saecolorsteering,
+  author       = {Junqi Mao},
+  title        = {Can we reproduce the effect of a color feature? Color steering across six sparse autoencoders on Qwen2-VL},
+  year         = {2026},
+  howpublished = {\url{https://github.com/SAA0817/sae-color-steering}}
+}
+```
+
+## License
+
+Code in this repository is released under the [MIT License](LICENSE). The reports, figures and archived numerical measurements in `docs/report/`, `replay/` and `SAE-Final/` are licensed under [CC BY 4.0](docs/report/LICENSE).

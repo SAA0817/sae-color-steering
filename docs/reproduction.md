@@ -8,6 +8,8 @@ python -B scripts/check_report.py
 python -B scripts/verify.py
 ```
 
+Typical CPU runtimes: `scripts/check_report.py` takes ~1 s (pass `--quiet` for a one-line summary), the fast `verify.py` stages (`hashes`, `report`, `tests`, `early`, `p4`) take ~45 s combined, and a full `scripts/verify.py` run takes ~3.5 min (~2.8 min in `e5` for 10,000-replicate scene bootstrapping across 24 baseline cells). `scripts/verify.py` prints per-stage elapsed times and includes `check_report.py` in the default run.
+
 ## Checking the revised report
 
 [The report checker](../scripts/check_report.py) uses Python and NumPy. It verifies the hashes of the 120 saved P4 scene records, reconstructs the color shares, answer counts and winning margins, and checks the distributions in Figure 2. The worked example below was chosen after testing. It is the closest any tested edit came to changing the answer.
@@ -32,13 +34,14 @@ The full replay below checks the archived tables, including the data behind Figu
 
 Pass `--only <stage>` to `python -B scripts/verify.py` to check a single component:
 
-| Option | Scope |
-|---|---|
-| `--only hashes` | Validates all 176 files listed in [SAE-Final/SHA256SUMS.txt](../SAE-Final/SHA256SUMS.txt). |
-| `--only tests` | Runs 173 unit tests across the baseline and P1–P4 modules (tie handling, matching, synthetic edits, mask contrasts, controls, aggregation, and schema checks). |
-| `--only e5` | Verifies the frozen matching digest and reconstructs [results.json](../research/baseline/reports/e5_results/results.json) from all [21 shards](../research/baseline/shards/), including scene bootstrapping and Holm corrections. |
-| `--only early` | Recomputes P1/P2 contrasts and verifies P3 feature selection, recognition, and five-rule effect summaries. |
-| `--only p4` | Checks P4 hashes, replays full-panel selection and score analysis, and verifies published tables, three-seed subsets, and post-hoc diagnostics. |
+| Option | Typical CPU time | Scope |
+|---|---|---|
+| `--only hashes` | <1 s | Validates all 176 files listed in [SAE-Final/SHA256SUMS.txt](../SAE-Final/SHA256SUMS.txt). |
+| `--only report` | ~1 s | Runs [scripts/check_report.py](../scripts/check_report.py) to reconstruct the revised report's worked example, distributions, and P1/P4 comparison checks. |
+| `--only tests` | ~4 s | Runs 173 unit tests across the baseline and P1–P4 modules (tie handling, matching, synthetic edits, mask contrasts, controls, aggregation, and schema checks). |
+| `--only e5` | ~2.8 min | Verifies the frozen matching digest and reconstructs [results.json](../research/baseline/reports/e5_results/results.json) from all [21 shards](../research/baseline/shards/), including 10,000-replicate scene bootstrapping and Holm corrections. |
+| `--only early` | ~15 s | Recomputes P1/P2 contrasts and verifies P3 feature selection, recognition, and five-rule effect summaries. |
+| `--only p4` | ~30 s | Checks P4 hashes, replays full-panel selection and score analysis, and verifies published tables, three-seed subsets, and post-hoc diagnostics. |
 
 ## Stage details
 
@@ -56,7 +59,7 @@ The [P3 effects replay](../replay/p3_effects/recalculate.py) reconstructs all fi
 
 The [P4 audit](../SAE-Final/04_Replay/) covers 4 panels × 6 colors × 6 dictionaries × 5 rules (720 selections mapping to 86 unique color–dictionary–feature candidates, each measured on 20 scenes for 1,720 distinct edits and 14,400 role–scene entries). It reads 12,480 six-candidate score vectors, checks identity edits, post-hook baselines, and pixel recoloring, and matches 349 reference values.
 
-[scripts/check_tables.py](../scripts/check_tables.py) reproduces per-seed intervals using the same 10,000 paired, color-stratified scene resamples and verifies the 20 descriptive three-seed subsets in [replay/p4_subsets/subsets.csv](../replay/p4_subsets/subsets.csv). [scripts/check_diagnostics.py](../scripts/check_diagnostics.py) checks all 2,880 panel-specific AUROCs, 90 held-out score summaries, 315 position-pair rows from [objects.json](../replay/p4_diagnostics/objects.json), and the 200 saved split trajectories.
+[scripts/check_tables.py](../scripts/check_tables.py) reproduces per-seed intervals using the same 10,000 paired, color-stratified scene resamples and verifies the 20 descriptive three-seed subsets in [replay/p4_subsets/subsets.csv](../replay/p4_subsets/subsets.csv). [scripts/check_diagnostics.py](../scripts/check_diagnostics.py) (also runnable via `python -B -m scripts.check_diagnostics`) checks all 2,880 panel-specific AUROCs, 90 held-out score summaries, 315 position-pair rows from [objects.json](../replay/p4_diagnostics/objects.json), and the 200 saved split trajectories.
 
 ## Verification scope
 

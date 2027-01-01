@@ -8,6 +8,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 
 if not __debug__ or os.environ.get("PYTHONOPTIMIZE", "") not in ("", "0"):
     raise SystemExit("Use regular Python without -O or PYTHONOPTIMIZE.")
@@ -42,6 +43,10 @@ def invoke(cwd, *args):
     result = subprocess.run([sys.executable, "-B", *args], cwd=cwd, env=ENV,
                             stdout=subprocess.PIPE, encoding="utf-8", check=True)
     return result.stdout
+
+
+def report():
+    print(invoke(ROOT, "scripts/check_report.py", "--quiet").strip(), flush=True)
 
 
 def tests():
@@ -135,8 +140,12 @@ def stages_1_to_3(temp):
 
 
 def stage_4(temp):
-    from check_tables import verify
-    from check_diagnostics import verify as verify_diagnostics
+    try:
+        from scripts.check_tables import verify
+        from scripts.check_diagnostics import verify as verify_diagnostics
+    except ModuleNotFoundError:
+        from check_tables import verify
+        from check_diagnostics import verify as verify_diagnostics
     print(invoke(P4, "check_hashes.py").strip(), flush=True)
     # The original program writes next to its script and refuses to overwrite.
     shutil.copyfile(P4 / "selection_replay.py", temp / "selection_replay.py")
@@ -156,21 +165,31 @@ def stage_4(temp):
     verify_diagnostics()
 
 
+def run_stage(name, fn, *args):
+    start = time.perf_counter()
+    fn(*args)
+    print(f"  [{name}] {time.perf_counter() - start:.2f}s", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--only", choices=("hashes", "tests", "e5", "early", "p4"))
+    parser.add_argument("--only", choices=("hashes", "report", "tests", "e5", "early", "p4"))
     args = parser.parse_args()
+    started = time.perf_counter()
     if args.only in (None, "hashes", "early", "p4"):
-        hashes()
+        run_stage("hashes", hashes)
+    if args.only in (None, "report"):
+        run_stage("report", report)
     if args.only in (None, "tests"):
-        tests()
+        run_stage("tests", tests)
     with tempfile.TemporaryDirectory(prefix="sae-audit-") as tmp:
         if args.only in (None, "e5"):
-            baseline(Path(tmp))
+            run_stage("e5", baseline, Path(tmp))
         if args.only in (None, "early"):
-            stages_1_to_3(Path(tmp))
+            run_stage("early", stages_1_to_3, Path(tmp))
         if args.only in (None, "p4"):
-            stage_4(Path(tmp))
+            run_stage("p4", stage_4, Path(tmp))
+    print(f"Total elapsed: {time.perf_counter() - started:.2f}s", flush=True)
     print("All requested checks passed.")
 
 

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this study, verification code, or archived measurements, please cite it as below."
+title: "Can we reproduce the effect of a color feature? Color steering across six sparse autoencoders on Qwen2-VL"
+type: software
+authors:
+  - family-names: "Mao"
+    given-names: "Junqi"
+    affiliation: "New York University"
+repository-code: "https://github.com/SAA0817/sae-color-steering"
+url: "https://github.com/SAA0817/sae-color-steering"
+license: "MIT"
+date-released: "2026-12-30"
+keywords:
+  - "sparse-autoencoders"
+  - "mechanistic-interpretability"
+  - "qwen2-vl"
+  - "activation-steering"
+  - "vision-language-models"
+  - "reproducibility"
