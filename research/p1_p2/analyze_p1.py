@@ -40,7 +40,7 @@ def expected_conditions():
 def audit(folder,panel,root=ROOT):
     """Validate complete manifests and raw records, without creating output files."""
     mpath=root/(panel+'_manifest.json');manifest=load(mpath);summary=load(root/'summary.json')
-    control=load(root/'controls.json');frozen_path=root.parent/'sae-seed-consistency/frozen/matching.json'
+    control=load(root/'controls.json');frozen_path=root.parent/'baseline/frozen/matching.json'
     frozen=load(frozen_path);check(sha(frozen_path)==MATCH,'Frozen matching hash')
     check(sha(root/'runner.py')==CODE,'Runner hash')
     check(manifest['dataset_id']==summary['panels'][panel]['dataset_id'],'Panel ID')

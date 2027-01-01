@@ -32,7 +32,7 @@ def manifest_audit(root=ROOT):
                 for name,val in [('target_shape',base[side]['shape']),('other_shape',base[1-side]['shape']),('radius',g['radius']),('background',g['background']),('distractor_color',base[1-side]['color']),('side',side),('original_color',g['original_color'])]:stats[name].append(val)
             percolor[color]={'groups':len(gs),'heldout_combination_groups':heldout,'distributions':{k:histogram(v) for k,v in stats.items()}}
         reports[panel]={'sha256':A.sha(path),'dataset_id':m['dataset_id'],'colors':percolor}
-    frozen=A.load(root.parent/'sae-seed-consistency/frozen/matching.json');validation={}
+    frozen=A.load(root.parent/'baseline/frozen/matching.json');validation={}
     for seed in (1,2,3):
         p=root/'validation'/f'seed{seed}.npz'
         if not p.exists():continue

@@ -30,4 +30,4 @@ The [six-run result](report/#5-does-the-same-rule-work-after-retraining) shows w
 
 [Zhang et al. (2026 preprint)](https://arxiv.org/abs/2610.26489) show that the way researchers equalize edit strength can affect comparisons. I fixed the step at each edited location for a given color and type of edit. The total change can grow with the number of locations. Testing several strengths on the same pictures, while monitoring the other object and shape, would help distinguish a weak edit from a large initial lead.
 
-[Saved scores](../SAE-Final/04_Replay/formal/) · [Results for all five rules](../SAE-Final/03_Results/P4/five_rules.csv) · [Revised report](report/)
+[Saved scores (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/SAE-Final/04_Replay/formal) · [Results for all five rules](../results/p4_five_rules.csv) · [All summaries](../results/) · [Revised report](report/)

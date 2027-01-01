@@ -7,7 +7,7 @@ Junqi Mao · NYU Honors Machine Learning · Fall 2026
 [![Report: CC BY 4.0](https://img.shields.io/badge/report-CC%20BY%204.0-lightgrey?style=flat)](docs/report/LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue?style=flat)](requirements.txt)
 
-**[Read the revised report](docs/report/)** · [PDF](docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [Word](docs/report/Junqi_Mao_Color_Features_Revised.docx) · [Related papers](docs/related-work.md) · [Reproduce the results](docs/reproduction.md)
+**[Read the revised report](docs/report/)** · [PDF](docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [Word (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/releases/download/v1.0-archive/Junqi_Mao_Color_Features_Revised.docx) · [中文导读](README_zh.md) · [Related papers](docs/related-work.md) · [Reproduce the results](docs/reproduction.md)
 
 Two researchers use different pictures to find a signal for yellow inside the same model. They strengthen the signals they find by the same amount. **Will the two edits have the same effect on a picture neither researcher used to choose a signal?**
 
@@ -25,7 +25,7 @@ I kept this picture fixed. I used two separate sets of other pictures to look fo
 | From set 1 | **2.59%** | 97.33% | 0.08% | Orange |
 | From set 2 | **1.40%** | 98.49% | 0.10% | Orange |
 
-“Other four” includes red, blue, green and purple. Values are rounded. I picked [this example](SAE-Final/04_Replay/formal/p4_formal_yellow_009.json) after testing because the first edit came closest to changing the answer.
+“Other four” includes red, blue, green and purple. Values are rounded. I picked [this example](results/p4_formal_yellow_009.json) after testing because the first edit came closest to changing the answer.
 
 Orange won every time, yet the increase for yellow depended on which pictures I used to find a feature. Across 120 test scenes, **1,703 of 1,720** edits increased the intended color’s share. None changed the winning answer at the strengths tested. [Recoloring the object](docs/report/yellow.png) changed the answer in all 120 scenes.
 
@@ -53,35 +53,46 @@ When I changed the selection pictures, contrast gave more consistent effects on 
 
 ![Effect gaps for the two selection rules by training group and source of variation](docs/report/agreement.png)
 
-[Five rules on the new runs](SAE-Final/03_Results/P4/five_rules.csv) · [Each training run](SAE-Final/03_Results/P4/six_seeds.csv) · [Full results](SAE-Final/03_Results/P4/results.json) · [Exploratory groups of three](replay/p4_subsets/subsets.csv)
+[Five rules on the new runs](results/p4_five_rules.csv) · [Each training run](results/p4_six_seeds.csv) · [Exploratory groups of three](results/p4_subsets.csv) · [Full P4 results (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/blob/v1.0-archive/SAE-Final/03_Results/P4/results.json) · [All summaries & archive index](results/)
 
 ## Follow the experiments
 
 | Stage | Question | Evidence |
 |---|---|---|
 | E5 | Does strengthening a feature raise its color’s score? | [Baseline](research/baseline/reports/e5_results/summary.md) |
-| P1 | How often does a different feature win when I resample the pictures? | [Top two features and repeated selection](SAE-Final/03_Results/P1/) |
-| P2 | How much does it matter where I apply an edit? | [Changing locations and directions](SAE-Final/03_Results/P2/) |
-| P3 | How do five selection rules compare on new pictures? | [240 scenes](replay/p3_effects/summary_en.md) |
-| P4 | Do the results hold with three additional SAEs? | [All six runs on 120 fresh scenes](SAE-Final/03_Results/P4/) |
+| P1 | How often does a different feature win when I resample the pictures? | [Reselection summary](results/p1_reselection_verified.json) · [Full P1 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/SAE-Final/03_Results/P1) |
+| P2 | How much does it matter where I apply an edit? | [Equal-count summary](results/p2_equal_results.json) · [Full P2 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/SAE-Final/03_Results/P2) |
+| P3 | How do five selection rules compare on new pictures? | [240 scenes](results/p3_summary_en.md) · [Overview chart](results/p3_overview.svg) |
+| P4 | Do the results hold with three additional SAEs? | [All six runs on 120 fresh scenes](results/) · [Full P4 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/SAE-Final/03_Results/P4) |
 
 ## Check the numbers on a CPU
 
-From the repository root, use Python 3.10+ with NumPy (`requirements.txt`).
+For a fast shallow checkout (~1.3 MB working tree), clone the default branch without historical archive objects:
 
 ```sh
+git clone --depth 1 --single-branch --no-tags https://github.com/SAA0817/sae-color-steering.git
+cd sae-color-steering
 python -m pip install -r requirements.txt
-python -B scripts/check_report.py
-python -B scripts/verify.py
 ```
 
-The first check (~1 s; add `--quiet` for a one-line summary) reconstructs this example, the yellow ranking on the two sets of pictures, the 20 paired edits and the red-feature comparison. The full replay (`scripts/verify.py`, ~3.5 min total) checks 176 archived files, runs the report check (`--only report`), executes 173 unit tests and recomputes the original experiment summaries (~45 s for the fast stages `hashes`, `report`, `tests`, `early` and `p4`; ~2.8 min in `e5` for 10,000-replicate scene bootstrapping). The [reproduction guide](docs/reproduction.md) explains which measurements are available. No GPU is needed for these checks.
+From the repository root, use Python 3.10+ with NumPy (`requirements.txt`). No GPU is needed for offline verification.
+
+```sh
+# Fast 0-download check (~5 s): manifest & summary SHA-256 locks, worked example, and 175+ unit tests
+python -B scripts/verify.py
+
+# Full byte-exact archive replay (~3.5 min): fetches verified v1.0-archive (31.9 MB) into .archive/
+# and replays all 176 archived hashes, 120 P4 scenes, V1/V2 seed5 ranking, E5 shards, and P1–P4
+python -B scripts/verify.py --fetch-archive
+```
+
+You can also inspect just the revised report's worked example and published tables with `python -B scripts/check_report.py --summary-only` (~0.3 s; pass `--quiet` for a one-line summary), or run strictly offline against a previously cached archive with `python -B scripts/verify.py --archive`. The [reproduction guide](docs/reproduction.md) and [research map](research/README.md) explain every stage and archive boundary.
 
 ## Earlier version and credits
 
-[Original course PDF](SAE-Final/01_Submission/Junqi_Mao_SAE_Seed_Consistency_P4.pdf) · [Original Word file](SAE-Final/02_Reading/Junqi_Mao_SAE_Seed_Consistency_P4.docx) · [原版中文解读](SAE-Final/README.md) · [Code origins and AI assistance](docs/provenance.md)
+[Original course PDF (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/releases/download/v1.0-archive/Junqi_Mao_SAE_Seed_Consistency_P4.pdf) · [Original Word file (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/blob/v1.0-archive/SAE-Final/02_Reading/Junqi_Mao_SAE_Seed_Consistency_P4.docx) · [中文导读](README_zh.md) · [原版课程中文归档 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/blob/v1.0-archive/SAE-Final/README.md) · [Code origins and AI assistance](docs/provenance.md)
 
-I chose the questions and made the final experimental decisions. AI tools assisted with the research, code, analysis, figures and writing, including this revision. The original course archive is unchanged.
+I chose the questions and made the final experimental decisions. AI tools assisted with the research, code, analysis, figures and writing, including this revision. The original course archive is preserved byte-for-byte in the [`v1.0-archive`](https://github.com/SAA0817/sae-color-steering/releases/tag/v1.0-archive) Release.
 
 ## Citation
 
@@ -98,4 +109,4 @@ Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 ## License
 
-Code in this repository is released under the [MIT License](LICENSE). The reports, figures and archived numerical measurements in `docs/report/`, `replay/` and `SAE-Final/` are licensed under [CC BY 4.0](docs/report/LICENSE).
+Code in this repository is released under the [MIT License](LICENSE). The reports, figures and archived numerical measurements in `docs/report/`, `results/` and the `v1.0-archive` Release are licensed under [CC BY 4.0](docs/report/LICENSE).

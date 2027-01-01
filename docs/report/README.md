@@ -2,7 +2,7 @@
 
 Junqi Mao, NYU, CSCI-GA 3033, Fall 2026
 
-**Revised report** · [PDF](Junqi_Mao_Color_Features_Revised.pdf) · [Editable Word copy](Junqi_Mao_Color_Features_Revised.docx) · [Related papers](../related-work.md) · [Original course report](../../SAE-Final/01_Submission/Junqi_Mao_SAE_Seed_Consistency_P4.pdf)
+**Revised report** · [PDF](Junqi_Mao_Color_Features_Revised.pdf) · [Editable Word copy (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/releases/download/v1.0-archive/Junqi_Mao_Color_Features_Revised.docx) · [Related papers](../related-work.md) · [Original course report (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/releases/download/v1.0-archive/Junqi_Mao_SAE_Seed_Consistency_P4.pdf)
 
 ## Abstract
 

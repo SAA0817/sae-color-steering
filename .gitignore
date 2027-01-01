@@ -33,6 +33,7 @@ artifacts/
 logs/
 weights/
 checkpoints/
+.archive/
 .ruff_cache/
 .mypy_cache/
 dist/
