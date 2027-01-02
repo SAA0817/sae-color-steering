@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "repository": "SAA0817/sae-color-steering",
+  "source_commit": "8047329751785c05fe4d1e475d22128cb58266db",
+  "archive_tag": "v1.0-archive",
+  "member_manifest_path": "results/archive_member_manifest.json",
+  "member_manifest_sha256": "b225e7e8fad591cf27dead537f749aaaa060bf0c6f845ecb77efbf4c35c45b58",
+  "retained_frozen_hashes": {
+    "research/rank_rules/probe.py": "b5ed4d7b6f0024ef72dcb10eb1633d60a49679555ab7562507f563716980260d",
+    "research/baseline/frozen/matching.json": "9f637df937e188e3c2d05e59c3fc8f9abc2a955eb432065f564891f4de9dee13",
+    "research/baseline/reports/e5_results/results.json": "5a0009de69f54fadbca9201eac60c45a30045e9b3ca983a2114e20cb7954b94c"
+  },
+  "summary_sources": {
+    "results/p1_reselection_verified.json": "SAE-Final/03_Results/P1/p1_reselection_verified.json",
+    "results/p2_equal_results.json": "SAE-Final/03_Results/P2/p2_equal_results.json",
+    "results/p3_summary_en.md": "replay/p3_effects/summary_en.md",
+    "results/p3_overview.svg": "replay/p3_effects/overview.svg",
+    "results/p4_five_rules.csv": "SAE-Final/03_Results/P4/five_rules.csv",
+    "results/p4_six_seeds.csv": "SAE-Final/03_Results/P4/six_seeds.csv",
+    "results/p4_subsets.csv": "replay/p4_subsets/subsets.csv",
+    "results/p4_formal_yellow_009.json": "SAE-Final/04_Replay/formal/p4_formal_yellow_009.json"
+  }
+}

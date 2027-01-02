@@ -25,7 +25,7 @@ def main():
     parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,default=ROOT/'p1_reselection_verified');args=parser.parse_args();assert not args.output.exists();start=time.time()
     inputs={'p1/groups.json':'d6ddd2d0482550916fa1acad2a0598203323c07d6caa3db4499c220488565e0d','p1_full/results.json':'c0c11778a67b7c0eb47ec6014d146d24a0fcb108bde856dd15e76be4176e6ad6','selection_full/replay.json':'83d8528681d9f06c008e9fa6af49197487a9df00584cc48509691dbf8bb9d88f'}
     for name,h in inputs.items():assert sha(ROOT/name)==h
-    frozenpath=ROOT.parent/'sae-seed-consistency/frozen/matching.json';assert sha(frozenpath)=='9f637df937e188e3c2d05e59c3fc8f9abc2a955eb432065f564891f4de9dee13'
+    frozenpath=ROOT.parent/'baseline/frozen/matching.json';assert sha(frozenpath)=='9f637df937e188e3c2d05e59c3fc8f9abc2a955eb432065f564891f4de9dee13'
     frozen=load(frozenpath);full=load(ROOT/'p1_full/results.json');selection=load(ROOT/'selection_full/replay.json');groupdata=load(ROOT/'p1/groups.json');extra={}
     expected={Path(p).name:h for p,h in full['extra_hashes'].items()};files=list((ROOT/'extra_json/formal').glob('*.json'));assert len(files)==120
     for p in files:assert sha(p)==expected[p.name];extra[p.stem]=load(p)

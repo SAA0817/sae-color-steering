@@ -50,7 +50,7 @@ def main():
     start = time.time()
     for name, expected in EXPECTED.items():
         require(sha(ROOT / name) == expected, 'Input hash mismatch ' + name)
-    frozen_path = ROOT.parent / 'sae-seed-consistency/frozen/matching.json'
+    frozen_path = ROOT.parent / 'baseline/frozen/matching.json'
     require(sha(frozen_path) == '9f637df937e188e3c2d05e59c3fc8f9abc2a955eb432065f564891f4de9dee13', 'Matching hash')
     frozen = load(frozen_path)
     original = load(ROOT / 'selection_full/replay.json')
