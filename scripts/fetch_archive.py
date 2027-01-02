@@ -1,9 +1,10 @@
-"""Download, verify, and cache the full v1.0-archive snapshot using Python stdlib only."""
+"""Verify and cache the GitHub source ZIP for the pinned commit using only the stdlib."""
 import argparse
 import hashlib
 import json
 import os
 from pathlib import Path, PurePosixPath, PureWindowsPath
+import re
 import shutil
 import stat
 import tempfile
@@ -15,7 +16,7 @@ DEFAULT_MANIFEST = ROOT / "archive_manifest.json"
 DEFAULT_CACHE_DIR = ROOT / ".archive"
 VERIFIED_MARKER = ".verified.json"
 CACHE_KEY_LEN = 16
-HEX_CHARS = set("0123456789abcdef")
+ZIP_OVERHEAD = 1024 * 1024  # Allow for ZIP headers even when files are stored uncompressed.
 
 
 def require(condition, message):
@@ -36,8 +37,12 @@ def win_path(path):
     return Path("\\\\?\\" + raw)
 
 
-def cache_target_dir(cache_dir, archive_sha256):
-    return Path(cache_dir) / archive_sha256[:CACHE_KEY_LEN]
+def cache_target_dir(cache_dir, manifest):
+    return Path(cache_dir) / manifest["member_manifest_sha256"][:CACHE_KEY_LEN]
+
+
+def archive_url(manifest):
+    return f"https://github.com/{manifest['repository']}/archive/{manifest['source_commit']}.zip"
 
 
 def sha256_file(path):
@@ -49,49 +54,46 @@ def sha256_file(path):
 
 
 def is_sha256(value):
-    return isinstance(value, str) and len(value) == 64 and set(value) <= HEX_CHARS
+    return isinstance(value, str) and re.fullmatch(r"[0-9a-f]{64}", value) is not None
 
 
 def load_archive_manifest(manifest_path=DEFAULT_MANIFEST):
     manifest_path = Path(manifest_path)
     require(win_path(manifest_path).is_file(), f"Missing archive manifest: {manifest_path}")
     manifest = json.loads(win_path(manifest_path).read_bytes().decode("utf-8"))
-    require(manifest.get("schema_version") == 1, "Unsupported archive_manifest schema_version")
+    require(manifest.get("schema_version") == 2, "Unsupported archive_manifest schema_version")
+    repo = manifest.get("repository")
     commit = manifest.get("source_commit")
-    require(
-        isinstance(commit, str) and len(commit) == 40 and set(commit) <= HEX_CHARS,
-        "Invalid source_commit in archive_manifest.json",
-    )
-    snap = manifest.get("assets", {}).get("snapshot_zip")
-    require(isinstance(snap, dict), "Missing assets.snapshot_zip in archive_manifest.json")
-    require(is_sha256(snap.get("sha256")), "Invalid snapshot_zip sha256")
-    require(isinstance(snap.get("bytes"), int) and snap["bytes"] > 0, "Invalid snapshot_zip bytes")
-    require(isinstance(snap.get("member_count"), int) and snap["member_count"] > 0,
-            "Invalid snapshot_zip member_count")
-    require(isinstance(snap.get("total_uncompressed_bytes"), int)
-            and snap["total_uncompressed_bytes"] > 0,
-            "Invalid snapshot_zip total_uncompressed_bytes")
-    require(is_sha256(snap.get("member_manifest_sha256")), "Invalid member_manifest_sha256")
+    require(isinstance(repo, str) and re.fullmatch(r"[\w-]+/[\w.-]+", repo, re.ASCII),
+            "Invalid GitHub repository")
+    require(isinstance(commit, str) and re.fullmatch(r"[0-9a-f]{40}", commit),
+            "Invalid source_commit in archive_manifest.json")
+    require(is_sha256(manifest.get("member_manifest_sha256")), "Invalid member_manifest_sha256")
     return manifest
 
 
 def load_member_manifest(manifest, repo_root=ROOT):
     rel = manifest.get("member_manifest_path")
-    require(isinstance(rel, str) and rel, "Missing member_manifest_path in archive_manifest.json")
-    path = Path(repo_root) / rel
-    require(win_path(path).is_file(), f"Missing member manifest: {path}")
-    expected = manifest["assets"]["snapshot_zip"]["member_manifest_sha256"]
-    actual = sha256_file(path)
-    require(actual == expected, f"Member manifest SHA-256 mismatch: {actual} != {expected}")
-    data = json.loads(win_path(path).read_bytes().decode("utf-8"))
-    snap = manifest["assets"]["snapshot_zip"]
+    path = Path(repo_root).joinpath(*validate_member_name(rel))
+    raw = win_path(path).read_bytes()
+    require(hashlib.sha256(raw).hexdigest() == manifest["member_manifest_sha256"],
+            "Member manifest SHA-256 mismatch")
+    data = json.loads(raw)
     require(data.get("schema_version") == 1, "Unsupported member_manifest schema_version")
     require(data.get("source_commit") == manifest["source_commit"],
             "member_manifest source_commit mismatch")
     members = data.get("members")
-    require(isinstance(members, list) and len(members) == snap["member_count"],
+    require(isinstance(members, list) and members and len(members) == data.get("member_count"),
             "member_manifest count mismatch")
-    require(data.get("total_bytes") == snap["total_uncompressed_bytes"],
+    seen = set()
+    for entry in members:
+        name = entry["path"]
+        validate_member_name(name)
+        require(name.casefold() not in seen, f"Duplicate indexed path: {name}")
+        seen.add(name.casefold())
+        require(is_sha256(entry["sha256"]) and type(entry["bytes"]) is int and entry["bytes"] >= 0,
+                f"Invalid file metadata: {name}")
+    require(sum(m["bytes"] for m in members) == data.get("total_bytes"),
             "member_manifest total_bytes mismatch")
     return data
 
@@ -117,35 +119,36 @@ def validate_member_name(name):
     return parts
 
 
-def inspect_zip_members(zf, expected_count, max_total_bytes):
-    infos = zf.infolist()
-    file_infos = []
-    seen_exact = set()
-    seen_lower = set()
-    total_size = 0
-    for info in infos:
-        mode = info.external_attr >> 16
-        file_type = stat.S_IFMT(mode)
-        require(not stat.S_ISLNK(mode), f"Symlink rejected in archive: {info.filename!r}")
+def inspect_zip_members(zf, expected):
+    """Match the indexed files directly or beneath one common GitHub directory."""
+    files, directories, seen = {}, set(), set()
+    for info in zf.infolist():
+        require(info.orig_filename == info.filename, "Non-canonical ZIP filename")
+        name = info.filename.removesuffix("/")
+        validate_member_name(name)
+        require(name.casefold() not in seen, f"Duplicate or case-colliding ZIP path: {name}")
+        seen.add(name.casefold())
+        mode = stat.S_IFMT(info.external_attr >> 16)
         if info.is_dir():
-            require(False, f"Directory entry rejected in archive: {info.filename!r}")
-        require(file_type in (0, stat.S_IFREG),
-                f"Non-regular file mode {oct(mode)} in archive: {info.filename!r}")
-        validate_member_name(info.filename)
-        require(info.filename not in seen_exact, f"Duplicate archive entry: {info.filename!r}")
-        lowered = info.filename.lower()
-        require(lowered not in seen_lower,
-                f"Case-insensitive collision in archive: {info.filename!r}")
-        seen_exact.add(info.filename)
-        seen_lower.add(lowered)
-        require(info.file_size >= 0, f"Negative member size: {info.filename!r}")
-        total_size += info.file_size
-        require(total_size <= max_total_bytes,
-                f"Archive uncompressed size exceeds limit ({total_size} > {max_total_bytes})")
-        file_infos.append(info)
-    require(len(file_infos) == expected_count,
-            f"Archive member count mismatch: {len(file_infos)} != {expected_count}")
-    return file_infos
+            require(mode in (0, stat.S_IFDIR) and info.file_size == 0,
+                    f"Invalid ZIP directory: {name}")
+            directories.add(name)
+        else:
+            require(mode in (0, stat.S_IFREG), f"Non-regular ZIP member: {name}")
+            files[name] = info
+
+    require(0 < len(files) == len(expected), "Archive member count mismatch")
+    prefix = ""
+    if files.keys() != expected.keys():
+        prefix = next(iter(files)).split("/", 1)[0] + "/"
+    require(files.keys() == {prefix + name for name in expected}, "Archive member set mismatch")
+    parents = {str(p) for name in files for p in PurePosixPath(name).parents}
+    require(directories <= parents, "Unexpected archive directory")
+
+    by_path = {name: files[prefix + name] for name in expected}
+    for name, info in by_path.items():
+        require(info.file_size == expected[name]["bytes"], f"Archive member size mismatch: {name}")
+    return by_path
 
 
 def verify_internal_manifests(snapshot_root):
@@ -222,33 +225,19 @@ def verify_internal_manifests(snapshot_root):
                 f"formal_lock record hash mismatch: {gid}")
 
 
-def write_verified_marker(snapshot_root, manifest):
-    snap = manifest["assets"]["snapshot_zip"]
-    marker = {
-        "schema_version": 1,
-        "archive_sha256": snap["sha256"],
+def cache_marker(manifest):
+    return {
+        "schema_version": 2,
         "source_commit": manifest["source_commit"],
-        "member_count": snap["member_count"],
-        "member_manifest_sha256": snap["member_manifest_sha256"],
+        "member_manifest_sha256": manifest["member_manifest_sha256"],
     }
-    win_path(Path(snapshot_root) / VERIFIED_MARKER).write_text(
-        json.dumps(marker, indent=2) + "\n", encoding="utf-8"
-    )
 
 
 def verify_marker(snapshot_root, manifest):
     marker_path = win_path(Path(snapshot_root) / VERIFIED_MARKER)
     require(marker_path.is_file(), f"Missing cache verification marker: {VERIFIED_MARKER}")
-    marker = json.loads(marker_path.read_bytes().decode("utf-8"))
-    snap = manifest["assets"]["snapshot_zip"]
-    require(marker.get("archive_sha256") == snap["sha256"],
-            "Cache .verified.json full archive_sha256 mismatch")
-    require(marker.get("source_commit") == manifest["source_commit"],
-            "Cache .verified.json source_commit mismatch")
-    require(marker.get("member_count") == snap["member_count"],
-            "Cache .verified.json member_count mismatch")
-    require(marker.get("member_manifest_sha256") == snap["member_manifest_sha256"],
-            "Cache .verified.json member_manifest_sha256 mismatch")
+    require(json.loads(marker_path.read_bytes()) == cache_marker(manifest),
+            "Cache marker does not match the pinned commit and member manifest")
 
 
 def verify_extracted_tree(snapshot_root, member_manifest, manifest=None):
@@ -269,7 +258,7 @@ def verify_extracted_tree(snapshot_root, member_manifest, manifest=None):
         f"expected {len(expected_by_path)}",
     )
     for rel, (expected_size, expected_sha) in expected_by_path.items():
-        target = win_path(root / rel)
+        target = wroot / rel
         require(target.is_file() and not target.is_symlink(), f"Invalid cached member: {rel}")
         require(target.stat().st_size == expected_size, f"Cached size mismatch: {rel}")
         require(sha256_file(root / rel) == expected_sha, f"Cached SHA-256 mismatch: {rel}")
@@ -277,73 +266,55 @@ def verify_extracted_tree(snapshot_root, member_manifest, manifest=None):
 
 
 def extract_verified_zip(zip_path, staging_root, manifest, member_manifest):
-    snap = manifest["assets"]["snapshot_zip"]
-    zip_path = Path(zip_path)
+    expected = {m["path"]: m for m in member_manifest["members"]}
     wzip = win_path(zip_path)
     require(wzip.is_file(), f"Archive ZIP not found: {zip_path}")
-    actual_size = wzip.stat().st_size
-    require(actual_size == snap["bytes"],
-            f"Archive ZIP size mismatch: {actual_size} != {snap['bytes']}")
-    actual_sha = sha256_file(zip_path)
-    require(actual_sha == snap["sha256"],
-            f"Archive ZIP SHA-256 mismatch: {actual_sha} != {snap['sha256']}")
-
-    expected_by_path = {m["path"]: (m["bytes"], m["sha256"]) for m in member_manifest["members"]}
-    staging_resolved = Path(staging_root).resolve()
-    wstaging = win_path(staging_resolved)
-    wstaging.mkdir(parents=True, exist_ok=True)
-    require(not any(wstaging.iterdir()), "Staging directory must be empty")
-
-    with zipfile.ZipFile(wzip, "r") as zf:
-        require(zf.testzip() is None, "Archive ZIP CRC check failed")
-        infos = inspect_zip_members(zf, snap["member_count"], snap["total_uncompressed_bytes"])
-        require({info.filename for info in infos} == set(expected_by_path),
-                "Archive member set does not match member_manifest.json")
-        for info in infos:
-            parts = validate_member_name(info.filename)
-            dest = staging_resolved.joinpath(*parts)
-            require(staging_resolved in dest.resolve().parents,
-                    f"Extracted path escapes staging root: {info.filename}")
+    require(wzip.stat().st_size <= member_manifest["total_bytes"] + ZIP_OVERHEAD,
+            "Archive ZIP exceeds size limit")
+    root = Path(staging_root).resolve()
+    with zipfile.ZipFile(wzip) as zf:
+        files = inspect_zip_members(zf, expected)
+        win_path(root).mkdir(parents=True, exist_ok=True)
+        require(not any(win_path(root).iterdir()), "Staging directory must be empty")
+        for name, info in files.items():
+            # Only the pinned index supplies destination paths. Read to EOF for the ZIP CRC.
+            dest = root.joinpath(*validate_member_name(name))
+            require(root in dest.resolve().parents, f"Extracted path escapes staging root: {name}")
             wdest = win_path(dest)
             wdest.parent.mkdir(parents=True, exist_ok=True)
-            expected_size, expected_sha = expected_by_path[info.filename]
-            hasher = hashlib.sha256()
+            digest = hashlib.sha256()
             written = 0
-            with zf.open(info, "r") as src, wdest.open("wb") as dst:
+            with zf.open(info) as src, wdest.open("xb") as dst:
                 for chunk in iter(lambda: src.read(1024 * 1024), b""):
                     written += len(chunk)
-                    require(written <= expected_size,
-                            f"Decompressed size exceeded manifest for {info.filename}")
-                    hasher.update(chunk)
+                    require(written <= info.file_size, f"Decompressed size exceeded for {name}")
+                    digest.update(chunk)
                     dst.write(chunk)
-            require(written == expected_size, f"Extracted size mismatch: {info.filename}")
-            require(
-                hasher.hexdigest() == expected_sha,
-                f"Extracted SHA-256 mismatch: {info.filename}",
-            )
+            require(written == expected[name]["bytes"], f"Extracted size mismatch: {name}")
+            require(digest.hexdigest() == expected[name]["sha256"],
+                    f"Extracted SHA-256 mismatch: {name}")
 
-    verify_internal_manifests(staging_resolved)
-    write_verified_marker(staging_resolved, manifest)
+    verify_internal_manifests(root)
+    win_path(root / VERIFIED_MARKER).write_text(
+        json.dumps(cache_marker(manifest), indent=2) + "\n", encoding="utf-8"
+    )
 
 
-def download_to_file(url, dest_path, expected_bytes):
+def download_to_file(url, dest_path, max_bytes):
     req = urllib.request.Request(url, headers={"User-Agent": "sae-color-steering-fetch/1.0"})
     written = 0
-    with urllib.request.urlopen(req, timeout=120) as resp, win_path(dest_path).open("wb") as out:
+    with urllib.request.urlopen(req, timeout=120) as resp, win_path(dest_path).open("xb") as out:
         for chunk in iter(lambda: resp.read(1024 * 1024), b""):
             written += len(chunk)
-            require(written <= expected_bytes,
-                    f"Downloaded payload exceeds expected size ({written} > {expected_bytes})")
+            require(written <= max_bytes, f"Download exceeds {max_bytes} bytes")
             out.write(chunk)
-    require(written == expected_bytes,
-            f"Downloaded size mismatch: {written} != {expected_bytes}")
 
 
 def resolve_cached_archive(manifest_path=DEFAULT_MANIFEST, cache_dir=DEFAULT_CACHE_DIR,
                            repo_root=ROOT):
     manifest = load_archive_manifest(manifest_path)
     member_manifest = load_member_manifest(manifest, repo_root=repo_root)
-    target = cache_target_dir(cache_dir, manifest["assets"]["snapshot_zip"]["sha256"])
+    target = cache_target_dir(cache_dir, manifest)
     require(win_path(target).is_dir(),
             f"Verified archive cache not found at {target}. "
             f"Run `python -B scripts/fetch_archive.py` (or pass `--local-asset <zip>`).")
@@ -355,10 +326,9 @@ def ensure_archive(local_asset=None, url=None, manifest_path=DEFAULT_MANIFEST,
                    cache_dir=DEFAULT_CACHE_DIR, repo_root=ROOT, force=False, quiet=False):
     manifest = load_archive_manifest(manifest_path)
     member_manifest = load_member_manifest(manifest, repo_root=repo_root)
-    snap = manifest["assets"]["snapshot_zip"]
     cache_root = Path(cache_dir)
     win_path(cache_root).mkdir(parents=True, exist_ok=True)
-    target = cache_target_dir(cache_root, snap["sha256"])
+    target = cache_target_dir(cache_root, manifest)
 
     if win_path(target).is_dir() and not force:
         verify_extracted_tree(target, member_manifest, manifest=manifest)
@@ -371,8 +341,9 @@ def ensure_archive(local_asset=None, url=None, manifest_path=DEFAULT_MANIFEST,
         if local_asset is not None:
             zip_source = Path(local_asset)
         else:
-            zip_source = staging_parent / snap["filename"]
-            download_to_file(url or snap["url"], zip_source, snap["bytes"])
+            zip_source = staging_parent / "source.zip"
+            download_to_file(url or archive_url(manifest), zip_source,
+                             member_manifest["total_bytes"] + ZIP_OVERHEAD)
         extracted = staging_parent / "snap"
         extract_verified_zip(zip_source, extracted, manifest, member_manifest)
         if win_path(target).exists():
@@ -383,8 +354,8 @@ def ensure_archive(local_asset=None, url=None, manifest_path=DEFAULT_MANIFEST,
         shutil.rmtree(win_path(staging_parent), ignore_errors=True)
 
     if not quiet:
-        print(f"PASS archive verified and cached: {target} ({snap['member_count']} files)",
-              flush=True)
+        count = member_manifest["member_count"]
+        print(f"PASS archive verified and cached: {target} ({count} files)", flush=True)
     return target
 
 
@@ -392,7 +363,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--local-asset", type=Path,
                         help="Path to a local snapshot ZIP (offline verification, no download).")
-    parser.add_argument("--url", help="Override Release asset download URL.")
+    parser.add_argument("--url", help="Override the GitHub ZIP URL with a mirror.")
     parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST,
                         help="Path to archive_manifest.json.")
     parser.add_argument(
@@ -401,7 +372,7 @@ def main(argv=None):
         dest="cache_dir",
         type=Path,
         default=DEFAULT_CACHE_DIR,
-        help="Directory for verified .archive/<sha256[:16]>/ cache.",
+        help="Cache root. Entries use the first 16 digits of the member manifest SHA-256.",
     )
     parser.add_argument("--force", action="store_true",
                         help="Re-extract and replace an existing cached archive.")

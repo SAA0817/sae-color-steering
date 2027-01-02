@@ -70,6 +70,16 @@ def summarize_condition(cond, target, original, scene_id):
     }
 
 
+def _summarize_reference_pair(conditions, target, original, scene_id):
+    """Return the baseline and pixel recolor summaries, in that order."""
+    pair = []
+    for kind in ("baseline", "semantic_reference"):
+        matches = [c for c in conditions if c["kind"] == kind]
+        require(len(matches) == 1, f"Expected unique {kind} condition in {scene_id}")
+        pair.append(summarize_condition(matches[0], target, original, scene_id))
+    return pair
+
+
 def check_worked_example_record(record_path):
     rec = read(record_path)
     group = rec["group"]
@@ -80,13 +90,9 @@ def check_worked_example_record(record_path):
     require(group["group_id"] == "p4_formal_yellow_009", "Unexpected worked-example group ID")
     require(original_color == "orange" and target == "yellow", "Unexpected worked-example colors")
 
-    def unique(kind):
-        matches = [c for c in rec["conditions"] if c["kind"] == kind]
-        require(len(matches) == 1, f"Expected unique {kind} condition")
-        return summarize_condition(matches[0], target, original_color, group["group_id"])
-
-    before = unique("baseline")
-    pixel = unique("semantic_reference")
+    before, pixel = _summarize_reference_pair(
+        rec["conditions"], target, original_color, group["group_id"]
+    )
     require(before["answers"][0] == "orange" and pixel["answers"][0] == "yellow",
             "Worked-example baseline/recolor answer mismatch")
     require(before["answers"][1:] == pixel["answers"][1:] == [
@@ -142,7 +148,8 @@ def check_worked_example_record(record_path):
     }
 
 
-def check_red_responses(repo_root):
+def _load_red_comparison(repo_root):
+    """Validate the red pair and return the same matches needed for full P1 checks."""
     match = read(repo_root / "research/baseline/frozen/matching.json")["per_seed"]
     pair = match["2"]["colors"]["red"]
     ids = [pair["feature"], pair["runner_up"]]
@@ -162,6 +169,11 @@ def check_red_responses(repo_root):
         contrast = float(red["sum"]) / 50 - float(other["sum"]) / 430
         require(round(contrast, 2) == [4.74, 2.06][idx], f"Red contrast mismatch for {feature}")
         comparison.append({"feature": feature, "contrast": contrast})
+    return match, comparison
+
+
+def check_red_responses(repo_root):
+    _, comparison = _load_red_comparison(repo_root)
     return comparison
 
 
@@ -236,13 +248,7 @@ def compute_full_p4(p4_root):
         require(path.stem == group["group_id"] and original != target,
                 f"Group metadata mismatch in {path.name}")
 
-        def unique(kind):
-            matches = [c for c in rec["conditions"] if c["kind"] == kind]
-            require(len(matches) == 1, f"Expected unique {kind} in {path.name}")
-            return summarize_condition(matches[0], target, original, path.stem)
-
-        before = unique("baseline")
-        after = unique("semantic_reference")
+        before, after = _summarize_reference_pair(rec["conditions"], target, original, path.stem)
         require(before["answers"][0] == original and after["answers"][0] == target,
                 f"Baseline/recolor answer mismatch in {path.name}")
         require(before["answers"][1:] == after["answers"][1:] == [
@@ -417,29 +423,16 @@ def check_yellow_ranking(snapshot_root):
 
 def check_candidates_full(snapshot_root):
     snapshot_root = Path(snapshot_root)
-    match = read(snapshot_root / "research/baseline/frozen/matching.json")["per_seed"]
+    match, comparison = _load_red_comparison(snapshot_root)
     data = read(snapshot_root / "replay/p1_p2/data.json")
-    pair = match["2"]["colors"]["red"]
-    ids = [pair["feature"], pair["runner_up"]]
-    require(ids == [719, 2380] and pair["auroc"] == pair["runner_up_auroc"] == 1,
-            "Seed-2 red feature tie mismatch")
-    groups = {(int(r["feature"]), r["group"]): r
-              for r in read_csv(snapshot_root / "docs/report/red_responses.csv")}
-    require(len(groups) == 4, "Expected 4 rows in red_responses.csv")
-
+    ids = [row["feature"] for row in comparison]
     trials = [g for g in data["P1"] if g["color"] == "red"]
     require(len(trials) == 40 and all(g["rank_features"][1] == ids for g in trials),
             "P1 red trial inventory mismatch")
-    comparison = []
-    for idx, feature in enumerate(ids):
-        red, other = groups[feature, "red"], groups[feature, "other"]
-        require((int(red["count"]), int(other["count"])) == (50, 430), "Red object count mismatch")
-        require(float(red["minimum"]) > float(other["maximum"]), "Red/other separation failed")
-        contrast = float(red["sum"]) / 50 - float(other["sum"]) / 430
+    for idx, row in enumerate(comparison):
         increase = mean(g["first_two"][1][idx] for g in trials)
-        require(round(contrast, 2) == [4.74, 2.06][idx], "Red contrast mismatch")
         require(round(increase, 2) == [1.54, 0.27][idx], "Red score gain mismatch")
-        comparison.append({"feature": feature, "contrast": contrast, "score_change": increase})
+        row["score_change"] = increase
 
     switches = selections = 0
     for color, draws in data["selection"].items():

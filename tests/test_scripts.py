@@ -8,6 +8,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 import warnings
 import zipfile
 
@@ -18,16 +19,16 @@ if str(ROOT) not in sys.path:
 from scripts import check_report, fetch_archive  # noqa: E402
 
 
-def make_zip(path, entries):
+def make_zip(path, entries, compression=zipfile.ZIP_DEFLATED):
     """Create a zip from list of (filename, data_bytes, external_attr_or_None)."""
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", UserWarning)
-        with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        with zipfile.ZipFile(path, "w") as zf:
             for name, data, attr in entries:
                 info = zipfile.ZipInfo(filename=name, date_time=(2026, 12, 30, 0, 0, 0))
                 if attr is not None:
                     info.external_attr = attr
-                zf.writestr(info, data)
+                zf.writestr(info, data, compress_type=compression)
 
 
 class FetchArchiveSecurityTests(unittest.TestCase):
@@ -49,42 +50,81 @@ class FetchArchiveSecurityTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     fetch_archive.validate_member_name(bad)
 
-    def test_inspect_zip_rejects_symlink_duplicate_case_collision_and_excess_limits(self):
+    def test_download_uses_full_commit_even_if_tag_changes(self):
+        manifest = fetch_archive.load_archive_manifest()
+        manifest["archive_tag"] = "other-tag"
+        expected = f"https://github.com/{manifest['repository']}/archive"
+        self.assertEqual(fetch_archive.archive_url(manifest),
+                         f"{expected}/{manifest['source_commit']}.zip")
+
+    def test_zip_layout_and_compression_do_not_change_verified_files(self):
+        manifest = fetch_archive.load_archive_manifest()
+        payload = b"file contents" * 10
+        digest = hashlib.sha256(payload).hexdigest()
+        member = {"path": "dir/a", "bytes": len(payload), "sha256": digest}
+        index = {"members": [member], "total_bytes": len(payload)}
         with tempfile.TemporaryDirectory() as tmp:
-            tmp_dir = Path(tmp)
+            root = Path(tmp)
+            src = root / "source.zip"
+            for i, (prefix, method) in enumerate([
+                ("", zipfile.ZIP_STORED),
+                ("repo-commit/", zipfile.ZIP_DEFLATED),
+                ("repo-1.0-archive/", zipfile.ZIP_STORED),
+            ]):
+                entries = [(prefix + "dir/a", payload, None)]
+                if prefix:
+                    entries += [(prefix, b"", None), (prefix + "dir/", b"", None)]
+                make_zip(src, entries, method)
+                out = root / str(i)
+                # The small fixture omits the six study-specific manifests.
+                with mock.patch.object(fetch_archive, "verify_internal_manifests") as check:
+                    fetch_archive.extract_verified_zip(src, out, manifest, index)
+                    check.assert_called_once_with(out.resolve())
+                self.assertEqual((out / "dir/a").read_bytes(), payload)
+                fetch_archive.verify_marker(out, manifest)
 
-            # Symlink mode
-            sym_zip = tmp_dir / "sym.zip"
-            make_zip(sym_zip, [("link.txt", b"target", (stat.S_IFLNK | 0o777) << 16)])
-            with zipfile.ZipFile(sym_zip, "r") as zf:
-                with self.assertRaises(ValueError):
-                    fetch_archive.inspect_zip_members(zf, expected_count=1, max_total_bytes=1024)
+    def test_zip_inventory_rejects_unsafe_and_unexpected_entries(self):
+        regular = ("root/a", b"a", None)
+        other = ("root/b", b"b", None)
+        symlink = (stat.S_IFLNK | 0o777) << 16
+        cases = {
+            "symlink": [("root/a", b"a", symlink), other],
+            "linked directory": [("root/", b"", symlink), regular, other],
+            "duplicate": [regular, other, regular],
+            "case collision": [regular, ("root/A", b"a", None)],
+            "missing": [regular],
+            "extra": [regular, other, ("root/c", b"c", None)],
+            "wrong size": [regular, ("root/b", b"bb", None)],
+            "split roots": [regular, ("else/b", b"b", None)],
+            "traversal": [("../a", b"a", None), ("../b", b"b", None)],
+            "unexpected directory": [regular, other, ("root/extra/", b"", None)],
+            "directory traversal": [regular, other, ("../", b"", None)],
+        }
+        expected = {"a": {"bytes": 1}, "b": {"bytes": 1}}
+        with tempfile.TemporaryDirectory() as tmp:
+            src = Path(tmp) / "source.zip"
+            for label, entries in cases.items():
+                with self.subTest(label=label):
+                    make_zip(src, entries)
+                    with zipfile.ZipFile(src) as zf, self.assertRaises(ValueError):
+                        fetch_archive.inspect_zip_members(zf, expected)
 
-            # Duplicate entry
-            dup_zip = tmp_dir / "dup.zip"
-            make_zip(dup_zip, [("a.txt", b"1", None), ("a.txt", b"2", None)])
-            with zipfile.ZipFile(dup_zip, "r") as zf:
-                with self.assertRaises(ValueError):
-                    fetch_archive.inspect_zip_members(zf, expected_count=2, max_total_bytes=1024)
-
-            # Windows case-insensitive collision
-            case_zip = tmp_dir / "case.zip"
-            make_zip(case_zip, [("File.txt", b"1", None), ("file.txt", b"2", None)])
-            with zipfile.ZipFile(case_zip, "r") as zf:
-                with self.assertRaises(ValueError):
-                    fetch_archive.inspect_zip_members(zf, expected_count=2, max_total_bytes=1024)
-
-            # Excess uncompressed size
-            big_zip = tmp_dir / "big.zip"
-            make_zip(big_zip, [("a.txt", b"x" * 100, None)])
-            with zipfile.ZipFile(big_zip, "r") as zf:
-                with self.assertRaises(ValueError):
-                    fetch_archive.inspect_zip_members(zf, expected_count=1, max_total_bytes=50)
-
-            # Member count mismatch
-            with zipfile.ZipFile(big_zip, "r") as zf:
-                with self.assertRaises(ValueError):
-                    fetch_archive.inspect_zip_members(zf, expected_count=2, max_total_bytes=1024)
+    def test_same_size_tamper_cannot_replace_cached_snapshot(self):
+        manifest = fetch_archive.load_archive_manifest()
+        member = {"path": "f", "bytes": 1, "sha256": hashlib.sha256(b"a").hexdigest()}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            target = fetch_archive.cache_target_dir(root, manifest)
+            target.mkdir()
+            (target / "keep").write_bytes(b"original")
+            src = root / "source.zip"
+            make_zip(src, [("root/f", b"b", None)])
+            index = {"members": [member], "total_bytes": 1}
+            with mock.patch.object(fetch_archive, "load_member_manifest", return_value=index):
+                with self.assertRaisesRegex(ValueError, "SHA-256 mismatch"):
+                    fetch_archive.ensure_archive(local_asset=src, cache_dir=root, force=True)
+            self.assertEqual((target / "keep").read_bytes(), b"original")
+            self.assertFalse(list(root.glob(".s-*")))
 
     def test_corrupted_archive_zip_rejected_before_extraction(self):
         manifest = fetch_archive.load_archive_manifest(ROOT / "archive_manifest.json")
@@ -100,18 +140,18 @@ class FetchArchiveSecurityTests(unittest.TestCase):
 
     def test_cache_dir_uses_16_char_prefix_and_verifies_full_64_char_marker(self):
         manifest = fetch_archive.load_archive_manifest(ROOT / "archive_manifest.json")
-        full_sha = manifest["assets"]["snapshot_zip"]["sha256"]
+        full_sha = manifest["member_manifest_sha256"]
         with tempfile.TemporaryDirectory() as tmp:
             cache_dir = Path(tmp) / ".archive"
-            target = fetch_archive.cache_target_dir(cache_dir, full_sha)
+            target = fetch_archive.cache_target_dir(cache_dir, manifest)
             self.assertEqual(target.name, full_sha[:16])
             target.mkdir(parents=True)
-            fetch_archive.write_verified_marker(target, manifest)
+            marker_path = target / fetch_archive.VERIFIED_MARKER
+            marker = fetch_archive.cache_marker(manifest)
+            marker_path.write_text(json.dumps(marker), encoding="utf-8")
             fetch_archive.verify_marker(target, manifest)
 
-            marker_path = target / fetch_archive.VERIFIED_MARKER
-            tampered = json.loads(marker_path.read_text(encoding="utf-8"))
-            tampered["archive_sha256"] = "0" * 64
+            tampered = dict(marker, member_manifest_sha256=full_sha[:16] + "0" * 48)
             marker_path.write_text(json.dumps(tampered), encoding="utf-8")
             with self.assertRaises(ValueError):
                 fetch_archive.verify_marker(target, manifest)

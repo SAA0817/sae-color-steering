@@ -2,9 +2,9 @@
 
 Junqi Mao · NYU Honors Machine Learning · Fall 2026
 
-[英文首页](README.md) · [修订版完整报告 (EN)](docs/report/) · [PDF](docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [公开结果汇总](results/) · [离线复核指南](docs/reproduction.md) · [原版课程中文归档 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/blob/v1.0-archive/SAE-Final/README.md)
+[英文首页](README.md) · [修订版完整报告 (EN)](docs/report/) · [PDF](docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [公开结果汇总](results/) · [离线复核指南](docs/reproduction.md) · [原版课程中文归档 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/blob/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/README.md)
 
-两位研究者用不同的示例图片，在同一个多模态大模型（`Qwen2-VL-7B-Instruct` 第 6 层）的稀疏自编码器（SAE）里各自寻找代表“黄色”的特征，并对同一张未见过的测试图（橙色圆形）施加相同强度的正向干预。**两次干预产生的分数变化会一致吗？如果换一个随机种子重新训练 SAE，规则还有效吗？**
+这个实验使用 `Qwen2-VL-7B-Instruct` 第 7 个语言模型块（索引 6）的输出训练稀疏自编码器（SAE）。两位研究者用不同的示例图片，在同一个 SAE 里各自寻找代表“黄色”的特征，并对同一张未见过的测试图（橙色圆形）施加相同强度的正向干预。**两次干预产生的分数变化会一致吗？如果换一个随机种子重新训练 SAE，规则还有效吗？**
 
 ## 核心结论
 
@@ -21,23 +21,28 @@ Junqi Mao · NYU Honors Machine Learning · Fall 2026
 
 | 阶段 | 核心问题 | 仓库内摘要 | 完整归档 (`v1.0-archive`) |
 |---|---|---|---|
-| E5 | 加强匹配特征是否朝目标色移动分数？ | [基线总结](research/baseline/reports/e5_results/summary.md) | [21 个原始分片](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/research/baseline/shards) |
-| P1 | 重抽验证图换特征 vs 强制换第二名？ | [重选汇总](results/p1_reselection_verified.json) | [P1 完整结果](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/SAE-Final/03_Results/P1) |
-| P2 | 干预位置掩码 vs 解码方向哪个影响更大？ | [等量词元对照](results/p2_equal_results.json) | [P2 完整结果](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/SAE-Final/03_Results/P2) |
-| P3 | 五条预设排序规则在 240 张新图上的对比 | [英文汇总](results/p3_summary_en.md) · [W 指标图](results/p3_overview.svg) | [P3 完整回放包](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/replay/p3_effects) |
-| P4 | 新增三颗训练种子后，全部六字典同台检验 | [五规则](results/p4_five_rules.csv) · [六种子](results/p4_six_seeds.csv) · [20 子集](results/p4_subsets.csv) | [P4 完整结果与 120 场景](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/SAE-Final/04_Replay) |
+| E5 | 加强匹配特征是否朝目标色移动分数？ | [基线总结](research/baseline/reports/e5_results/summary.md) | [21 个原始分片](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db/research/baseline/shards) |
+| P1 | 重抽验证图换特征 vs 强制换第二名？ | [重选汇总](results/p1_reselection_verified.json) | [P1 完整结果](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/03_Results/P1) |
+| P2 | 干预位置掩码 vs 解码方向哪个影响更大？ | [等量词元对照](results/p2_equal_results.json) | [P2 完整结果](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/03_Results/P2) |
+| P3 | 五条预设排序规则在 240 张新图上的对比 | [英文汇总](results/p3_summary_en.md) · [W 指标图](results/p3_overview.svg) | [P3 完整回放包](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db/replay/p3_effects) |
+| P4 | 新增三颗训练种子后，全部六字典同台检验 | [五规则](results/p4_five_rules.csv) · [六种子](results/p4_six_seeds.csv) · [20 子集](results/p4_subsets.csv) | [P4 完整结果与 120 场景](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/04_Replay) |
 
-## CPU 离线复核
+## 在 CPU 上复核结果
+
+仓库跟踪的文件合计约 1.51 MiB，不含 `.git/` 和可选的归档缓存。浅克隆可跳过历史版本中的大文件。
+
+`v1.0-archive` 标记精简前的[提交 `8047329`](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db)。复现脚本按完整提交号下载[源码 ZIP](https://github.com/SAA0817/sae-color-steering/archive/8047329751785c05fe4d1e475d22128cb58266db.zip)，逐个核对文件的路径、大小和 SHA-256。即使 GitHub 重新压缩，文件内容仍可用[同一份清单](results/archive_member_manifest.json)核验。
 
 ```sh
 git clone --depth 1 --single-branch --no-tags https://github.com/SAA0817/sae-color-steering.git
 cd sae-color-steering
 python -m pip install -r requirements.txt
 
-# 快速零下载核验（~5 秒：175+ 单元测试、橙色圆范例与全部公开摘要表哈希）
+# 快速复核无需下载归档。校验 8 份摘要和 3 个冻结文件，复算橙色圆范例并运行单元测试。
 python -B scripts/verify.py
 
-# 下载并校验 v1.0-archive 完整字节快照（31.9 MB），在临时隔离目录重跑全部 176 哈希、120 场景与 E5/P1–P4 复算（~3.5 分钟）
+# 完整回放优先复用缓存。首次下载的是 GitHub 按提交 8047329 生成的源码 ZIP（约 32 MiB）。
+# 逐一校验 321 个文件后复算 E5 和 P1–P4，包括全部 120 个 P4 场景。
 python -B scripts/verify.py --fetch-archive
 ```
 

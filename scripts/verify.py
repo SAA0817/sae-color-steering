@@ -327,12 +327,12 @@ def main(argv=None):
     mode.add_argument(
         "--archive",
         action="store_true",
-        help="Run full offline replay from a verified local .archive/<sha256[:16]>/ cache.",
+        help="Run the full replay offline from a verified local cache.",
     )
     mode.add_argument(
         "--fetch-archive",
         action="store_true",
-        help="Fetch/verify v1.0-archive (or --local-asset) and run full replay.",
+        help="Verify the pinned GitHub source ZIP (or --local-asset) and run the full replay.",
     )
     parser.add_argument(
         "--local-asset",
@@ -341,7 +341,7 @@ def main(argv=None):
     )
     parser.add_argument(
         "--url",
-        help="Override Release asset download URL for --fetch-archive.",
+        help="Override the GitHub ZIP URL for --fetch-archive. File checks still apply.",
     )
     parser.add_argument(
         "--cache-dir",
@@ -349,7 +349,7 @@ def main(argv=None):
         dest="cache_dir",
         type=Path,
         default=fetch_archive.DEFAULT_CACHE_DIR,
-        help="Directory holding the verified .archive/<sha256[:16]>/ cache.",
+        help="Cache root. Entries use the first 16 digits of the member manifest SHA-256.",
     )
     parser.add_argument(
         "--only",

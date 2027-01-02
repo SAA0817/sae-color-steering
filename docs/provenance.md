@@ -8,16 +8,16 @@ I reused two components of my computer vision group project at snapshot `8776c11
 
 I chose the research questions and made the final experimental decisions. AI tools assisted with literature review, design, coding, execution, analysis, verification, figures and writing. This includes the additional calculations, comparisons and text in the revised report.
 
-## Original release artifacts
+## Original course documents
 
-The [course PDF](https://github.com/SAA0817/sae-color-steering/releases/download/v1.0-archive/Junqi_Mao_SAE_Seed_Consistency_P4.pdf) and [original Word manuscript](https://github.com/SAA0817/sae-color-steering/blob/v1.0-archive/SAE-Final/02_Reading/Junqi_Mao_SAE_Seed_Consistency_P4.docx) are preserved byte-for-byte in the immutable [`v1.0-archive`](https://github.com/SAA0817/sae-color-steering/releases/tag/v1.0-archive) Release and retain the following checksums.
+The [`v1.0-archive` snapshot](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db) contains the [course PDF](https://raw.githubusercontent.com/SAA0817/sae-color-steering/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/01_Submission/Junqi_Mao_SAE_Seed_Consistency_P4.pdf) and the [original Word manuscript](https://raw.githubusercontent.com/SAA0817/sae-color-steering/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/02_Reading/Junqi_Mao_SAE_Seed_Consistency_P4.docx). The checksums below cover those two course documents.
 
 | File | SHA-256 |
 |---|---|
 | English PDF | `cf80221906cb6b734cd1581125de5d7234b96188bf0602ab0ee59b611998b695` |
-| Editable Word file | `05466fb34492ebb5ec3ccc229bb8e6f626fdba7266244657ca2b1e74068f53` |
+| Original course Word file | `0546466fb34492ebb5ec3ccc229bb8e6f626fdba7266244657ca2b1e74068f53` |
 
-All 176 original `SAE-Final/` files are checksummed in [`SAE-Final/SHA256SUMS.txt`](https://github.com/SAA0817/sae-color-steering/blob/v1.0-archive/SAE-Final/SHA256SUMS.txt), and all 321 files of the pre-slim `8047329` snapshot are indexed in [`archive_manifest.json`](../archive_manifest.json) and [`results/archive_member_manifest.json`](../results/archive_member_manifest.json).
+The `v1.0-archive` tag marks [commit `8047329`](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db). [`archive_manifest.json`](../archive_manifest.json) pins that commit and the digest of the [321-file index](../results/archive_member_manifest.json). The original [`SAE-Final/SHA256SUMS.txt`](https://github.com/SAA0817/sae-color-steering/blob/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/SHA256SUMS.txt) lists 176 course files.
 
 ## Source map
 

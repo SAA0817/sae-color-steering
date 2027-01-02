@@ -1,34 +1,10 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "repository": "SAA0817/sae-color-steering",
   "source_commit": "8047329751785c05fe4d1e475d22128cb58266db",
-  "release_tag": "v1.0-archive",
+  "archive_tag": "v1.0-archive",
   "member_manifest_path": "results/archive_member_manifest.json",
-  "assets": {
-    "snapshot_zip": {
-      "filename": "sae-color-steering-snapshot-v1.0.zip",
-      "url": "https://github.com/SAA0817/sae-color-steering/releases/download/v1.0-archive/sae-color-steering-snapshot-v1.0.zip",
-      "sha256": "a5f8c8a264f670fbaadda6fcd4d75dd2619970e4ad4372288a4069016647dd58",
-      "bytes": 33495512,
-      "member_count": 321,
-      "total_uncompressed_bytes": 64198241,
-      "member_manifest_sha256": "b225e7e8fad591cf27dead537f749aaaa060bf0c6f845ecb77efbf4c35c45b58"
-    },
-    "revised_docx": {
-      "filename": "Junqi_Mao_Color_Features_Revised.docx",
-      "source_path": "docs/report/Junqi_Mao_Color_Features_Revised.docx",
-      "url": "https://github.com/SAA0817/sae-color-steering/releases/download/v1.0-archive/Junqi_Mao_Color_Features_Revised.docx",
-      "sha256": "6ab804badaa37a2342a3ec4e90e690aabd613a24c3c5d49156089e216c6588fb",
-      "bytes": 194668
-    },
-    "course_pdf": {
-      "filename": "Junqi_Mao_SAE_Seed_Consistency_P4.pdf",
-      "source_path": "SAE-Final/01_Submission/Junqi_Mao_SAE_Seed_Consistency_P4.pdf",
-      "url": "https://github.com/SAA0817/sae-color-steering/releases/download/v1.0-archive/Junqi_Mao_SAE_Seed_Consistency_P4.pdf",
-      "sha256": "cf80221906cb6b734cd1581125de5d7234b96188bf0602ab0ee59b611998b695",
-      "bytes": 345590
-    }
-  },
+  "member_manifest_sha256": "b225e7e8fad591cf27dead537f749aaaa060bf0c6f845ecb77efbf4c35c45b58",
   "retained_frozen_hashes": {
     "research/rank_rules/probe.py": "b5ed4d7b6f0024ef72dcb10eb1633d60a49679555ab7562507f563716980260d",
     "research/baseline/frozen/matching.json": "9f637df937e188e3c2d05e59c3fc8f9abc2a955eb432065f564891f4de9dee13",

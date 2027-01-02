@@ -71,5 +71,5 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
 
-      - name: Fetch verified v1.0-archive and run full replay
+      - name: Verify the pinned GitHub source ZIP and run the full replay
         run: python -B scripts/verify.py --fetch-archive

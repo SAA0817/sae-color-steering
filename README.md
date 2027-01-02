@@ -7,7 +7,7 @@ Junqi Mao · NYU Honors Machine Learning · Fall 2026
 [![Report: CC BY 4.0](https://img.shields.io/badge/report-CC%20BY%204.0-lightgrey?style=flat)](docs/report/LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue?style=flat)](requirements.txt)
 
-**[Read the revised report](docs/report/)** · [PDF](docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [Word (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/releases/download/v1.0-archive/Junqi_Mao_Color_Features_Revised.docx) · [中文导读](README_zh.md) · [Related papers](docs/related-work.md) · [Reproduce the results](docs/reproduction.md)
+**[Read the revised report](docs/report/)** · [PDF](docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [Word (`v1.0-archive`)](https://raw.githubusercontent.com/SAA0817/sae-color-steering/8047329751785c05fe4d1e475d22128cb58266db/docs/report/Junqi_Mao_Color_Features_Revised.docx) · [中文导读](README_zh.md) · [Related papers](docs/related-work.md) · [Reproduce the results](docs/reproduction.md)
 
 Two researchers use different pictures to find a signal for yellow inside the same model. They strengthen the signals they find by the same amount. **Will the two edits have the same effect on a picture neither researcher used to choose a signal?**
 
@@ -53,21 +53,21 @@ When I changed the selection pictures, contrast gave more consistent effects on 
 
 ![Effect gaps for the two selection rules by training group and source of variation](docs/report/agreement.png)
 
-[Five rules on the new runs](results/p4_five_rules.csv) · [Each training run](results/p4_six_seeds.csv) · [Exploratory groups of three](results/p4_subsets.csv) · [Full P4 results (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/blob/v1.0-archive/SAE-Final/03_Results/P4/results.json) · [All summaries & archive index](results/)
+[Five rules on the new runs](results/p4_five_rules.csv) · [Each training run](results/p4_six_seeds.csv) · [Exploratory groups of three](results/p4_subsets.csv) · [Full P4 results (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/blob/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/03_Results/P4/results.json) · [All summaries & archive index](results/)
 
 ## Follow the experiments
 
 | Stage | Question | Evidence |
 |---|---|---|
 | E5 | Does strengthening a feature raise its color’s score? | [Baseline](research/baseline/reports/e5_results/summary.md) |
-| P1 | How often does a different feature win when I resample the pictures? | [Reselection summary](results/p1_reselection_verified.json) · [Full P1 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/SAE-Final/03_Results/P1) |
-| P2 | How much does it matter where I apply an edit? | [Equal-count summary](results/p2_equal_results.json) · [Full P2 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/SAE-Final/03_Results/P2) |
+| P1 | How often does a different feature win when I resample the pictures? | [Reselection summary](results/p1_reselection_verified.json) · [Full P1 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/03_Results/P1) |
+| P2 | How much does it matter where I apply an edit? | [Equal-count summary](results/p2_equal_results.json) · [Full P2 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/03_Results/P2) |
 | P3 | How do five selection rules compare on new pictures? | [240 scenes](results/p3_summary_en.md) · [Overview chart](results/p3_overview.svg) |
-| P4 | Do the results hold with three additional SAEs? | [All six runs on 120 fresh scenes](results/) · [Full P4 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/tree/v1.0-archive/SAE-Final/03_Results/P4) |
+| P4 | Do the results hold with three additional SAEs? | [All six runs on 120 fresh scenes](results/) · [Full P4 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/03_Results/P4) |
 
 ## Check the numbers on a CPU
 
-For a fast shallow checkout (~1.3 MB working tree), clone the default branch without historical archive objects:
+The tracked files total about 1.51 MiB, excluding `.git/` and the optional archive cache. A shallow clone skips earlier versions of the large files.
 
 ```sh
 git clone --depth 1 --single-branch --no-tags https://github.com/SAA0817/sae-color-steering.git
@@ -78,11 +78,11 @@ python -m pip install -r requirements.txt
 From the repository root, use Python 3.10+ with NumPy (`requirements.txt`). No GPU is needed for offline verification.
 
 ```sh
-# Fast 0-download check (~5 s): manifest & summary SHA-256 locks, worked example, and 175+ unit tests
+# Offline check of 8 summaries, 3 frozen files, the worked example and the test suite
 python -B scripts/verify.py
 
-# Full byte-exact archive replay (~3.5 min): fetches verified v1.0-archive (31.9 MB) into .archive/
-# and replays all 176 archived hashes, 120 P4 scenes, V1/V2 seed5 ranking, E5 shards, and P1–P4
+# Full replay reuses the cache or downloads GitHub's source ZIP for commit 8047329 (~32 MiB).
+# It verifies all 321 files, then replays E5 and P1–P4, including all 120 P4 scenes.
 python -B scripts/verify.py --fetch-archive
 ```
 
@@ -90,9 +90,11 @@ You can also inspect just the revised report's worked example and published tabl
 
 ## Earlier version and credits
 
-[Original course PDF (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/releases/download/v1.0-archive/Junqi_Mao_SAE_Seed_Consistency_P4.pdf) · [Original Word file (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/blob/v1.0-archive/SAE-Final/02_Reading/Junqi_Mao_SAE_Seed_Consistency_P4.docx) · [中文导读](README_zh.md) · [原版课程中文归档 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/blob/v1.0-archive/SAE-Final/README.md) · [Code origins and AI assistance](docs/provenance.md)
+[Original course PDF (`v1.0-archive`)](https://raw.githubusercontent.com/SAA0817/sae-color-steering/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/01_Submission/Junqi_Mao_SAE_Seed_Consistency_P4.pdf) · [Original Word file (`v1.0-archive`)](https://raw.githubusercontent.com/SAA0817/sae-color-steering/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/02_Reading/Junqi_Mao_SAE_Seed_Consistency_P4.docx) · [中文导读](README_zh.md) · [原版课程中文归档 (`v1.0-archive`)](https://github.com/SAA0817/sae-color-steering/blob/8047329751785c05fe4d1e475d22128cb58266db/SAE-Final/README.md) · [Code origins and AI assistance](docs/provenance.md)
 
-I chose the questions and made the final experimental decisions. AI tools assisted with the research, code, analysis, figures and writing, including this revision. The original course archive is preserved byte-for-byte in the [`v1.0-archive`](https://github.com/SAA0817/sae-color-steering/releases/tag/v1.0-archive) Release.
+I chose the questions and made the final experimental decisions. AI tools assisted with the research, code, analysis, figures and writing, including this revision.
+
+The `v1.0-archive` tag identifies [commit `8047329`](https://github.com/SAA0817/sae-color-steering/tree/8047329751785c05fe4d1e475d22128cb58266db). GitHub generates the [source ZIP](https://github.com/SAA0817/sae-color-steering/archive/8047329751785c05fe4d1e475d22128cb58266db.zip) from that commit. The [file index](results/archive_member_manifest.json) records the size and SHA-256 of each file.
 
 ## Citation
 
@@ -109,4 +111,4 @@ Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 ## License
 
-Code in this repository is released under the [MIT License](LICENSE). The reports, figures and archived numerical measurements in `docs/report/`, `results/` and the `v1.0-archive` Release are licensed under [CC BY 4.0](docs/report/LICENSE).
+Code in this repository is released under the [MIT License](LICENSE). The reports, figures and archived numerical measurements in `docs/report/`, `results/` and the `v1.0-archive` snapshot are licensed under [CC BY 4.0](docs/report/LICENSE).
